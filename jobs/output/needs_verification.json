@@ -1,80 +1,8 @@
 {
-  "generated_at": "2026-12-14T00:22:36",
-  "curated_by": "fallback",
-  "count": 24,
+  "generated_at": "2026-12-14T07:43:40",
+  "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "count": 5,
   "events": [
-    {
-      "title": "Agartala tea auction centre to boost Tripura’s tea industry: CM Manik Saha",
-      "date": null,
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.aninews.in/news/national/general-news/agartala-tea-auction-centre-to-boost-tripura8217s-tea-industry-cm-manik-saha20261030041106/",
-      "domain": "aninews.in",
-      "tier": "local-news",
-      "sources": [
-        "aninews.in|https://www.aninews.in/news/national/general-news/agartala-tea-auction-centre-to-boost-tripura8217s-tea-industry-cm-manik-saha20261030041106/"
-      ],
-      "source_count": 1,
-      "poster_image": "",
-      "origin": "gnews:events",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "75th BN Mullick Memorial Football Tournament begins in Tripura’s Agartala",
-      "date": "2026-11-28",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.indiatodayne.in/tripura/story/75th-bn-mullick-memorial-football-tournament-begins-in-tripuras-agartala-1476304-2026-11-17",
-      "domain": "indiatodayne.in",
-      "tier": "local-news",
-      "sources": [
-        "indiatodayne.in|https://www.indiatodayne.in/tripura/story/75th-bn-mullick-memorial-football-tournament-begins-in-tripuras-agartala-1476304-2026-11-17"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cf-img-a-in.tosshub.com/lingo/itne/images/story/202611/6afbefba82825-bf-171001643-16x9.jpeg",
-      "origin": "gnews:events",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "₹2,034cr spent on Agartala projects in 5 years: Saha",
-      "date": null,
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://timesofindia.indiatimes.com/city/guwahati/2034cr-spent-on-agartala-projects-in-5-years-saha/articleshow/136025717.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "tier": "local-news",
-      "sources": [
-        "timesofindia.indiatimes.com|https://timesofindia.indiatimes.com/city/guwahati/2034cr-spent-on-agartala-projects-in-5-years-saha/articleshow/136025717.cms"
-      ],
-      "source_count": 1,
-      "poster_image": "https://static.toiimg.com/photo/msid-47529300/47529300.jpg",
-      "origin": "gnews:concert",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
     {
       "title": "West Tripura administration directs Agartala civic body to remove stray dogs from hospitals, schools",
       "date": "2025-11-07",
@@ -96,487 +24,103 @@
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "needs_verification"
     },
     {
-      "title": "Tripura CM predicts BJP sweep of all 51 Agartala civic awards",
-      "date": "2026-11-27",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://assamtribune.com/tripura-cm-predicts-bjp-sweep-of-all-51-agartala-civic-awards",
-      "domain": "assamtribune.com",
-      "tier": "local-news",
-      "sources": [
-        "assamtribune.com|https://assamtribune.com/tripura-cm-predicts-bjp-sweep-of-all-51-agartala-civic-awards"
-      ],
-      "source_count": 1,
-      "poster_image": "https://assamtribune.com/h-upload/2026/08/31/1795833-tripura-cm-manik-saha.jfif",
-      "origin": "gnews:concert",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Tripura Tourism minister reviews readiness for Unity Promo Fest opening in Udaipur on Dec 16",
+      "title": "Nagaon Book Fair Opens at Nehrubali, Celebrating Literature and Culture - The Sentinel",
       "date": "2026-12-13",
       "end_date": null,
       "time": null,
       "venue": "Agartala",
       "scope": "agartala",
       "category": "community",
-      "url": "https://tripuratimes.com/ttimes/tripura-tourism-minister-reviews-readiness-for-unity-promo-fest-opening-in-udaipur-on-dec-16-44728.html",
-      "domain": "tripuratimes.com",
-      "tier": "local-news",
-      "sources": [
-        "tripuratimes.com|https://tripuratimes.com/ttimes/tripura-tourism-minister-reviews-readiness-for-unity-promo-fest-opening-in-udaipur-on-dec-16-44728.html"
-      ],
-      "source_count": 1,
-      "poster_image": "https://tripuratimes.com/Media/NewsImages/tripura-tourism-minister-reviews-readiness-for-unity-promo-fest-opening-in-udaipur-on-dec-16.jpg",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Governor Of Tripura Indrasena Reddy Nallu Attends 68th Sri Sri Gauranga Mahaprabhu Festival In Agartala.",
-      "date": "2026-12-13",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.tripurastarnews.com/governor-of-tripura-indrasena-reddy-nallu-attends-68th-sri-sri-gauranga-mahaprabhu-festival-in-agartala/",
-      "domain": "tripurastarnews.com",
-      "tier": "local-news",
-      "sources": [
-        "tripurastarnews.com|https://www.tripurastarnews.com/governor-of-tripura-indrasena-reddy-nallu-attends-68th-sri-sri-gauranga-mahaprabhu-festival-in-agartala/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-3.14.35-AM.jpeg",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Tripura Congress chief alleges corruption in urban body by BJP; claims elections once a festival, now an atmosphere of fear",
-      "date": "2026-11-22",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.indiatodayne.in/tripura/story/tripura-congress-chief-alleges-corruption-in-urban-body-by-bjp-claims-elections-once-a-festival-now-an-atmosphere-of-fear-1478635-2026-11-23",
-      "domain": "indiatodayne.in",
-      "tier": "local-news",
-      "sources": [
-        "indiatodayne.in|https://www.indiatodayne.in/tripura/story/tripura-congress-chief-alleges-corruption-in-urban-body-by-bjp-claims-elections-once-a-festival-now-an-atmosphere-of-fear-1478635-2026-11-23"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cf-img-a-in.tosshub.com/lingo/itne/images/story/202611/6b03d7d77036b-tripura-230614821-16x9.jpeg",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Tripura’s Film Talent Makes Mark in Kolkata; Dipam Debnath Tops Festival with ‘Jodi’",
-      "date": "2026-11-30",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://northeasttoday.in/northeast/tripuras-film-talent-makes-mark-in-kolkata-dipam-debnath-tops-festival-with-jodi/",
-      "domain": "northeasttoday.in",
-      "tier": "local-news",
-      "sources": [
-        "northeasttoday.in|https://northeasttoday.in/northeast/tripuras-film-talent-makes-mark-in-kolkata-dipam-debnath-tops-festival-with-jodi/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://northeasttoday.in/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-10.23.00-AM.jpeg",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Annakut festival celebrated at Jagannath Temple in Agartala",
-      "date": "2026-12-13",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://tripurachronicle.in/local-news/annakut-festival-celebrated-at-jagannath-temple-in-agartala/",
-      "domain": "tripurachronicle.in",
-      "tier": "local-news",
-      "sources": [
-        "tripurachronicle.in|https://tripurachronicle.in/local-news/annakut-festival-celebrated-at-jagannath-temple-in-agartala/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://tripurachronicle.in/media/2026/11/7-3-1024x768.png",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Tripura: Matabari witnesses massive devotee turnout on third day of Deepavali Festival",
-      "date": null,
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "tripura-state",
-      "category": "community",
-      "url": "https://www.aninews.in/news/national/general-news/tripura-matabari-witnesses-massive-devotee-turnout-on-third-day-of-deepavali-festival20261110221814/",
-      "domain": "aninews.in",
-      "tier": "local-news",
-      "sources": [
-        "aninews.in|https://www.aninews.in/news/national/general-news/tripura-matabari-witnesses-massive-devotee-turnout-on-third-day-of-deepavali-festival20261110221814/"
-      ],
-      "source_count": 1,
-      "poster_image": "",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "CM inaugurates three-day Diwali festival at 525-year-old Maa Tripura Sundari temple",
-      "date": null,
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "tripura-state",
-      "category": "community",
-      "url": "https://theprint.in/india/cm-inaugurates-three-day-diwali-festival-at-525-year-old-maa-tripura-sundari-temple/3093747/",
-      "domain": "theprint.in",
-      "tier": "local-news",
-      "sources": [
-        "theprint.in|https://theprint.in/india/cm-inaugurates-three-day-diwali-festival-at-525-year-old-maa-tripura-sundari-temple/3093747/"
-      ],
-      "source_count": 1,
-      "poster_image": "",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Tripura’s Matabari Diwali Festival a Symbol of Unity Beyond Religious Boundaries: CM Dr Manik Saha",
-      "date": "2026-11-10",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://northeasttoday.in/northeast/tripuras-matabari-diwali-festival-a-symbol-of-unity-beyond-religious-boundaries-cm-dr-manik-saha/",
-      "domain": "northeasttoday.in",
-      "tier": "local-news",
-      "sources": [
-        "northeasttoday.in|https://northeasttoday.in/northeast/tripuras-matabari-diwali-festival-a-symbol-of-unity-beyond-religious-boundaries-cm-dr-manik-saha/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://northeasttoday.in/wp-content/uploads/2026/11/893938445_2193802161571699_353152633239690709_n.jpg",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Sand Sculpture Of Tortoise-Shaped Tripura Sundari Temple Becomes Major Attraction At Diwali Festival.",
-      "date": "2026-12-13",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.tripurastarnews.com/sand-sculpture-of-tortoise-shaped-tripura-sundari-temple-becomes-major-attraction-at-diwali-festival/",
-      "domain": "tripurastarnews.com",
-      "tier": "local-news",
-      "sources": [
-        "tripurastarnews.com|https://www.tripurastarnews.com/sand-sculpture-of-tortoise-shaped-tripura-sundari-temple-becomes-major-attraction-at-diwali-festival/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-08-at-2.09.06-PM-2.jpeg",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Agartala (IXA) (VEAT) arrivals, departures, routes and reviews",
-      "date": null,
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.flightradar24.com/data/airports/1555/agartala-airport",
-      "domain": "flightradar24.com",
-      "tier": "other-web",
-      "sources": [
-        "flightradar24.com|https://www.flightradar24.com/data/airports/1555/agartala-airport"
-      ],
-      "source_count": 1,
-      "poster_image": "",
-      "origin": "gnews:show",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "BJP issues show-cause notice to its Tripura MLA over remarks on indigenous people",
-      "date": null,
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "tripura-state",
-      "category": "community",
-      "url": "https://theprint.in/india/bjp-issues-show-cause-notice-to-its-tripura-mla-over-remarks-on-indigenous-people/3097286/",
-      "domain": "theprint.in",
-      "tier": "local-news",
-      "sources": [
-        "theprint.in|https://theprint.in/india/bjp-issues-show-cause-notice-to-its-tripura-mla-over-remarks-on-indigenous-people/3097286/"
-      ],
-      "source_count": 1,
-      "poster_image": "",
-      "origin": "gnews:show",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Agartala Gold Price Today: LIVE Rate of 22 & 24 Carat Gold Today",
-      "date": null,
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.ndtv.com/gold-rate/gold-price-agartala",
-      "domain": "ndtv.com",
-      "tier": "other-web",
-      "sources": [
-        "ndtv.com|https://www.ndtv.com/gold-rate/gold-price-agartala"
-      ],
-      "source_count": 1,
-      "poster_image": "",
-      "origin": "gnews:show",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "BTVM Narsingarh Celebrates 30th Anniversary with Vibrant Pearl Procession in Agartala",
-      "date": "2026-11-07",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://enewstime.in/tripura-news/btvm-narsingarh-30th-anniversary-pearl-procession-agartala-110533.html",
-      "domain": "enewstime.in",
-      "tier": "local-news",
-      "sources": [
-        "enewstime.in|https://enewstime.in/tripura-news/btvm-narsingarh-30th-anniversary-pearl-procession-agartala-110533.html"
-      ],
-      "source_count": 1,
-      "poster_image": "https://enewstime.in/wp-content/uploads/2026/11/BTVM-Narsingarh.jpg",
-      "origin": "gnews:show",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Tripura RTI Commission Issues Show-Cause Notice to Official Over ₹25,000 Penalty - The Sentinel",
-      "date": "2026-11-19",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/tripura-rti-commission-issues-show-cause-notice-to-official-over-25000-penalty",
+      "url": "https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/nagaon-book-fair-opens-at-nehrubali-celebrating-literature-and-culture",
       "domain": "sentinelassam.com",
       "tier": "local-news",
       "sources": [
-        "sentinelassam.com|https://www.sentinelassam.com/north-east-india-news/assam-news/tripura-rti-commission-issues-show-cause-notice-to-official-over-25000-penalty"
+        "sentinelassam.com|https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/nagaon-book-fair-opens-at-nehrubali-celebrating-literature-and-culture"
       ],
       "source_count": 1,
-      "poster_image": "https://media.assettype.com/sentinelassam-english%2F2026-11-19%2Fgdn961b2%2FRTI-Agartala.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "origin": "gnews:show",
+      "poster_image": "https://media.assettype.com/english-sentinelassam%2Fimport%2Fh-upload%2F2022%2F10%2F27%2F406917-book-fair.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "origin": "gnews:book-fair",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "needs_verification"
     },
     {
-      "title": "December Special",
-      "date": "2026-12-13",
+      "title": "Barpeta to Host 5th National Book and Science Fair from December 12 to 20 - The Sentinel",
+      "date": "2026-12-12",
       "end_date": null,
       "time": null,
-      "venue": "Math Chowmuhani kamarpukur par, Agartala, Tripura, India",
+      "venue": "Agartala",
       "scope": "agartala",
       "category": "community",
-      "url": "https://allevents.in/agartala/december-special/200031268459132",
+      "url": "https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/barpeta-to-host-5th-national-book-and-science-fair-from-december-12-to-20",
+      "domain": "sentinelassam.com",
+      "tier": "local-news",
+      "sources": [
+        "sentinelassam.com|https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/barpeta-to-host-5th-national-book-and-science-fair-from-december-12-to-20"
+      ],
+      "source_count": 1,
+      "poster_image": "https://media.assettype.com/sentinelassam-english%2F2026-11-18%2Fr4yvs64o%2Fimage-2026-11-18T144734.147.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "origin": "gnews:book-fair",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "status": "needs_verification"
+    },
+    {
+      "title": "DA BIRAJ",
+      "date": "2027-01-01",
+      "end_date": null,
+      "time": "00:00",
+      "venue": "Devendra Para, Agartala, Tripura",
+      "scope": "agartala",
+      "category": "cultural",
+      "url": "https://allevents.in/agartala/da-biraj/200030766936213",
       "domain": "allevents.in",
       "tier": "aggregator",
       "sources": [
-        "allevents.in|https://allevents.in/agartala/december-special/200031268459132"
+        "allevents.in|https://allevents.in/agartala/da-biraj/200030766936213"
       ],
       "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNWEyYzhiMmYwZTQyNzJhNThhYzk5NWIxNDZkZjhkOGM0MWRjNjMwMDVmMTE5ZGMzOWM2Yzg5OTVlODU2MzI3MS1yaW1nLXc4OTYtaDk2MC1kY2U4ZDhmOC1nbWlyP3Y9MTc5Njk3MTUzMg.avif",
+      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8yZTk3OTRjNWYzYTAzZDkxMzA1NjQxMzE3Y2NmNTcxOWM1OWI0ZmZmM2YzZmFkZDg4ZWI3MTJlMTZiYjc5OGE2LXJpbWctdzEyMDAtaDE2MDAtZGMxODE4MTgtZ21pcj92PTE3OTEwNDQyOTM.avif",
       "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
+      "suggested_status": "expected",
       "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+        "Aggregator listing with specific venue; title vague, needs confirmation of event nature and organizer."
       ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "needs_verification"
     },
     {
-      "title": "Puri merathon  celebration 🎊🎉 I m coming Puri",
-      "date": "2026-12-13",
+      "title": "Laureates Playhouse",
+      "date": "2027-03-22",
       "end_date": null,
-      "time": null,
-      "venue": "Agartala Tripura west, Agartala, Tripura, India",
+      "time": "12:30",
+      "venue": "Agartala, Tripura",
       "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/puri-merathon-celebration-i-m-coming-puri/200031142909105",
+      "category": "cultural",
+      "url": "https://allevents.in/agartala/laureates-playhouse-%F0%9F%AB%9F%F0%9F%AB%9F/200030952771127",
       "domain": "allevents.in",
       "tier": "aggregator",
       "sources": [
-        "allevents.in|https://allevents.in/agartala/puri-merathon-celebration-i-m-coming-puri/200031142909105"
+        "allevents.in|https://allevents.in/agartala/laureates-playhouse-%F0%9F%AB%9F%F0%9F%AB%9F/200030952771127"
       ],
       "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xYzgyMjYzNjZmOWQ1YzMwNzFiNjU5MDI0YzI1Y2QxNTY2NTY4ZWIzZTNlMmE1MWZiNzk3YjhiOTNmMjFmMjIyLXJpbWctdzEyMDAtaDE2MDAtZGMxODE4MTgtZ21pcj92PTE3OTU3MDU5MjQ.avif",
+      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Laureates+Playhouse+%F0%9F%AB%9F%F0%9F%AB%9F&date=Mon+Mar+22+2027+at+12%3A30+pm&bg=3",
       "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
+      "suggested_status": "expected",
       "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+        "Aggregator listing with dynamic image; title suggests theatre/cultural event but lacks organizer details and specific venue."
       ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "SANGEET DARBAR season 10",
-      "date": "2026-12-13",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/sangeet-darbar-season-10/200031177597524?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/sangeet-darbar-season-10/200031177597524?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events4/banners/0aa542cdafaba9ae45952f266bf44acea449965786a349260d0163eedb007f3c-rimg-w1200-h1400-dc080808-gmir?v=1796070804",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "December Special",
-      "date": "2026-12-13",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/december-special/200031268459132?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/december-special/200031268459132?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events10/banners/5a2c8b2f0e4272a58ac995b146df8d8c41dc63005f119dc39c6c8995e8563271-rimg-w896-h960-dce8d8f8-gmir?v=1796971532",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Puri merathon  celebration 🎊🎉 I m coming Puri",
-      "date": "2026-12-13",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/puri-merathon-celebration-i-m-coming-puri/200031142909105?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/puri-merathon-celebration-i-m-coming-puri/200031142909105?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events6/banners/1c8226366f9d5c3071b659024c25cd1566568eb3e3e2a51fb797b8b93f21f222-rimg-w1200-h1600-dc181818-gmir?v=1795705924",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "needs_verification"
     }
   ]

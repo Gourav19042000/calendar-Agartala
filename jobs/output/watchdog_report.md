@@ -6,18 +6,18 @@
 
 ## Inventory & Health
 
-- `pending_events.json`: {'count': 23, 'generated_at': '2026-12-14T00:22:36'}
-- `needs_verification.json`: {'count': 24, 'generated_at': '2026-12-14T00:22:36'}
-- `google_news_events.json`: {'count': 30, 'generated_at': '2026-12-13T22:47:26'}
-- `bing_ticketing_events.json`: {'count': 30, 'generated_at': '2026-12-13T22:47:40'}
+- `pending_events.json`: {'count': 8, 'generated_at': '2026-12-14T07:43:40'}
+- `needs_verification.json`: {'count': 5, 'generated_at': '2026-12-14T07:43:40'}
+- `google_news_events.json`: {'count': 6, 'generated_at': '2026-12-14T07:40:33'}
+- `bing_ticketing_events.json`: {'count': 50, 'generated_at': '2026-12-14T07:40:51'}
 - `social_pending.json`: {'count': 0, 'generated_at': '2026-12-13T18:15:40'}
 - `published_events`: 32
 - `holidays`: 142
 
 ## Critical Sources
 
-- `news.google.com`: {'attempts': 24, 'ok': 24, 'statuses': [200]}
-- `allevents.in`: {'attempts': 37, 'ok': 37, 'statuses': [200]}
+- `news.google.com`: {'attempts': 28, 'ok': 28, 'statuses': [200]}
+- `allevents.in`: {'attempts': 36, 'ok': 36, 'statuses': [200]}
 - `www.bing.com`: {'attempts': 14, 'ok': 14, 'statuses': [200]}
-- `enewstime.in`: {'attempts': 3, 'ok': 3, 'statuses': [200]}
+- `enewstime.in`: {'attempts': 1, 'ok': 1, 'statuses': [200]}
 - `tripurastarnews.com`: {'attempts': 1, 'ok': 1, 'statuses': [200]}

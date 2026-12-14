@@ -1,78 +1,30 @@
 {
-  "generated_at": "2026-12-14T00:22:36",
-  "curated_by": "fallback",
-  "count": 23,
+  "generated_at": "2026-12-14T07:43:40",
+  "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "count": 8,
   "events": [
     {
-      "title": "21st State-Level Wangala Festival Inaugurated in Tripura's Gomati District",
-      "date": "2026-12-16",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
+      "title": "Kaushal Mahotsav",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "time": "09:00",
+      "venue": "Hapania International Fair Ground",
       "scope": "agartala",
       "category": "community",
-      "url": "https://firstdespatch.com/fdn/21st-state-level-wangala-festival-inaugurated-in-tripuras-gomati-district-30900.html",
-      "domain": "firstdespatch.com",
-      "tier": "local-news",
+      "url": "https://allevents.in/agartala/kaushal-mahotsav/200031287966114",
+      "domain": "allevents.in",
+      "tier": "aggregator",
       "sources": [
-        "firstdespatch.com|https://firstdespatch.com/fdn/21st-state-level-wangala-festival-inaugurated-in-tripuras-gomati-district-30900.html"
+        "allevents.in|https://allevents.in/agartala/kaushal-mahotsav/200031287966114"
       ],
       "source_count": 1,
-      "poster_image": "https://firstdespatch.com/Media/NewsImages/30900.jpg",
-      "origin": "gnews:festival",
+      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy82NDEyYjVmODc4YjZkMWViMWZjYzhmYWE5NjI0NTE0YTU1OTNkMWQ4ZDIwNzAwOGJhMzY3MjIxYzI0OWFjNzI3LXJpbWctdzEyMDAtaDY4My1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzIwOTU5Mw.avif",
+      "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Governor Visits Food SARAS 1.0 in Agartala, Launches SHG Products and Disburses Rs. 47 Lakh",
-      "date": "2026-12-16",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://firstdespatch.com/fdn/governor-visits-food-saras-1-0-in-agartala-launches-shg-products-and-disburses-rs-47-lakh-30840.html",
-      "domain": "firstdespatch.com",
-      "tier": "local-news",
-      "sources": [
-        "firstdespatch.com|https://firstdespatch.com/fdn/governor-visits-food-saras-1-0-in-agartala-launches-shg-products-and-disburses-rs-47-lakh-30840.html"
-      ],
-      "source_count": 1,
-      "poster_image": "https://firstdespatch.com/Media/NewsImages/30840.jpg",
-      "origin": "gnews:festival",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Tripura Seeks Improved Implementation of SC Scholarship Schemes at National Summit",
-      "date": "2026-12-16",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://firstdespatch.com/fdn/tripura-seeks-improved-implementation-of-sc-scholarship-schemes-at-national-summit-30292.html",
-      "domain": "firstdespatch.com",
-      "tier": "local-news",
-      "sources": [
-        "firstdespatch.com|https://firstdespatch.com/fdn/tripura-seeks-improved-implementation-of-sc-scholarship-schemes-at-national-summit-30292.html"
-      ],
-      "source_count": 1,
-      "poster_image": "https://firstdespatch.com/Media/NewsImages/30292.jpg",
-      "origin": "gnews:show",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "pending_human_approval"
     },
     {
@@ -96,79 +48,31 @@
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "pending_human_approval"
     },
     {
-      "title": "Study in Europe-Seminar.",
-      "date": "2026-12-19",
-      "end_date": null,
-      "time": "15:00",
-      "venue": "Habiganj",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/study-in-europe-seminar/200031090103914?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/study-in-europe-seminar/200031090103914?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events6/banners/9a7ccaf58769c5acc200d3e4f4febe45ab6ddd227b94f19dde97e0f51e8cf9ce-rimg-w1199-h1312-dcf8f8f8-gmir?v=1795216393",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Tripuras Got Latent",
-      "date": "2026-12-20",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/tripuras-got-latent/4100031043451111?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/tripuras-got-latent/4100031043451111?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events4/banners/206ce8e0-eed1-11f1-8f68-25b36ee46704-rimg-w1200-h675-dc180808-gmir.jpg?v=1796271738",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Tripura CM attends Janjatiya Gaurav Divas felicitation ceremony in Agartala",
+      "title": "Tripura to host first-ever Forest Carnival and Tring festival on December 21–22",
       "date": "2026-12-21",
       "end_date": null,
       "time": null,
       "venue": "Agartala",
-      "scope": "agartala",
+      "scope": "tripura-state",
       "category": "community",
-      "url": "https://www.indiatodayne.in/tripura/story/tripura-cm-attends-janjatiya-gaurav-divas-felicitation-ceremony-in-agartala-1475052-2026-11-13",
-      "domain": "indiatodayne.in",
+      "url": "https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-2182112220261214034741/",
+      "domain": "aninews.in",
       "tier": "local-news",
       "sources": [
-        "indiatodayne.in|https://www.indiatodayne.in/tripura/story/tripura-cm-attends-janjatiya-gaurav-divas-felicitation-ceremony-in-agartala-1475052-2026-11-13"
+        "aninews.in|https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-2182112220261214034741/"
       ],
       "source_count": 1,
-      "poster_image": "https://cf-img-a-in.tosshub.com/lingo/itne/images/story/202611/6af6f9c2d297f-huh-13513010-16x9.png",
-      "origin": "gnews:events",
+      "poster_image": "",
+      "origin": "gnews:to-host",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "pending_human_approval"
     },
     {
@@ -192,79 +96,7 @@
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "DA BIRAJ",
-      "date": "2027-01-01",
-      "end_date": null,
-      "time": "00:00",
-      "venue": "devendra para, Agartala, Tripura, India",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/da-biraj/200030766936213",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/da-biraj/200030766936213"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8yZTk3OTRjNWYzYTAzZDkxMzA1NjQxMzE3Y2NmNTcxOWM1OWI0ZmZmM2YzZmFkZDg4ZWI3MTJlMTZiYjc5OGE2LXJpbWctdzEyMDAtaDE2MDAtZGMxODE4MTgtZ21pcj92PTE3OTEwNDQyOTM.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "fishing special",
-      "date": "2027-01-01",
-      "end_date": null,
-      "time": "13:30",
-      "venue": "Krishna Nagar",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/fishing-special/200030802851946?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/fishing-special/200030802851946?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events3/banners/641aa5fbd75439b568fecd669a3d39046e0794ed891d245d48525c660c7423aa-rimg-w1200-h1600-dca8a898-gmir?v=1791436306",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "DA BIRAJ",
-      "date": "2027-01-01",
-      "end_date": null,
-      "time": "00:00",
-      "venue": "devendra para, Agartala, Tripura, India",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/da-biraj/200030766936213?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/da-biraj/200030766936213?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events1/banners/2e9794c5f3a03d91305641317ccf5719c59b4fff3f3fadd88eb712e16bb798a6-rimg-w1200-h1600-dc181818-gmir?v=1791044293",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "pending_human_approval"
     },
     {
@@ -288,55 +120,7 @@
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Prabashi Tripurabashi Summit 3.0",
-      "date": "2027-01-10",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/prabashi-tripurabashi-summit-30/200031185355740?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/prabashi-tripurabashi-summit-30/200031185355740?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events3/banners/ca6c6bed384f1c407dc8ae771d39b9d8dd90bcf2b8e9a82754922e125f4ccc52-rimg-w1200-h628-dc181858-gmir?v=1796146359",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Indian Youth Parliament - Tripura North East National Session- 2027",
-      "date": "2027-01-19",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/indian-youth-parliament-tripura-north-east-national-session-2027-tickets/80003304082761?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/indian-youth-parliament-tripura-north-east-national-session-2027-tickets/80003304082761?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn2.allevents.in/thumbs/thumb6a7ae1d81b8f2.jpg",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "pending_human_approval"
     },
     {
@@ -360,55 +144,32 @@
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "pending_human_approval"
     },
     {
-      "title": "Sreemangal Half Marathon 2027",
-      "date": "2027-01-29",
-      "end_date": "2027-01-29",
-      "time": "06:00",
-      "venue": "Sreemangal",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/sreemangal-half-marathon-2027/200030827743602?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/sreemangal-half-marathon-2027/200030827743602?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events10/banners/2c6c1dd1040f325a7168cc4c554c0d6c68e7026662e2a2b2b86545cccd540945-rimg-w1200-h655-dc080808-gmir?v=1791852182",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Indian Youth Parliament : Tripura National Session-2027",
+      "title": "Indian Youth Parliament: Tripura National Session 2027",
       "date": "2027-02-11",
-      "end_date": null,
+      "end_date": "2027-02-13",
       "time": null,
-      "venue": "Agartala",
+      "venue": "Tripura Legislative Assembly, Agartala",
       "scope": "agartala",
-      "category": "community",
+      "category": "youth",
       "url": "https://allevents.in/agartala/indian-youth-parliament-tripura-national-session-2027/100002004813957515?ref=faq",
       "domain": "allevents.in",
       "tier": "aggregator",
       "sources": [
-        "allevents.in|https://allevents.in/agartala/indian-youth-parliament-tripura-national-session-2027/100002004813957515?ref=faq"
+        "allevents.in|https://allevents.in/agartala/indian-youth-parliament-tripura-national-session-2027/100002004813957515?ref=faq",
+        "allevents.in|https://allevents.in/agartala/indian-youth-parliament-tripura-north-east-national-session-2027-tickets/80003304082761?ref=faq"
       ],
       "source_count": 1,
       "poster_image": "https://cdn-az.allevents.in/events3/banners/364622a8c3f2fd015b4eb4db3de67e51ae9dc7082509b5b0ddb1f3cc705be374-rimg-w1080-h1080-dc585848-gmir.jpg?v=1794682983",
       "origin": "direct-listing-link",
       "suggested_status": "confirmed",
       "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+        "Multiple aggregator listings confirm Tripura Legislative Assembly venue and Feb 11–13, 2027 dates for the Indian Youth Parliament Tripura National Session."
       ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "pending_human_approval"
     },
     {
@@ -432,127 +193,7 @@
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Maha Shivaratri",
-      "date": "2027-03-06",
-      "end_date": null,
-      "time": "00:00",
-      "venue": "Udaipur City",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/maha-shivaratri/200031231595528?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/maha-shivaratri/200031231595528?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events1/banners/343975424fb766600fb53857130c805742b7d1b34a92467d9bf8ce00b79cd0d3-rimg-w1200-h1599-dcf8f8f8-gmir?v=1796599887",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Laureates Playhouse 🫟🫟",
-      "date": "2027-03-22",
-      "end_date": null,
-      "time": "12:30",
-      "venue": "Agartala, Tripura",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/laureates-playhouse-%F0%9F%AB%9F%F0%9F%AB%9F/200030952771127",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/laureates-playhouse-%F0%9F%AB%9F%F0%9F%AB%9F/200030952771127"
-      ],
-      "source_count": 1,
-      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Laureates+Playhouse+%F0%9F%AB%9F%F0%9F%AB%9F&date=Mon+Mar+22+2027+at+12%3A30+pm&bg=3",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Sreemangal Marathon 2027",
-      "date": "2027-03-26",
-      "end_date": "2027-03-26",
-      "time": "05:00",
-      "venue": "Sreemangal",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/sreemangal-marathon-2027/200030839094224",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/sreemangal-marathon-2027/200030839094224"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8xNTMwNjM2YzZhYmUwYzZmMjE3YjUxN2YzN2QwZmQ5YWY5MGRlN2U4NWFmODcwOTVmMTQ4MjUyYjMzMjdmNTY2LXJpbWctdzEyMDAtaDU1NC1kYzA4MDgwOC1nbWlyP3Y9MTc5MjA5MjU2MQ.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "EDUCATION",
-      "date": "2027-04-01",
-      "end_date": null,
-      "time": "00:00",
-      "venue": "NEAR BY NORTH GATE AGARTALA WEST TRIPURA 799001,WHATSAP AND CALL NOW @9862819221, Agartala, India 7990001, Tripura",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/education/200030828483916",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/education/200030828483916"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xZTMyOGMwYjc2ZGE0ZjMzMmUxYzVjMjAxZGI2ZDFmYjBlNzkxNmMyZWQzNmVlODQ1ZDEwODhhOTU4MDU2Zjk2LXJpbWctdzEyMDAtaDEwMzUtZGNmOGY4ZjgtZ21pcj92PTE3OTE4NjkyOTY.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Independence day",
-      "date": "2027-07-04",
-      "end_date": null,
-      "time": "07:30",
-      "venue": "Badharghat",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/independence-day/200031180426353",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/independence-day/200031180426353"
-      ],
-      "source_count": 1,
-      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Independence+day+&date=Sun+Jul+04+2027+at+07%3A30+am&bg=4",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "fallback",
+      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
       "status": "pending_human_approval"
     }
   ]

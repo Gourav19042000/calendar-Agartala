@@ -1,11 +1,15 @@
 {
-  "generated_at": "2026-12-14T00:22:36",
+  "generated_at": "2026-12-14T07:40:51",
   "health": {
     "news.google.com": {
-      "attempts": 24,
-      "ok": 24,
+      "attempts": 28,
+      "ok": 28,
       "errors": [],
       "statuses": [
+        200,
+        200,
+        200,
+        200,
         200,
         200,
         200,
@@ -32,14 +36,14 @@
         200
       ]
     },
-    "enewstime.in": {
-      "attempts": 3,
-      "ok": 3,
-      "errors": [],
+    "northeasttoday.in": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://northeasttoday.in/feed"
+      ],
       "statuses": [
-        200,
-        200,
-        200
+        403
       ]
     },
     "www.eastmojo.com": {
@@ -50,13 +54,11 @@
         200
       ]
     },
-    "northeasttoday.in": {
-      "attempts": 3,
-      "ok": 3,
+    "enewstime.in": {
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
-        200,
         200
       ]
     },
@@ -70,44 +72,13 @@
     },
     "nenow.in": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.aninews.in": {
-      "attempts": 2,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.aninews.in/news/national/general-news/agartala-tea-auction-centre-to-boost-tri",
-        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-matabari-witnesses-massive-devot"
+        "TimeoutError: The read operation timed out https://nenow.in/feed"
       ],
-      "statuses": [
-        403,
-        403
-      ]
+      "statuses": []
     },
     "www.indiatodayne.in": {
-      "attempts": 4,
-      "ok": 4,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200,
-        200
-      ]
-    },
-    "timesofindia.indiatimes.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "tripuratimes.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -124,75 +95,19 @@
         200
       ]
     },
-    "firstdespatch.com": {
-      "attempts": 4,
-      "ok": 4,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200,
-        200
-      ]
-    },
-    "www.tripurastarnews.com": {
-      "attempts": 3,
-      "ok": 3,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200
-      ]
-    },
-    "assamtribune.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "theprint.in": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "tripurachronicle.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.flightradar24.com": {
+    "www.aninews.in": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.flightradar24.com/data/airports/1555/agartala-airport"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.ndtv.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.ndtv.com/gold-rate/gold-price-agartala"
+        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carniv"
       ],
       "statuses": [
         403
       ]
     },
     "allevents.in": {
-      "attempts": 37,
-      "ok": 37,
+      "attempts": 36,
+      "ok": 36,
       "errors": [],
       "statuses": [
         200,
@@ -230,8 +145,17 @@
         200,
         200,
         200,
-        200,
         200
+      ]
+    },
+    "www.eventbrite.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 405 https://www.eventbrite.com/d/india--agartala/events/"
+      ],
+      "statuses": [
+        405
       ]
     },
     "in.bookmyshow.com": {
@@ -246,29 +170,19 @@
     },
     "insider.in": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 502 https://insider.in/city/agartala"
-      ],
+      "ok": 1,
+      "errors": [],
       "statuses": [
-        502
+        200
       ]
     },
     "tripuratourism.gov.in": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.eventbrite.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error timed out> https://tripuratourism.gov.in/"
+      ],
+      "statuses": []
     },
     "www.bing.com": {
       "attempts": 14,
@@ -288,6 +202,159 @@
         200,
         200,
         200,
+        200
+      ]
+    },
+    "www.coach.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.coach.com/stores/fl/orlando/?msockid=10203d99b16a6d31033025b6b0446c68",
+        "HTTP 403 https://www.coach.com/stores/fl/orlando/4965-international-dr?msockid=10203d99b16a6d310330"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "www.chamberofcommerce.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.chamberofcommerce.com/business-directory/florida/orlando/fashion-accessories-s",
+        "HTTP 403 https://www.chamberofcommerce.com/business-directory/florida/orlando/fashion-accessories-s"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "www.storeopeninghours.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.storeopeninghours.com/coach-outlet-international-drive-orlando-fl"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.yellowpages.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.loc8nearme.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.mapquest.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.nice.org.uk": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.nice.org.uk/advice/esuom41",
+        "HTTP 403 https://www.nice.org.uk/guidance/ng10/chapter/1-Recommendations"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "pmc.ncbi.nlm.nih.gov": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "www.sciencedirect.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.sciencedirect.com/science/article/pii/S0020748926000192"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "dementia.co.uk": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "cardprice.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.upmc.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "doubleholo.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "cardboardalpha.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "buyanycards.co.uk": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.cardrake.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.myamericannurse.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
         200
       ]
     }
