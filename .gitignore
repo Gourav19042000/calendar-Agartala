@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+jobs/output/.gnews_cache.json
+jobs/backups/
+data/issue_reports.json

@@ -1,0 +1,295 @@
+{
+  "generated_at": "2026-12-14T00:22:36",
+  "health": {
+    "news.google.com": {
+      "attempts": 24,
+      "ok": 24,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "enewstime.in": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "www.eastmojo.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "northeasttoday.in": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "tripurastarnews.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "nenow.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.aninews.in": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.aninews.in/news/national/general-news/agartala-tea-auction-centre-to-boost-tri",
+        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-matabari-witnesses-massive-devot"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "www.indiatodayne.in": {
+      "attempts": 4,
+      "ok": 4,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "timesofindia.indiatimes.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "tripuratimes.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.sentinelassam.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "firstdespatch.com": {
+      "attempts": 4,
+      "ok": 4,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "www.tripurastarnews.com": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "assamtribune.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "theprint.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "tripurachronicle.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.flightradar24.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.flightradar24.com/data/airports/1555/agartala-airport"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.ndtv.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.ndtv.com/gold-rate/gold-price-agartala"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "allevents.in": {
+      "attempts": 37,
+      "ok": 37,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "in.bookmyshow.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://in.bookmyshow.com/agartala"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "insider.in": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 502 https://insider.in/city/agartala"
+      ],
+      "statuses": [
+        502
+      ]
+    },
+    "tripuratourism.gov.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.eventbrite.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.bing.com": {
+      "attempts": 14,
+      "ok": 14,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    }
+  }
+}

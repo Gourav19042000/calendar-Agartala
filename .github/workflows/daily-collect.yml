@@ -1,0 +1,61 @@
+name: Utsav Daily Crawlers, AI Curator & Watchdog
+
+on:
+  schedule:
+    # Daily 06:30 IST (01:00 UTC)
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      days_back:
+        description: "Days back for news window"
+        required: false
+        default: "3"
+
+permissions:
+  contents: write
+
+jobs:
+  collect-curate-watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Job 1A (Google News + Local Tripura RSS)
+        run: |
+          python3 jobs/job_google_news.py --days-back "${{ github.event.inputs.days_back || '3' }}" --max-fetch 50
+
+      - name: Run Job 1B (Bing + Ticketing & Aggregators)
+        run: |
+          python3 jobs/job_bing_ticketing.py --max-fetch 50
+
+      - name: Run AI Curator (clean, dedupe, verify, read social posters)
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          AI_MODEL: ${{ vars.AI_MODEL || 'nvidia/nemotron-3.5-super-vl:free' }}
+        run: |
+          python3 jobs/ai_curator.py
+
+      - name: Run Job 7 Watchdog & Backup
+        run: |
+          python3 jobs/job7_watchdog.py --strict-fail-on-zero
+
+      - name: Commit updated review queues
+        run: |
+          git config user.name "utsav-bot"
+          git config user.email "utsav-bot@users.noreply.github.com"
+          git add jobs/output/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: daily crawl + AI curation"
+            git pull --rebase --autostash origin "${{ github.ref_name }}" || true
+            git push
+          fi

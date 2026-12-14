@@ -1,0 +1,2 @@
+# Paste Instagram/Facebook post, reel or event URLs here - one per line.
+# Lines starting with # are ignored. Processed by: python3 job2_social.py collect
