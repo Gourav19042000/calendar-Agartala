@@ -1,32 +1,8 @@
 {
-  "generated_at": "2026-12-14T07:43:40",
-  "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "count": 5,
+  "generated_at": "2026-12-15T20:03:18",
+  "curated_by": "partial_fallback",
+  "count": 1,
   "events": [
-    {
-      "title": "West Tripura administration directs Agartala civic body to remove stray dogs from hospitals, schools",
-      "date": "2025-11-07",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.indiatodayne.in/tripura/story/west-tripura-administration-directs-agartala-civic-body-to-remove-stray-dogs-from-hospitals-schools-1486503-2026-12-11",
-      "domain": "indiatodayne.in",
-      "tier": "local-news",
-      "sources": [
-        "indiatodayne.in|https://www.indiatodayne.in/tripura/story/west-tripura-administration-directs-agartala-civic-body-to-remove-stray-dogs-from-hospitals-schools-1486503-2026-12-11"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cf-img-a-in.tosshub.com/lingo/itne/images/story/202612/6b1bd43738c6b-west-tripura-administration-directs-agartala-civic-body-to-remove-stray-dogs-from-hospitals--schools-11451087-16x9.png",
-      "origin": "gnews:concert",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "status": "needs_verification"
-    },
     {
       "title": "Nagaon Book Fair Opens at Nehrubali, Celebrating Literature and Culture - The Sentinel",
       "date": "2026-12-13",
@@ -48,79 +24,7 @@
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
       ],
-      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Barpeta to Host 5th National Book and Science Fair from December 12 to 20 - The Sentinel",
-      "date": "2026-12-12",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/barpeta-to-host-5th-national-book-and-science-fair-from-december-12-to-20",
-      "domain": "sentinelassam.com",
-      "tier": "local-news",
-      "sources": [
-        "sentinelassam.com|https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/barpeta-to-host-5th-national-book-and-science-fair-from-december-12-to-20"
-      ],
-      "source_count": 1,
-      "poster_image": "https://media.assettype.com/sentinelassam-english%2F2026-11-18%2Fr4yvs64o%2Fimage-2026-11-18T144734.147.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "origin": "gnews:book-fair",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "status": "needs_verification"
-    },
-    {
-      "title": "DA BIRAJ",
-      "date": "2027-01-01",
-      "end_date": null,
-      "time": "00:00",
-      "venue": "Devendra Para, Agartala, Tripura",
-      "scope": "agartala",
-      "category": "cultural",
-      "url": "https://allevents.in/agartala/da-biraj/200030766936213",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/da-biraj/200030766936213"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8yZTk3OTRjNWYzYTAzZDkxMzA1NjQxMzE3Y2NmNTcxOWM1OWI0ZmZmM2YzZmFkZDg4ZWI3MTJlMTZiYjc5OGE2LXJpbWctdzEyMDAtaDE2MDAtZGMxODE4MTgtZ21pcj92PTE3OTEwNDQyOTM.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "expected",
-      "reasons": [
-        "Aggregator listing with specific venue; title vague, needs confirmation of event nature and organizer."
-      ],
-      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Laureates Playhouse",
-      "date": "2027-03-22",
-      "end_date": null,
-      "time": "12:30",
-      "venue": "Agartala, Tripura",
-      "scope": "agartala",
-      "category": "cultural",
-      "url": "https://allevents.in/agartala/laureates-playhouse-%F0%9F%AB%9F%F0%9F%AB%9F/200030952771127",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/laureates-playhouse-%F0%9F%AB%9F%F0%9F%AB%9F/200030952771127"
-      ],
-      "source_count": 1,
-      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Laureates+Playhouse+%F0%9F%AB%9F%F0%9F%AB%9F&date=Mon+Mar+22+2027+at+12%3A30+pm&bg=3",
-      "origin": "direct-jsonld",
-      "suggested_status": "expected",
-      "reasons": [
-        "Aggregator listing with dynamic image; title suggests theatre/cultural event but lacks organizer details and specific venue."
-      ],
-      "curated_by": "partial_fallback+openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "curated_by": "partial_fallback",
       "status": "needs_verification"
     }
   ]

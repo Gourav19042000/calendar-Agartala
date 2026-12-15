@@ -1,50 +1,70 @@
 {
-  "generated_at": "2026-12-14T07:40:33",
+  "generated_at": "2026-12-15T19:59:06",
   "source": "google_news_and_local_rss",
   "year": null,
   "days_back": 3,
-  "raw_count": 6,
-  "count": 6,
+  "raw_count": 9,
+  "count": 7,
   "events": [
     {
-      "id": "cand_ac858d565eb5",
-      "title": "West Tripura administration directs Agartala civic body to remove stray dogs from hospitals, schools",
-      "url": "https://www.indiatodayne.in/tripura/story/west-tripura-administration-directs-agartala-civic-body-to-remove-stray-dogs-from-hospitals-schools-1486503-2026-12-11",
-      "domain": "indiatodayne.in",
-      "tier": "local-news",
-      "origin": "gnews:concert",
-      "published": "2026-12-11",
-      "fetch_status": 200,
-      "date_hint": "2025-11-07",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://cf-img-a-in.tosshub.com/lingo/itne/images/story/202612/6b1bd43738c6b-west-tripura-administration-directs-agartala-civic-body-to-remove-stray-dogs-from-hospitals--schools-11451087-16x9.png",
-      "text_excerpt": "West Tripura administration directs Agartala civic body to remove stray dogs from hospitals, schools - West Tripura administration directs Agartala civic body to remove stray dogs from hospitals, schools - Northeast India Today Aaj Tak GNTTV Lallantop Business Today Bangla Malayalam BT Bazaar Harper's Bazaar Sports Tak Sign In News Tripura West Tripura administration directs Agartala civic body to remove stray dogs from hospitals, schools West Tripura administration directs Agartala civic body to remove stray dogs from hospitals, schools Agartala's civic body has been directed to launch immediate drives to remove stray dogs from hospitals, schools, government offices and public parks over safety concerns. The West Tripura district administration has also ordered monthly reporting on the number of dogs captured, sterilised and relocated, in accordance with the Supreme Court's directions and animal birth control rules. Advertisement Tanmoy Chakraborty Dec 11, 2026 , Updated Dec 11, 2026, 4:16 PM IST Follow us: The West Tripura district administration has directed the Agartala Municipal Corporation (AMC) to immediately launch drives to capture stray dogs from hospitals, educational institutions, government offices and public parks across the municipal area, citing public safety concerns and the need to prevent dog-bite incidents. In an official communication to the AMC Municipal Commissioner, West Tripura District Magistrate and Collector Vishal Kumar referred to the Supreme Court's November 7, 2025, directions in Suo Motu Writ Petition (Civil) No. 5 of 2025, calling for strict compliance with the court's instructions on stray dogs in sensitive public and institutional premises. The communication flagged the scale of dog-bite incidents in the country, citing government data indicating that India records an average of more than 10,000 such cases every day. It also referred to World Health Organization estimates on dog bites and rabies-related deaths. The district administration has identified several institutions for priority action, including GBP Hospital, IGM Hospital, Umakanta Academy, Shishu Bihar Higher Secondary School, Auxilium Girls' School and Don Bosco School. The Civil Secretariat Complex and the District Magistrate's Office Complex have also been included in the list. The AMC has been asked to coordinate with heads of institutions, designated nodal officers and the Animal Resources Development Department (ARDD) to ensure that captured dogs are prop"
-    },
-    {
-      "id": "cand_ffbe4bac07e8",
-      "title": "Agartala to Host CPA Zone-III Conference on February 15–16, 2027, Tripura Set to Highlight Its Heritage and Tourism Potential",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMHRpejhmSV9WdUF0RzR3T25EcWxZcU1xMS1IU0Ezd0I5Tjc2X2s4RXdwbDFFSm1oRHI2QnRHUXFFSG9DQkhaalk0emNQb2NpQzZCRGtsX1lTX3R5VmN5Y2tTNFpuUFFYNXl3WGV1cXpXdVVVa19Dcnl3ZGdxU2NzcVdESlJ4ZjBJaHhIbk5LbTZ6T0I5SXdhSV9KZ2t5YjlGSS1ScUUxeVpyZGdTZFlPWTlxZzF1dnJTZlFXTWR3alZpMVY0Ukprcy1CZW9WQnl2REZkWEdGd0lRcV9sSUNpLUlLXzZMM1ZMSERocUhuVm0xQkRUcmNBMTA0S3NzeUJ1ZUkxYVpTSFhuWUQ2Wi03bVJzZVNxYWhUWmc?oc=5",
+      "id": "cand_31c0f644aeba",
+      "title": "Tripura Prepares for First-Ever Forest Carnival and Tring Festival",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUVjeHNsN2pfalJObm1qNHRyRmNLMlZZZlNOLWM1WWZFczcyYXQ3X2JWbzBINnloTkZKNWEtblNHXzdjOFlMZUNBV28zblBQdUwzTlhsZFFJeE55R3Q0dmJZeVRuNVp6OTQ0QWR0WXZPM08xM2dFOFhKdzFpSFZCOHA2WW83dzRnZ1dXcG1xQUlEUDRpalVfQndtUFHSAZwBQVVfeXFMUGVFY3hzbDdqX2pSTm5tajR0ckZjSzJWWWZTTi1jNVlmRXM3MmF0N19iVm8wSDZ5aE5GSjVhLW5TR183YzhZTGVDQVdvM25QUHVMM05YbGRRSXhOeUd0NHZiWXlUbjVaejk0NEFkdFl2TzNPMTNnRThYSncxaUhWQjhwNllvN3c0Z2dXV3BtcUFJRFA0aWpVX0J3bVBR?oc=5",
       "domain": "news.google.com",
       "tier": "other-web",
-      "origin": "gnews:to-host",
-      "published": "2026-12-11",
+      "origin": "gnews:events",
+      "published": "2026-12-14",
       "fetch_status": "gnews_unresolved",
-      "date_hint": "2027-02-15",
+      "date_hint": null,
       "end_date_hint": null,
       "time_hint": null,
-      "date_source": "explicit",
+      "date_source": null,
       "venue_hint": "",
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
       "poster_image": "",
       "text_excerpt": ""
+    },
+    {
+      "id": "cand_9b8ec5b7000a",
+      "title": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate",
+      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/",
+      "domain": "tripurachronicle.in",
+      "tier": "local-news",
+      "origin": "gnews:concert",
+      "published": "2026-12-15",
+      "fetch_status": 200,
+      "date_hint": "2026-12-16",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://tripurachronicle.in/media/2026/12/24-1.png",
+      "text_excerpt": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate - Tripura Chronicle Sign in Join Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Create an account Privacy Policy Sign up Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email Search Menu Tripura Chronicle Subscribe Now Menu Home Contact us Terms & Conditions Privacy Policy Search Search 18 C Agartala Tuesday, December 15, 2026 My account Get into your account. Login Register Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Get help Create an account Privacy Policy Create an account Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Local News Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate By: Abhishek Dey Date: December 15, 2026 Agartala, 15 th December 2026 : The Tourism Department, Government of Tripura, is set to organise the Unity Promo Fest-2026 at the Sports Complex Ground in Udaipur, Gomati district, on Wednesday, December 16. The grand inaugural programme will begin at 5 PM. Chief Minister Prof. (Dr.) Manik Saha will inaugurate the festival and attend as the chief guest. Speaker of the Tripura Legislative Assembly Ram Pada Jamatia and Finance Minister Pranajit Singha Roy will be present as guests of honour, while Tourism Minister Sushanta Chowdhury will also attend. The festival aims to celebrate Tripura’s rich heritage, cultural diversity and indigenous traditions through captivating cultural performances, an indigenous fashion show and other colourful programmes. A special live concert by acclaimed singer duo Sachet-Parampara will be the major attraction of the event. Several other dignitaries, including local MLAs, senior government officials, representatives of the district administration and social workers, are "
+    },
+    {
+      "id": "cand_b550467a16c4",
+      "title": "Agartala Hosts National Conference on AI-Powered Healthcare and Medical Technology",
+      "url": "https://enewstime.in/tripura-news/agartala-ai-powered-healthcare-conference-medical-healthnet-india-2026-111864.html",
+      "domain": "enewstime.in",
+      "tier": "local-news",
+      "origin": "gnews:to-host",
+      "published": "2026-12-15",
+      "fetch_status": 200,
+      "date_hint": "2026-12-15",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/AI-Healthcare-Tripura.jpg",
+      "text_excerpt": "Agartala Hosts National Conference on AI-Powered Healthcare and Medical Technology - ENewsTime Skip to content Tuesday, December 15, 2026 14°C Agartala Open menu Menu Close menu Search Open menu Menu Close menu Search Search ENewsTime Just in Bengal Mine Rescue: Army Team, Australian Specialists to Join Operation Tripura Use Grassroots Sports to Fight Youth Drug Abuse: Union MoS GBP Hospital Completes 12th and 13th Kidney Transplants in Tripura KIYG 2026: Shreyanshi Roy’s Five-Podium Surge Helps Tripura Win 12 Medals TUNF Militant Arrest: Rs 2 Lakh Cash, Extortion Notices Seized Bengal Mine Rescue: Army Team, Australian Specialists to Join Operation Tripura Use Grassroots Sports to Fight Youth Drug Abuse: Union MoS GBP Hospital Completes 12th and 13th Kidney Transplants in Tripura KIYG 2026: Shreyanshi Roy’s Five-Podium Surge Helps Tripura Win 12 Medals TUNF Militant Arrest: Rs 2 Lakh Cash, Extortion Notices Seized Agartala Hosts National Conference on AI-Powered Healthcare and Medical Technology ED By Enewstime Desk · Dec 15, 2026, 3:11 PM Dec 15, 3:11 PM · Updated: Upd. Dec 15, 2026, 3:12 PM Dec 15 A two-day national conference, Swasthya4All: AI-HealthNet India 2026, begins in Agartala on December 15 IIT Kharagpur and Techno College of Engineering Agartala are bringing healthcare professionals, technology experts, researchers and young entrepreneurs together in Agartala on December 15 and 16 to explore how Artificial Intelligence (AI), smart medical devices and advanced communication networks can improve healthcare access in remote, rural and tribal areas across India. Artificial Intelligence and advanced communication technologies could help bridge healthcare gaps in remote areas. A two-day national conference, Swasthya4All: AI-HealthNet India 2026 , began at Nazrul Kalakshetra in Agartala on Tuesday. The conference brings together doctors, engineers, researchers, academicians, industry representatives and young innovators. They will explore ways to make healthcare more accessible and affordable. The event will continue until December 16. IIT Kharagpur is organising the conference. Techno College of Engineering Agartala (TCEA) is hosting it locally. The conference theme is AI-Native Healthcare Networks, IoMT Innovation, and Research Collaboration for Tribal and Underprivileged Youth . It aims to develop technology-driven healthcare solutions for rural, remote and tribal communities. IIT Kharagpur Leads National Healthcare Technology Initiative Professor"
     },
     {
       "id": "cand_b6b670c9a78e",
@@ -65,6 +85,26 @@
       "price_hint": null,
       "poster_image": "",
       "text_excerpt": ""
+    },
+    {
+      "id": "cand_ac9381d8fd76",
+      "title": "Tripura to host first-ever Forest Carnival and Tring festival on December 21-22",
+      "url": "https://www.lokmattimes.com/national/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-21-22-a001-w01/",
+      "domain": "lokmattimes.com",
+      "tier": "other-web",
+      "origin": "gnews:to-host",
+      "published": "2026-12-13",
+      "fetch_status": 200,
+      "date_hint": "2026-12-21",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261213221731_202612.jpg",
+      "text_excerpt": "Tripura to host first-ever Forest Carnival and Tring festival on December 21-22 - www.lokmattimes.com Marathi | Hindi Download App Epaper Home City Latest News Cricket LT Premium National International Maharashtra Opinions Chhatrapati Sambhajinagar Nagpur Entertainment Photos Business Technology Sports Lifestyle Social Viral Lokmat Games Health City Trending Topics : Delimitation Bill Nipah Virus IPL 2027 Auction Maharashtra News Mumbai Local Bigg Boss 20 Home National Tripura to host first-ever Forest Carnival and Tring festival on December 21-22 Tripura to host first-ever Forest Carnival and Tring festival on December 21-22 By ANI | Updated: December 14, 2026 03:50 IST 2026-12-14T03:47:41+5:30 2026-12-14T03:50:13+5:30 Preferred on Preferred on Next Agartala is all set to host its first-ever Forest Carnival and Tring Festival on December 21 and 22 at ... Tripura to host first-ever Forest Carnival and Tring festival on December 21-22 Agartala is all set to host its first-ever Forest Carnival and Tring Festival on December 21 and 22 at the APC Playground in Bholagiri, near the Shaheed Bhagat Singh Youth Hostel. Forest Minister Animesh Debbarma recently visited the venue to review the ongoing preparations ahead of the two-day event. Speaking to the media, the Minister stated that the carnival aims to showcase the remarkable achievements of the Tripura Forest Department over the past 50 to 60 years. It will also bring together forest-based producers, farmers, Joint Forest Management Committees and other key stakeholders onto a single platform. The upcoming event will provide a vital platform for Joint Forest Management Committee members, representatives of the Indo-German Development Cooperation and the ELEMENT Project, and beneficiaries of various externally aided projects to showcase their daily activities, sustainable products, and valuable contributions to forest conservation. The grand carnival will highlight the rich culture, traditions, vibrant music, and artistic talents of various forest-dwelling communities. Cultural teams from different districts are scheduled to participate, giving urban residents a unique opportunity to understand the crucial role played by forest-dependent communities in protecting and conserving natural resources. The Minister further informed that retired Forest Department officials will be felicitated for their dedicated services. Around 30 to 40 distinguished personalities associated with forest areas, alongside young achiev"
     },
     {
       "id": "cand_9b213c6084f4",
@@ -105,34 +145,16 @@
       "price_hint": null,
       "poster_image": "https://media.assettype.com/english-sentinelassam%2Fimport%2Fh-upload%2F2022%2F10%2F27%2F406917-book-fair.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
       "text_excerpt": "Nagaon Book Fair Opens at Nehrubali, Celebrating Literature and Culture X Home Live Blog Breaking News Top Headlines Cities > Agartala Dibrugarh Imphal Itanagar Shillong Silchar Guwahati < NE News > Assam Arunachal Pradesh Manipur Meghalaya Mizoram Nagaland Sikkim Tripura < Sentinel Media > Sentinel TV Web Stories < Sports > Athletics Badminton Cricket Football Hockey Tennis Local Sports < Education > Competitive Examinations < Jobs > IBPS Clerk IBPS PO IBPS RRB IBPS SO Northeast Jobs SBI Clerk SBI PO SSC CGL SSC CHSL SSC JE SSC MTS SSC Stenographer Jobs in Assam Jobs in Rest of India Jobs in NE < Assam News Nagaon Book Fair Opens at Nehrubali, Celebrating Literature and Culture The ten-day Nagaon Book Fair began on Saturday at the historic Zubeen Garg Field in Nehrubali, on the banks of the Kolong river. Sentinel Digital Desk Published: 13th Dec, 2026 at 8:30 PM A CORRESPONDENT NAGAON: The ten-day Nagaon Book Fair began on Saturday at the historic Zubeen Garg Field in Nehrubali, on the banks of the Kolong river. Organised by the Kallol Cultural Organisation in collaboration with the Nagaon district administration, the fair celebrates the enduring spirit of books and literature. Inaugurating the fair, eminent writer and novelist Yeshe Dorjee Thongchi said that book fairs have successfully dispelled fears about the decline of printed books. Emphasising the need for legal agreements between authors and publishers, he observed that writers in Assam often face exploitation and are deprived of their rightful remuneration. Referring to the growing influence of digital reading, Thongchi said that many young readers continue to prefer printed books for a peaceful reading experience. “Books can never die,” he declared, while acknowledging Nagaon’s remarkable contribution to literature and culture. Welcoming the gathering, Nagaon Book Fair President and MLA Rupak Sarmah recalled Kallol’s pioneering role in introducing the book fair tradition at Nehrubali nearly three decades ago. The fair’s souvenir, edited by Dr Milan Neog, and Mahim Bora Birth Centenary Tribute Volume, edited by Shivananda Kakoti, were formally released on the occasion. Also read: Assam: Nagaon Book Fair from Dec 12, foundation stone laid"
-    },
-    {
-      "id": "cand_0fc5b022997a",
-      "title": "Barpeta to Host 5th National Book and Science Fair from December 12 to 20 - The Sentinel",
-      "url": "https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/barpeta-to-host-5th-national-book-and-science-fair-from-december-12-to-20",
-      "domain": "sentinelassam.com",
-      "tier": "local-news",
-      "origin": "gnews:book-fair",
-      "published": "2026-12-12",
-      "fetch_status": 200,
-      "date_hint": "2026-12-12",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://media.assettype.com/sentinelassam-english%2F2026-11-18%2Fr4yvs64o%2Fimage-2026-11-18T144734.147.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "text_excerpt": "Barpeta to Host 5th National Book and Science Fair from December 12 to 20 X Home Live Blog Breaking News Top Headlines Cities > Agartala Dibrugarh Imphal Itanagar Shillong Silchar Guwahati < NE News > Assam Arunachal Pradesh Manipur Meghalaya Mizoram Nagaland Sikkim Tripura < Sentinel Media > Sentinel TV Web Stories < Sports > Athletics Badminton Cricket Football Hockey Tennis Local Sports < Education > Competitive Examinations < Jobs > IBPS Clerk IBPS PO IBPS RRB IBPS SO Northeast Jobs SBI Clerk SBI PO SSC CGL SSC CHSL SSC JE SSC MTS SSC Stenographer Jobs in Assam Jobs in Rest of India Jobs in NE < Assam News Barpeta to Host 5th National Book and Science Fair from December 12 to 20 Barpeta’s nine-day book and science fair will feature literary seminars, science exhibitions, student competitions and cultural programmes. Sentinel Digital Desk Published: 12th Dec, 2026 at 11:44 AM A CORRESPONDENT BARPETA: The 5th National Barpeta Book and Science Fair 2026 will be held from December 12 to 20 at the Basistha Dev Sarma Kshetra in the Barpeta Municipality playground. Organised by the Barpeta Book Fair Committee, established in 2002 to promote reading habits and intellectual development among students, the nine-day event will feature literary seminars, science exhibitions, student competitions and cultural programmes. The fair will begin on December 12 at 9:30 am with the hoisting of the committee flag by its president and Assam Legislative Assembly Speaker Ranjeet Kumar Dass. Floral tributes will be paid to Basistha Dev Sarma, Sattriya artiste Narayan Chandra Oja and educationist Dr Naba Kumar Talukdar, led by Working President and Barpeta MLA Dipak Kumar Das. Former MLA Gunindra Nath Das will also offer Smriti Tarpan. The formal inauguration and souvenir release will take place on December 13 at 5 pm, with Chhattisgarh Governor Ramen Deka as the chief guest. Ranjeet Kumar Dass will preside over the function, while Dipak Kumar Das will attend as a distinguished guest. Barpeta District Commissioner Nabadeep Pathak and Barpeta Municipal Board Chairperson Chabilal Das will also participate. Seminars and academic discussions will be organised in collaboration with various educational and literary institutions throughout the fair. Also Read: Assam: Illegal liquor trade thrives despite enforcement in Kamrup"
     }
   ],
   "health": {
     "news.google.com": {
-      "attempts": 28,
-      "ok": 28,
+      "attempts": 30,
+      "ok": 30,
       "errors": [],
       "statuses": [
+        200,
+        200,
         200,
         200,
         200,
@@ -182,10 +204,11 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 1,
-      "ok": 1,
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
+        200,
         200
       ]
     },
@@ -205,20 +228,11 @@
       ],
       "statuses": []
     },
-    "www.indiatodayne.in": {
+    "tripurachronicle.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
       "statuses": [
-        200
-      ]
-    },
-    "www.sentinelassam.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
         200
       ]
     },
@@ -230,6 +244,22 @@
       ],
       "statuses": [
         403
+      ]
+    },
+    "www.sentinelassam.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.lokmattimes.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
       ]
     }
   }

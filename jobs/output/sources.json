@@ -1,11 +1,13 @@
 {
-  "generated_at": "2026-12-14T07:40:51",
+  "generated_at": "2026-12-15T19:59:25",
   "health": {
     "news.google.com": {
-      "attempts": 28,
-      "ok": 28,
+      "attempts": 30,
+      "ok": 30,
       "errors": [],
       "statuses": [
+        200,
+        200,
         200,
         200,
         200,
@@ -55,10 +57,11 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 1,
-      "ok": 1,
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
+        200,
         200
       ]
     },
@@ -78,20 +81,11 @@
       ],
       "statuses": []
     },
-    "www.indiatodayne.in": {
+    "tripurachronicle.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
       "statuses": [
-        200
-      ]
-    },
-    "www.sentinelassam.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
         200
       ]
     },
@@ -105,14 +99,27 @@
         403
       ]
     },
-    "allevents.in": {
-      "attempts": 36,
-      "ok": 36,
+    "www.sentinelassam.com": {
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
+        200
+      ]
+    },
+    "www.lokmattimes.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "allevents.in": {
+      "attempts": 33,
+      "ok": 33,
+      "errors": [],
+      "statuses": [
         200,
         200,
         200,
@@ -148,14 +155,12 @@
         200
       ]
     },
-    "www.eventbrite.com": {
+    "insider.in": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 405 https://www.eventbrite.com/d/india--agartala/events/"
-      ],
+      "ok": 1,
+      "errors": [],
       "statuses": [
-        405
+        200
       ]
     },
     "in.bookmyshow.com": {
@@ -168,12 +173,14 @@
         403
       ]
     },
-    "insider.in": {
+    "www.eventbrite.com": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
+      "ok": 0,
+      "errors": [
+        "HTTP 405 https://www.eventbrite.com/d/india--agartala/events/"
+      ],
       "statuses": [
-        200
+        405
       ]
     },
     "tripuratourism.gov.in": {
@@ -205,41 +212,29 @@
         200
       ]
     },
-    "www.coach.com": {
-      "attempts": 2,
+    "www.barrons.com": {
+      "attempts": 7,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.coach.com/stores/fl/orlando/?msockid=10203d99b16a6d31033025b6b0446c68",
-        "HTTP 403 https://www.coach.com/stores/fl/orlando/4965-international-dr?msockid=10203d99b16a6d310330"
+        "HTTP 401 https://www.barrons.com/articles/novo-stock-growth-plan-wegovy-ozempic-5d86fa59",
+        "HTTP 401 https://www.barrons.com/articles/nvidia-stock-alphabet-earnings-skhynix-3768645b",
+        "HTTP 401 https://www.barrons.com/articles/gld-options-trade-fed-interest-rates-elections-ad74ee3a",
+        "HTTP 401 https://www.barrons.com/articles/ai-stocks-meta-surges-chip-makers-tumble-4ec09cf3",
+        "HTTP 401 https://www.barrons.com/articles/jersey-mikes-stock-ipo-should-i-buy-f70af684",
+        "HTTP 401 https://www.barrons.com/articles/tesla-stock-price-cathie-wood-ark-d81fdb3e",
+        "HTTP 401 https://www.barrons.com/articles/chipotle-stock-potential-salmonella-outbreak-jalapenos-e1"
       ],
       "statuses": [
-        403,
-        403
+        401,
+        401,
+        401,
+        401,
+        401,
+        401,
+        401
       ]
     },
-    "www.chamberofcommerce.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.chamberofcommerce.com/business-directory/florida/orlando/fashion-accessories-s",
-        "HTTP 403 https://www.chamberofcommerce.com/business-directory/florida/orlando/fashion-accessories-s"
-      ],
-      "statuses": [
-        403,
-        403
-      ]
-    },
-    "www.storeopeninghours.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.storeopeninghours.com/coach-outlet-international-drive-orlando-fl"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.yellowpages.com": {
+    "finance.yahoo.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -247,110 +242,76 @@
         200
       ]
     },
-    "www.loc8nearme.com": {
-      "attempts": 1,
-      "ok": 1,
+    "help.marriott.com": {
+      "attempts": 8,
+      "ok": 8,
       "errors": [],
       "statuses": [
-        200
-      ]
-    },
-    "www.mapquest.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.nice.org.uk": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.nice.org.uk/advice/esuom41",
-        "HTTP 403 https://www.nice.org.uk/guidance/ng10/chapter/1-Recommendations"
-      ],
-      "statuses": [
-        403,
-        403
-      ]
-    },
-    "pmc.ncbi.nlm.nih.gov": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
         200,
         200
       ]
     },
-    "www.sciencedirect.com": {
+    "www.outlook.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.sciencedirect.com/science/article/pii/S0020748926000192"
+        "HTTP 417 https://www.outlook.com/"
+      ],
+      "statuses": [
+        417
+      ]
+    },
+    "fallout.fandom.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://fallout.fandom.com/wiki/Operation:_Sunburst",
+        "HTTP 403 https://fallout.fandom.com/wiki/NCR-Brotherhood_War"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "fallout-archive.fandom.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://fallout-archive.fandom.com/wiki/Operation_Sunburst"
       ],
       "statuses": [
         403
       ]
     },
-    "dementia.co.uk": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
+    "fallout.wiki": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://fallout.wiki/wiki/Operation:_Sunburst",
+        "HTTP 403 https://fallout.wiki/wiki/Brotherhood_War"
+      ],
       "statuses": [
-        200
+        403,
+        403
       ]
     },
-    "cardprice.com": {
+    "answers.microsoft.com": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
+      "ok": 0,
+      "errors": [
+        "HTTP 400 https://answers.microsoft.com/ja-jp/windows/forum/all/%E5%9B%9E%E5%BE%A9%E3%82%AD%E3%83%BC"
+      ],
       "statuses": [
-        200
+        400
       ]
     },
-    "www.upmc.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "doubleholo.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "cardboardalpha.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "buyanycards.co.uk": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.cardrake.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.myamericannurse.com": {
+    "steamcommunity.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
