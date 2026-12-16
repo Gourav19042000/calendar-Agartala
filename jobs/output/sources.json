@@ -1,13 +1,11 @@
 {
-  "generated_at": "2026-12-15T19:59:25",
+  "generated_at": "2026-12-16T12:03:49",
   "health": {
     "news.google.com": {
-      "attempts": 30,
-      "ok": 30,
+      "attempts": 28,
+      "ok": 28,
       "errors": [],
       "statuses": [
-        200,
-        200,
         200,
         200,
         200,
@@ -57,11 +55,10 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 2,
-      "ok": 2,
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
         200
       ]
     },
@@ -116,8 +113,8 @@
       ]
     },
     "allevents.in": {
-      "attempts": 33,
-      "ok": 33,
+      "attempts": 34,
+      "ok": 34,
       "errors": [],
       "statuses": [
         200,
@@ -152,14 +149,7 @@
         200,
         200,
         200,
-        200
-      ]
-    },
-    "insider.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
+        200,
         200
       ]
     },
@@ -181,6 +171,14 @@
       ],
       "statuses": [
         405
+      ]
+    },
+    "insider.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
       ]
     },
     "tripuratourism.gov.in": {
@@ -212,43 +210,11 @@
         200
       ]
     },
-    "www.barrons.com": {
-      "attempts": 7,
-      "ok": 0,
-      "errors": [
-        "HTTP 401 https://www.barrons.com/articles/novo-stock-growth-plan-wegovy-ozempic-5d86fa59",
-        "HTTP 401 https://www.barrons.com/articles/nvidia-stock-alphabet-earnings-skhynix-3768645b",
-        "HTTP 401 https://www.barrons.com/articles/gld-options-trade-fed-interest-rates-elections-ad74ee3a",
-        "HTTP 401 https://www.barrons.com/articles/ai-stocks-meta-surges-chip-makers-tumble-4ec09cf3",
-        "HTTP 401 https://www.barrons.com/articles/jersey-mikes-stock-ipo-should-i-buy-f70af684",
-        "HTTP 401 https://www.barrons.com/articles/tesla-stock-price-cathie-wood-ark-d81fdb3e",
-        "HTTP 401 https://www.barrons.com/articles/chipotle-stock-potential-salmonella-outbreak-jalapenos-e1"
-      ],
-      "statuses": [
-        401,
-        401,
-        401,
-        401,
-        401,
-        401,
-        401
-      ]
-    },
-    "finance.yahoo.com": {
-      "attempts": 1,
-      "ok": 1,
+    "support.microsoft.com": {
+      "attempts": 6,
+      "ok": 6,
       "errors": [],
       "statuses": [
-        200
-      ]
-    },
-    "help.marriott.com": {
-      "attempts": 8,
-      "ok": 8,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
         200,
         200,
         200,
@@ -257,65 +223,30 @@
         200
       ]
     },
-    "www.outlook.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 417 https://www.outlook.com/"
-      ],
-      "statuses": [
-        417
-      ]
-    },
-    "fallout.fandom.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://fallout.fandom.com/wiki/Operation:_Sunburst",
-        "HTTP 403 https://fallout.fandom.com/wiki/NCR-Brotherhood_War"
-      ],
-      "statuses": [
-        403,
-        403
-      ]
-    },
-    "fallout-archive.fandom.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://fallout-archive.fandom.com/wiki/Operation_Sunburst"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "fallout.wiki": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://fallout.wiki/wiki/Operation:_Sunburst",
-        "HTTP 403 https://fallout.wiki/wiki/Brotherhood_War"
-      ],
-      "statuses": [
-        403,
-        403
-      ]
-    },
-    "answers.microsoft.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 400 https://answers.microsoft.com/ja-jp/windows/forum/all/%E5%9B%9E%E5%BE%A9%E3%82%AD%E3%83%BC"
-      ],
-      "statuses": [
-        400
-      ]
-    },
-    "steamcommunity.com": {
+    "www.google.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
       "statuses": [
+        200
+      ]
+    },
+    "wikitravel.org": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://wikitravel.org/en/Agartala"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "learn.microsoft.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
         200
       ]
     }

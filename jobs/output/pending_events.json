@@ -1,32 +1,8 @@
 {
-  "generated_at": "2026-12-15T20:03:18",
+  "generated_at": "2026-12-16T12:06:55",
   "curated_by": "partial_fallback",
   "count": 17,
   "events": [
-    {
-      "title": "Agartala Hosts National Conference on AI-Powered Healthcare and Medical Technology",
-      "date": "2026-12-15",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://enewstime.in/tripura-news/agartala-ai-powered-healthcare-conference-medical-healthnet-india-2026-111864.html",
-      "domain": "enewstime.in",
-      "tier": "local-news",
-      "sources": [
-        "enewstime.in|https://enewstime.in/tripura-news/agartala-ai-powered-healthcare-conference-medical-healthnet-india-2026-111864.html"
-      ],
-      "source_count": 1,
-      "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/AI-Healthcare-Tripura.jpg",
-      "origin": "gnews:to-host",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
     {
       "title": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate",
       "date": "2026-12-16",
@@ -67,6 +43,30 @@
       ],
       "source_count": 1,
       "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy82NDEyYjVmODc4YjZkMWViMWZjYzhmYWE5NjI0NTE0YTU1OTNkMWQ4ZDIwNzAwOGJhMzY3MjIxYzI0OWFjNzI3LXJpbWctdzEyMDAtaDY4My1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzIwOTU5Mw.avif",
+      "origin": "direct-jsonld",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "BUY 1 GET 1 PROTEIN RUSH SPA",
+      "date": "2026-12-19",
+      "end_date": null,
+      "time": null,
+      "venue": "Durgabari Road., Agartala, India 799001, Tripura",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://allevents.in/agartala/buy-1-get-1-protein-rush-spa/200031303946338",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "sources": [
+        "allevents.in|https://allevents.in/agartala/buy-1-get-1-protein-rush-spa/200031303946338"
+      ],
+      "source_count": 1,
+      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9iNzcyZjM3YzQ1OWRhMDc0Y2M2MDgyMWJlNDM2Y2EwYjEyNTFhOTNlZDE5ZDYyOTYxODE3ZGY3OGI2Mjk1YmZiLXJpbWctdzk2MC1oOTYwLWRjZThlOGY4LWdtaXI_dj0xNzk3NDE0NTc4.avif",
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "reasons": [
