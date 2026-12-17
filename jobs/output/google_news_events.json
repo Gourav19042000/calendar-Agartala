@@ -1,11 +1,51 @@
 {
-  "generated_at": "2026-12-16T12:03:33",
+  "generated_at": "2026-12-17T06:51:10",
   "source": "google_news_and_local_rss",
   "year": null,
   "days_back": 3,
-  "raw_count": 8,
-  "count": 6,
+  "raw_count": 13,
+  "count": 10,
   "events": [
+    {
+      "id": "cand_41096d8d4b05",
+      "title": "Special trains to run for Tripura Kaushal Mahotsav (Mega Job Fair) in Agartala on December 18",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYmdQckd3Rm03Qmh0X0ZDZFQ3aTdsNFJQUGluSF9nTWxQemtEQ3RUQjlVU3ZVck8zVTgzb296bFJiQjZrQThac29tTlBaUnd2eF9HdnRjRlpJRXF3Vk05cFNDdHUybGF5clBxcDBXQjFmT2tRcXl6MTBIaVd5TmY2ZFVQVTZYcm0xLTc1NndCamJkQV9VWlhBczNIYThJMXoxMVo2TmRWM2w4NU1GRHVDNzdWajdxeU4zTTgyN09uak9fUkRXWGlNWGdQbGRNYkhiSnB5V1Jad3NsQVNvaVp5ZVY5OXg?oc=5",
+      "domain": "news.google.com",
+      "tier": "other-web",
+      "origin": "gnews:events",
+      "published": "2026-12-17",
+      "fetch_status": "gnews_unresolved",
+      "date_hint": "2026-12-18",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
+    },
+    {
+      "id": "cand_e06c573d5323",
+      "title": "Agartala Hosts National AI Healthcare Conference to Expand Digital Health Services in Rural India",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUOFBEU2NCbktWUEE2M3RmLW9oNVJlWDg3TTN1QV9NTURVcXFjVGpHaXhscFdmaUotRDUxVjZsMUQwZURDMUVuV3F6blpmeVBJZjRJcl9PR1QtX3ZpRmU5SklWalVJY2dWcE1HS3FQOWVtSEhzdTV1clJxa2RGclJVVTVRdV9iOU5nTjIxUm9zeUtKV2hHM1hqOWd3cFVSYW9xbGVB0gHGAUFVX3lxTFBUZEhCR01ZRjdkT2dacVBSZWxnM1Bab2JNbURNa3Y5NVRkM1ZMOXlhbm9JZlNkX1pfS1NOS2JYanI1RndoMTVSakFDclNCdUJ3dFpheS1EX3VNTXQ4TUM0Tzg5Snh4TkZjbUM1TEVLRHN1N1JELWFpYzVzMjlmUlFJS1V1d3I4dFlKaHF4R2NHaEZyU0FLWl9Sb0d3VUh1VUxVZGJRU2lrY1FJZW9XZlZhUnZDTjdjSDVCV19HVDFMVnAwUlJJZw?oc=5",
+      "domain": "news.google.com",
+      "tier": "other-web",
+      "origin": "gnews:events",
+      "published": "2026-12-15",
+      "fetch_status": "gnews_unresolved",
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
+    },
     {
       "id": "cand_31c0f644aeba",
       "title": "Tripura Prepares for First-Ever Forest Carnival and Tring Festival",
@@ -25,26 +65,6 @@
       "price_hint": null,
       "poster_image": "",
       "text_excerpt": ""
-    },
-    {
-      "id": "cand_9b8ec5b7000a",
-      "title": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate",
-      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/",
-      "domain": "tripurachronicle.in",
-      "tier": "local-news",
-      "origin": "gnews:concert",
-      "published": "2026-12-15",
-      "fetch_status": 200,
-      "date_hint": "2026-12-16",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://tripurachronicle.in/media/2026/12/24-1.png",
-      "text_excerpt": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate - Tripura Chronicle Sign in Join Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Create an account Privacy Policy Sign up Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email Search Menu Tripura Chronicle Subscribe Now Menu Home Contact us Terms & Conditions Privacy Policy Search Search 18 C Agartala Tuesday, December 15, 2026 My account Get into your account. Login Register Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Get help Create an account Privacy Policy Create an account Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Local News Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate By: Abhishek Dey Date: December 15, 2026 Agartala, 15 th December 2026 : The Tourism Department, Government of Tripura, is set to organise the Unity Promo Fest-2026 at the Sports Complex Ground in Udaipur, Gomati district, on Wednesday, December 16. The grand inaugural programme will begin at 5 PM. Chief Minister Prof. (Dr.) Manik Saha will inaugurate the festival and attend as the chief guest. Speaker of the Tripura Legislative Assembly Ram Pada Jamatia and Finance Minister Pranajit Singha Roy will be present as guests of honour, while Tourism Minister Sushanta Chowdhury will also attend. The festival aims to celebrate Tripura’s rich heritage, cultural diversity and indigenous traditions through captivating cultural performances, an indigenous fashion show and other colourful programmes. A special live concert by acclaimed singer duo Sachet-Parampara will be the major attraction of the event. Several other dignitaries, including local MLAs, senior government officials, representatives of the district administration and social workers, are "
     },
     {
       "id": "cand_72d2ef3bc218",
@@ -67,14 +87,34 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_b6b670c9a78e",
-      "title": "Tripura to host first-ever Forest Carnival and Tring festival on December 21–22",
-      "url": "https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-2182112220261214034741/",
-      "domain": "aninews.in",
-      "tier": "local-news",
+      "id": "cand_0be1266b87c9",
+      "title": "Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral",
+      "url": "https://boroktimes.com/tripura-bjp-removes-agartala-mandal-leader-after-controversial-video-goes-viral/",
+      "domain": "boroktimes.com",
+      "tier": "other-web",
+      "origin": "gnews:show",
+      "published": "2026-12-15",
+      "fetch_status": 200,
+      "date_hint": "2026-12-17",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://boroktimes.com/wp-content/uploads/2023/05/Logo-05.png",
+      "text_excerpt": "Tripura BJP Removes Agartala Leader After Video Sign in HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Sign in Welcome! Log into your account your username your password Forgot your password? Privacy Policy Password recovery Recover your password your email Search NewsWeek PRO Facebook Instagram X Youtube Thursday, December 17, 2026 Search HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT TOP STORIES North Tripura: Medicines Worth Lakhs Allegedly Left Unprotected During Panisagar Hospital Demolition Tripura National Highway Projects Face Delays, Gadkari Reviews Progress of 13 Road Works Assam election spending: ADR reveals poll costs now Tripura Gramin Bank Holds Customer Meet in South Tripura, 71 Customers Share Suggestions Assam Drug Crackdown Records 18,181 Cases Since 2021 Tripura to Host Northeast India’s First Kaushal Mahotsav, Offering Over 9,000 Job Vacancies Assam Rifles and Customs Seize 4.8 Kg Yaba Tablets Worth ₹4.8 Crore in Tripura HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Home News Tripura News Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral News Tripura News Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral By Boyar Debbarma - December 15, 2026 0 Facebook X Pinterest WhatsApp Ads The Bharatiya Janata Party (BJP) in Tripura has removed Tapan Bhattacharya from his organisational post after a video purportedly showing him in an intoxicated condition and making derogatory remarks about senior party leaders circulated widely on social media. The party has also issued him a show-cause notice, asking him to explain his alleged conduct within five days. Bhattacharya headed the BJP’s 6-Agartala mandal in Sadar (Town) district. According to the notice, the party leadership considers the alleged behaviour unacceptable for a responsible office-bearer. Meanwhile, the BJP has temporarily relieved him of his organisational responsibilities pending his explanation. Read More: Northeast Frontier Railway Adds Over 80 New Train Services in 12 Years – Borok Times Person involved: Tapan Bhattacharya Party: Bharatiya Janata Party (BJP) Former position: President of the 6-Agartala mandal Location: Sadar (Town) district, Agartala, Tripura Action taken: Removal from organisational post and issuance of a show-cause notice Response deadline: Five days from receipt of the notice Party leaders mentioned: State presi"
+    },
+    {
+      "id": "cand_048ac0b34626",
+      "title": "Tripura to host first-ever Forest Carnival and Tring festival on December 21-22",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlSHd4Rjd5ekpWYVp5N3p3Zzh1U1U4cmNydEVPS2s2RlB6VUVNY2JheVdJdHRwX3hSSlM4VWI3Q1F0MGZabDliSmc5cXJtVGxFc25HTHdBczhtYUhOSFlGSGQwcUgxbDdaMnk1OGhfYmktcVhDOHdaVDhxc1I4TWUwM2dLR1BrQWpRVHRtZHJlcVN4amdXdndoUWw5QkRKVzdqOFdlZ19jLU5PODdrbVpB0gHKAUFVX3lxTE9QSVFzd0c3MUxvQ0FjYmozVTl5Yi1EcWM2ZmVId3hGN3l6SlZhWnk3endnOHVTVThyY3J0RU9LazZGUHpVRU1jYmF5V0l0dHBfeFJKUzhVYjdDUXQwZlpsOWJKZzlxcm1UbEVzbkdMd0FzOG1hSE5IWUZIZDBxSDFsN1oyeTU4aF9iaS1xWEM4d1pUOHFzUjhNZTAzZ0tHUGtBalFUdG1kcmVxU3hqZ1d2d2hRbDlCREpXN2o4V2VnX2MtTk84N2ttWkE?oc=5",
+      "domain": "news.google.com",
+      "tier": "other-web",
       "origin": "gnews:to-host",
-      "published": "2026-12-13",
-      "fetch_status": 403,
+      "published": "2026-12-14",
+      "fetch_status": "gnews_unresolved",
       "date_hint": "2026-12-21",
       "end_date_hint": null,
       "time_hint": null,
@@ -87,35 +127,35 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_ac9381d8fd76",
-      "title": "Tripura to host first-ever Forest Carnival and Tring festival on December 21-22",
-      "url": "https://www.lokmattimes.com/national/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-21-22-a001-w01/",
-      "domain": "lokmattimes.com",
+      "id": "cand_5a3469ac01b4",
+      "title": "Unity Promo Fest Begins in Udaipur, CM Dr Manik Saha Said This Event Will Connect Tripura With the Rest of India and the World",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNanN2SXJrMGZvYkxqX3h4TndncEJLc1pOZmc5bEM1RERmcldFM0hoLW5XZzJpbnFJUTFkWUNYdG1RSDVaeU5MVXBIdDBXYkhRNE8tUzBYOUFQM1ExS3NuM05LTGQta0dpZk1sYmhLZXBhSVRleFRtVm9OTnNiZFB3em51M01yYWUzbGpycWJXRXYyaktZM1UzT01pa0l2Tm9iZVBVSGo4M0JYa3lvTG9YVk9pTDA1R1A3VzZvcXVFakNXMlZPVTdQWmNFRzJkUzE2amRBOVV0MlRFcmRzbEFST3p0WldJeVN6ZVM1dzQ4UTMxcU5CN3hBWTBuWXdIdnNqdkQtYmU1YjVFMDF4WmdCV1JwS1k?oc=5",
+      "domain": "news.google.com",
       "tier": "other-web",
-      "origin": "gnews:to-host",
-      "published": "2026-12-13",
-      "fetch_status": 200,
-      "date_hint": "2026-12-21",
+      "origin": "gnews:tripura-tourism",
+      "published": "2026-12-17",
+      "fetch_status": "gnews_unresolved",
+      "date_hint": null,
       "end_date_hint": null,
       "time_hint": null,
-      "date_source": "explicit",
+      "date_source": null,
       "venue_hint": "",
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261213221731_202612.jpg",
-      "text_excerpt": "Tripura to host first-ever Forest Carnival and Tring festival on December 21-22 - www.lokmattimes.com Marathi | Hindi Download App Epaper Home City Latest News Cricket LT Premium National International Maharashtra Opinions Chhatrapati Sambhajinagar Nagpur Entertainment Photos Business Technology Sports Lifestyle Social Viral Lokmat Games Health City Trending Topics : Delimitation Bill Nipah Virus IPL 2027 Auction Maharashtra News Mumbai Local Bigg Boss 20 Home National Tripura to host first-ever Forest Carnival and Tring festival on December 21-22 Tripura to host first-ever Forest Carnival and Tring festival on December 21-22 By ANI | Updated: December 14, 2026 03:50 IST 2026-12-14T03:47:41+5:30 2026-12-14T03:50:13+5:30 Preferred on Preferred on Next Agartala is all set to host its first-ever Forest Carnival and Tring Festival on December 21 and 22 at ... Tripura to host first-ever Forest Carnival and Tring festival on December 21-22 Agartala is all set to host its first-ever Forest Carnival and Tring Festival on December 21 and 22 at the APC Playground in Bholagiri, near the Shaheed Bhagat Singh Youth Hostel. Forest Minister Animesh Debbarma recently visited the venue to review the ongoing preparations ahead of the two-day event. Speaking to the media, the Minister stated that the carnival aims to showcase the remarkable achievements of the Tripura Forest Department over the past 50 to 60 years. It will also bring together forest-based producers, farmers, Joint Forest Management Committees and other key stakeholders onto a single platform. The upcoming event will provide a vital platform for Joint Forest Management Committee members, representatives of the Indo-German Development Cooperation and the ELEMENT Project, and beneficiaries of various externally aided projects to showcase their daily activities, sustainable products, and valuable contributions to forest conservation. The grand carnival will highlight the rich culture, traditions, vibrant music, and artistic talents of various forest-dwelling communities. Cultural teams from different districts are scheduled to participate, giving urban residents a unique opportunity to understand the crucial role played by forest-dependent communities in protecting and conserving natural resources. The Minister further informed that retired Forest Department officials will be felicitated for their dedicated services. Around 30 to 40 distinguished personalities associated with forest areas, alongside young achiev"
+      "poster_image": "",
+      "text_excerpt": ""
     },
     {
-      "id": "cand_0bd5892ccd37",
-      "title": "Nagaon Book Fair Opens at Nehrubali, Celebrating Literature and Culture - The Sentinel",
-      "url": "https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/nagaon-book-fair-opens-at-nehrubali-celebrating-literature-and-culture",
-      "domain": "sentinelassam.com",
+      "id": "cand_9b8ec5b7000a",
+      "title": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate",
+      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/",
+      "domain": "tripurachronicle.in",
       "tier": "local-news",
-      "origin": "gnews:book-fair",
-      "published": "2026-12-13",
+      "origin": "gnews:tripura-tourism",
+      "published": "2026-12-15",
       "fetch_status": 200,
-      "date_hint": "2026-12-13",
+      "date_hint": "2026-12-16",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -123,20 +163,79 @@
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://media.assettype.com/english-sentinelassam%2Fimport%2Fh-upload%2F2022%2F10%2F27%2F406917-book-fair.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "text_excerpt": "Nagaon Book Fair Opens at Nehrubali, Celebrating Literature and Culture X Home Live Blog Breaking News Top Headlines Cities > Agartala Dibrugarh Imphal Itanagar Shillong Silchar Guwahati < NE News > Assam Arunachal Pradesh Manipur Meghalaya Mizoram Nagaland Sikkim Tripura < Sentinel Media > Sentinel TV Web Stories < Sports > Athletics Badminton Cricket Football Hockey Tennis Local Sports < Education > Competitive Examinations < Jobs > IBPS Clerk IBPS PO IBPS RRB IBPS SO Northeast Jobs SBI Clerk SBI PO SSC CGL SSC CHSL SSC JE SSC MTS SSC Stenographer Jobs in Assam Jobs in Rest of India Jobs in NE < Assam News Nagaon Book Fair Opens at Nehrubali, Celebrating Literature and Culture The ten-day Nagaon Book Fair began on Saturday at the historic Zubeen Garg Field in Nehrubali, on the banks of the Kolong river. Sentinel Digital Desk Published: 13th Dec, 2026 at 8:30 PM A CORRESPONDENT NAGAON: The ten-day Nagaon Book Fair began on Saturday at the historic Zubeen Garg Field in Nehrubali, on the banks of the Kolong river. Organised by the Kallol Cultural Organisation in collaboration with the Nagaon district administration, the fair celebrates the enduring spirit of books and literature. Inaugurating the fair, eminent writer and novelist Yeshe Dorjee Thongchi said that book fairs have successfully dispelled fears about the decline of printed books. Emphasising the need for legal agreements between authors and publishers, he observed that writers in Assam often face exploitation and are deprived of their rightful remuneration. Referring to the growing influence of digital reading, Thongchi said that many young readers continue to prefer printed books for a peaceful reading experience. “Books can never die,” he declared, while acknowledging Nagaon’s remarkable contribution to literature and culture. Welcoming the gathering, Nagaon Book Fair President and MLA Rupak Sarmah recalled Kallol’s pioneering role in introducing the book fair tradition at Nehrubali nearly three decades ago. The fair’s souvenir, edited by Dr Milan Neog, and Mahim Bora Birth Centenary Tribute Volume, edited by Shivananda Kakoti, were formally released on the occasion. Also read: Assam: Nagaon Book Fair from Dec 12, foundation stone laid"
+      "poster_image": "https://tripurachronicle.in/media/2026/12/24-1.png",
+      "text_excerpt": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate - Tripura Chronicle Sign in Join Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Create an account Privacy Policy Sign up Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email Search Menu Tripura Chronicle Subscribe Now Menu Home Contact us Terms & Conditions Privacy Policy Search Search 15 C Agartala Wednesday, December 16, 2026 My account Get into your account. Login Register Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Get help Create an account Privacy Policy Create an account Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Local News Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate By: Abhishek Dey Date: December 15, 2026 Agartala, 15 th December 2026 : The Tourism Department, Government of Tripura, is set to organise the Unity Promo Fest-2026 at the Sports Complex Ground in Udaipur, Gomati district, on Wednesday, December 16. The grand inaugural programme will begin at 5 PM. Chief Minister Prof. (Dr.) Manik Saha will inaugurate the festival and attend as the chief guest. Speaker of the Tripura Legislative Assembly Ram Pada Jamatia and Finance Minister Pranajit Singha Roy will be present as guests of honour, while Tourism Minister Sushanta Chowdhury will also attend. The festival aims to celebrate Tripura’s rich heritage, cultural diversity and indigenous traditions through captivating cultural performances, an indigenous fashion show and other colourful programmes. A special live concert by acclaimed singer duo Sachet-Parampara will be the major attraction of the event. Several other dignitaries, including local MLAs, senior government officials, representatives of the district administration and social workers, ar"
+    },
+    {
+      "id": "cand_0d64b1d121ec",
+      "title": "Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity",
+      "url": "https://enewstime.in/tripura-news/agartala-kaushal-mahotsav-9000-jobs-class-10-graduates-111930.html",
+      "domain": "enewstime.in",
+      "tier": "local-news",
+      "origin": "rss:enewstime-rss",
+      "published": "2026-12-16",
+      "fetch_status": 200,
+      "date_hint": "2026-12-18",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/Tripura-Minister-Santana-Chakma.jpg",
+      "text_excerpt": "Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity - ENewsTime Skip to content Thursday, December 17, 2026 21°C Agartala Open menu Menu Close menu Search Open menu Menu Close menu Search Search ENewsTime Just in Bengal Mine Disaster: Police Arrest Third Accused, Rescue Teams Reach Pillar 51 India-EU FTA Signed: Piyush Goyal Says Farmers, MSMEs Interests Protected Rashmi Jamatia Becomes First Indigenous Woman NIS Coach from Tripura Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity Tripura CM Pushes for Faster NH Projects During MoS Ajay Tamta’s State Visit Bengal Mine Disaster: Police Arrest Third Accused, Rescue Teams Reach Pillar 51 India-EU FTA Signed: Piyush Goyal Says Farmers, MSMEs Interests Protected Rashmi Jamatia Becomes First Indigenous Woman NIS Coach from Tripura Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity Tripura CM Pushes for Faster NH Projects During MoS Ajay Tamta’s State Visit Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity Job Fair Offers 9,000 Vacancies, Monthly Salaries Up to Rs 45,000 ED By Enewstime Desk · Dec 16, 2026, 11:12 PM Dec 16, 11:12 PM Industries and Commerce Minister Santana Chakma announced the recruitment initiative at a press conference at the Secretariat on December 16. A mega job fair, the first of its kind in the Northeast, Kaushal Mahotsav, is set to be held in Tripura . More than 50 companies will participate in the December 18 recruitment drive at Hapania International Exhibition Centre in Agartala, offering over 9,000 vacancies to candidates aged 18 and above with educational qualifications ranging from Class 10 and below to graduate degrees. Educational qualifications will not be a major barrier for job seekers attending the upcoming Kaushal Mahotsav in Agartala. The mega recruitment drive will offer employment opportunities to candidates with diverse academic backgrounds, ranging from Class 10 and below to diploma holders and university graduates. Scheduled for December 18, the event will bring more than 50 companies to the International Exhibition Centre at Hapania. Organisers expect the participating companies to offer over 9,000 vacancies across different sectors. Monthly salaries may range from Rs 9,000 to Rs 45,000, depending on the position and candidates’ qualifications. The initiative aims to connect Tripura’s unemployed youth directly with recruiters. It will also provide opportuniti"
+    },
+    {
+      "id": "cand_33d6f1e45b4e",
+      "title": "Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma.",
+      "url": "https://www.tripurastarnews.com/kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma/?utm_source=rss&utm_medium=rss&utm_campaign=kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma",
+      "domain": "tripurastarnews.com",
+      "tier": "local-news",
+      "origin": "rss:tripurastar-rss",
+      "published": "2026-12-17",
+      "fetch_status": 200,
+      "date_hint": "2026-12-18",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-9.03.38-AM.jpeg",
+      "text_excerpt": "Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma. - TRIPURA STAR NEWS Skip to content December 17, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Disaster Management Mock Drill Conducted At Kendriya Vidyalaya In Agartala. SIR Preparations Finalised In Sepahijala District, 94.32% Voter Mapping Completed. Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma. Awareness Programme Held On Building A Child Marriage-Free India And Women Empowerment. Barbeque Nation expands its Wings in Agartala,Tripura Launched its 1st Outlet in PRM Centre Point Mall, Motor Stand. Search for: Watch Online Home Tripura News Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma. Agartala Tripura News Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma. tripurastarnews30 December 17, 2026 Spread the love Agartala, Tripura, 16th of December, 2026 : The Kaushal Mahotsav Mega Job Fair will be organised on December 18 at the International Indoor Exhibition Centre in Hapania, Agartala. The job fair will remain open from 9:00 AM to 5:00 PM. Representatives from several reputed companies, including Maruti, Apollo Tyres, MRF and Reliance Jio, will participate in the event and offer employment opportunities to eligible candidates. Candidates with different educational qualifications will be eligible to participate in the job fair. These include candidates who have passed or not passed Class X, Class XII pass-outs, ITI holders, diploma holders in various disciplines and graduates from different academic streams. Applicants aged 18 years and above will be eligible to attend the job fair. This was announced by Santana Chakma, Minister for Industries and Commerce, Government of Tripura, during a press conference organised by the Directorate of Skill Development at the Press Conference Hall of the Secretariat today. During the press conference, Industries Minister Santwana Chakma stated that this would be the first and largest-ever Kaushal Mahotsav Mega Job Fair in the Northeast. She said that the state government’s objective is to build a self-reliant Tripur"
     }
   ],
   "health": {
     "news.google.com": {
-      "attempts": 28,
-      "ok": 28,
-      "errors": [],
+      "attempts": 34,
+      "ok": 27,
+      "errors": [
+        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20concert&hl=en-IN&gl=IN&ceid=IN:en",
+        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUO",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYmdQckd3Rm03Qmh0X0ZDZFQ3aTdsNFJQUGluS",
+        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUO",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlS",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlS",
+        "HTTP 429 https://news.google.com/rss/articles/CBMilAJBVV95cUxNanN2SXJrMGZvYkxqX3h4TndncEJLc1pOZmc5b"
+      ],
       "statuses": [
         200,
         200,
         200,
         200,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        429,
+        429,
         200,
         200,
         200,
@@ -151,16 +250,11 @@
         200,
         200,
         200,
+        429,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200
+        429,
+        429
       ]
     },
     "northeasttoday.in": {
@@ -175,13 +269,24 @@
     },
     "www.eastmojo.com": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
+      "ok": 0,
+      "errors": [
+        "HTTP 429 https://www.eastmojo.com/feed"
+      ],
       "statuses": [
-        200
+        429
       ]
     },
     "enewstime.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "nenow.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -197,13 +302,13 @@
         200
       ]
     },
-    "nenow.in": {
+    "boroktimes.com": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "TimeoutError: The read operation timed out https://nenow.in/feed"
-      ],
-      "statuses": []
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
     },
     "tripurachronicle.in": {
       "attempts": 1,
@@ -213,25 +318,7 @@
         200
       ]
     },
-    "www.aninews.in": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carniv"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.sentinelassam.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.lokmattimes.com": {
+    "www.tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],

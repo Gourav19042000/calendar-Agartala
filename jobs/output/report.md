@@ -1,17 +1,17 @@
-# AI Curator Report — 2026-12-16
+# AI Curator Report — 2026-12-17
 - Mode: `partial_fallback` · Raw candidates checked: 20
 - Ready for Job 5 approval (`pending_events.json`): **17**
 - Needs verification (`needs_verification.json`): **1**
 - Filtered/rejected by AI: **0**
 
 ## Pending Approval
-- **2026-12-16 — Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate** (confirmed) · Agartala · https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/
+- **2026-12-17 — Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral** (confirmed) · Agartala · https://boroktimes.com/tripura-bjp-removes-agartala-mandal-leader-after-controversial-video-goes-viral/
+- **2026-12-18 — Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity** (confirmed) · Agartala · https://enewstime.in/tripura-news/agartala-kaushal-mahotsav-9000-jobs-class-10-graduates-111930.html
+- **2026-12-18 — Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma.** (confirmed) · Agartala · https://www.tripurastarnews.com/kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma/?utm_source=rss&utm_medium=rss&utm_campaign=kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma
 - **2026-12-18 — Kaushal Mahotsav** (confirmed) · Hapania International Fair Ground · https://allevents.in/agartala/kaushal-mahotsav/200031287966114
 - **2026-12-19 — BUY 1 GET 1 PROTEIN RUSH SPA** (confirmed) · Durgabari Road., Agartala, India 799001, Tripura · https://allevents.in/agartala/buy-1-get-1-protein-rush-spa/200031303946338
 - **2026-12-19 — Study in Europe-Seminar.** (confirmed) · Habiganj · https://allevents.in/agartala/study-in-europe-seminar/200031090103914
-- **2026-12-20 — Tripuras Got Latent** (confirmed) · Agartala · https://allevents.in/agartala/tripuras-got-latent/4100031043451111?ref=faq
-- **2026-12-21 — Tripura to host first-ever Forest Carnival and Tring festival on December 21–22** (confirmed) · Agartala · https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-2182112220261214034741/
-- **2026-12-21 — Tripura to host first-ever Forest Carnival and Tring festival on December 21-22** (confirmed) · Agartala · https://www.lokmattimes.com/national/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-21-22-a001-w01/
+- **2026-12-20 — physical meetup** (confirmed) · Agartala, Udaipur, Tripura, India · https://allevents.in/agartala/physical-meetup/200031306447957
 - **2027-01-01 — fishing special** (confirmed) · Krishna Nagar · https://allevents.in/agartala/fishing-special/200030802851946
 - **2027-01-01 — DA BIRAJ** (confirmed) · devendra para, Agartala, Tripura, India · https://allevents.in/agartala/da-biraj/200030766936213
 - **2027-01-10 — Prabashi Tripurabashi Summit 3.0** (confirmed) · Agartala, Tripura, India · https://allevents.in/agartala/prabashi-tripurabashi-summit-30/200031185355740

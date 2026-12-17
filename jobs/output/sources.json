@@ -1,15 +1,34 @@
 {
-  "generated_at": "2026-12-16T12:03:49",
+  "generated_at": "2026-12-17T06:51:27",
   "health": {
     "news.google.com": {
-      "attempts": 28,
-      "ok": 28,
-      "errors": [],
+      "attempts": 34,
+      "ok": 27,
+      "errors": [
+        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20concert&hl=en-IN&gl=IN&ceid=IN:en",
+        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUO",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYmdQckd3Rm03Qmh0X0ZDZFQ3aTdsNFJQUGluS",
+        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUO",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlS",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlS",
+        "HTTP 429 https://news.google.com/rss/articles/CBMilAJBVV95cUxNanN2SXJrMGZvYkxqX3h4TndncEJLc1pOZmc5b"
+      ],
       "statuses": [
         200,
         200,
         200,
         200,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        429,
+        429,
         200,
         200,
         200,
@@ -24,16 +43,11 @@
         200,
         200,
         200,
+        429,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200
+        429,
+        429
       ]
     },
     "northeasttoday.in": {
@@ -48,13 +62,24 @@
     },
     "www.eastmojo.com": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
+      "ok": 0,
+      "errors": [
+        "HTTP 429 https://www.eastmojo.com/feed"
+      ],
       "statuses": [
-        200
+        429
       ]
     },
     "enewstime.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "nenow.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -70,13 +95,13 @@
         200
       ]
     },
-    "nenow.in": {
+    "boroktimes.com": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "TimeoutError: The read operation timed out https://nenow.in/feed"
-      ],
-      "statuses": []
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
     },
     "tripurachronicle.in": {
       "attempts": 1,
@@ -86,25 +111,7 @@
         200
       ]
     },
-    "www.aninews.in": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carniv"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.sentinelassam.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.lokmattimes.com": {
+    "www.tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -113,10 +120,11 @@
       ]
     },
     "allevents.in": {
-      "attempts": 34,
-      "ok": 34,
+      "attempts": 35,
+      "ok": 35,
       "errors": [],
       "statuses": [
+        200,
         200,
         200,
         200,
@@ -210,7 +218,57 @@
         200
       ]
     },
-    "support.microsoft.com": {
+    "quizlet.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://quizlet.com/309164479/arches-and-domes-flash-cards/",
+        "HTTP 403 https://quizlet.com/573769646/arches-and-domes-flash-cards/"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "brainly.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://brainly.com/question/66224715",
+        "HTTP 403 https://brainly.com/question/3424892"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "www.studocu.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.studocu.com/en-us/messages/question/12427894/an-arch-carries-the-thrust-of-wei"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "illustrarch.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.docs.google.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "docs.google.com": {
       "attempts": 6,
       "ok": 6,
       "errors": [],
@@ -223,7 +281,7 @@
         200
       ]
     },
-    "www.google.com": {
+    "app.docs.google.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -231,22 +289,64 @@
         200
       ]
     },
-    "wikitravel.org": {
+    "www.gauthmath.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "nmaahc.si.edu": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://wikitravel.org/en/Agartala"
+        "HTTP 403 https://nmaahc.si.edu/explore/stories/remembering-tulsa-before-massacre"
       ],
       "statuses": [
         403
       ]
     },
-    "learn.microsoft.com": {
+    "www.history.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
       "statuses": [
         200,
+        200
+      ]
+    },
+    "tulsahistory.org": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "RemoteDisconnected: Remote end closed connection without response https://tulsahistory.org/exhibit/a-century-later-greenwood-the-tulsa-race-massac"
+      ],
+      "statuses": []
+    },
+    "www.missedhistory.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 429 https://www.missedhistory.com/article/black-wall-street-before-massacre"
+      ],
+      "statuses": [
+        429
+      ]
+    },
+    "blogs.loc.gov": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.tulsalibrary.org": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
         200
       ]
     }

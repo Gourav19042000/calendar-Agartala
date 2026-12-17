@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-16T12:06:55",
+  "generated_at": "2026-12-17T06:55:18",
   "curated_by": "partial_fallback",
   "count": 1,
   "events": [
     {
-      "title": "Nagaon Book Fair Opens at Nehrubali, Celebrating Literature and Culture - The Sentinel",
-      "date": "2026-12-13",
+      "title": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate",
+      "date": "2026-12-16",
       "end_date": null,
       "time": null,
       "venue": "Agartala",
       "scope": "agartala",
       "category": "community",
-      "url": "https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/nagaon-book-fair-opens-at-nehrubali-celebrating-literature-and-culture",
-      "domain": "sentinelassam.com",
+      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/",
+      "domain": "tripurachronicle.in",
       "tier": "local-news",
       "sources": [
-        "sentinelassam.com|https://www.sentinelassam.com/amp/story/north-east-india-news/assam-news/nagaon-book-fair-opens-at-nehrubali-celebrating-literature-and-culture"
+        "tripurachronicle.in|https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/"
       ],
       "source_count": 1,
-      "poster_image": "https://media.assettype.com/english-sentinelassam%2Fimport%2Fh-upload%2F2022%2F10%2F27%2F406917-book-fair.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "origin": "gnews:book-fair",
+      "poster_image": "https://tripurachronicle.in/media/2026/12/24-1.png",
+      "origin": "gnews:tripura-tourism",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"

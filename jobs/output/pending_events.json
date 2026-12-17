@@ -1,25 +1,73 @@
 {
-  "generated_at": "2026-12-16T12:06:55",
+  "generated_at": "2026-12-17T06:55:18",
   "curated_by": "partial_fallback",
   "count": 17,
   "events": [
     {
-      "title": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate",
-      "date": "2026-12-16",
+      "title": "Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral",
+      "date": "2026-12-17",
       "end_date": null,
       "time": null,
       "venue": "Agartala",
       "scope": "agartala",
       "category": "community",
-      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/",
-      "domain": "tripurachronicle.in",
-      "tier": "local-news",
+      "url": "https://boroktimes.com/tripura-bjp-removes-agartala-mandal-leader-after-controversial-video-goes-viral/",
+      "domain": "boroktimes.com",
+      "tier": "other-web",
       "sources": [
-        "tripurachronicle.in|https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/"
+        "boroktimes.com|https://boroktimes.com/tripura-bjp-removes-agartala-mandal-leader-after-controversial-video-goes-viral/"
       ],
       "source_count": 1,
-      "poster_image": "https://tripurachronicle.in/media/2026/12/24-1.png",
-      "origin": "gnews:concert",
+      "poster_image": "https://boroktimes.com/wp-content/uploads/2023/05/Logo-05.png",
+      "origin": "gnews:show",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://enewstime.in/tripura-news/agartala-kaushal-mahotsav-9000-jobs-class-10-graduates-111930.html",
+      "domain": "enewstime.in",
+      "tier": "local-news",
+      "sources": [
+        "enewstime.in|https://enewstime.in/tripura-news/agartala-kaushal-mahotsav-9000-jobs-class-10-graduates-111930.html"
+      ],
+      "source_count": 1,
+      "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/Tripura-Minister-Santana-Chakma.jpg",
+      "origin": "rss:enewstime-rss",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma.",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://www.tripurastarnews.com/kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma/?utm_source=rss&utm_medium=rss&utm_campaign=kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma",
+      "domain": "tripurastarnews.com",
+      "tier": "local-news",
+      "sources": [
+        "tripurastarnews.com|https://www.tripurastarnews.com/kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma/?utm_source=rss&utm_medium=rss&utm_campaign=kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma"
+      ],
+      "source_count": 1,
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-9.03.38-AM.jpeg",
+      "origin": "rss:tripurastar-rss",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
@@ -100,70 +148,22 @@
       "status": "pending_human_approval"
     },
     {
-      "title": "Tripuras Got Latent",
+      "title": "physical meetup",
       "date": "2026-12-20",
       "end_date": null,
-      "time": null,
-      "venue": "Agartala",
+      "time": "13:30",
+      "venue": "Agartala, Udaipur, Tripura, India",
       "scope": "agartala",
       "category": "community",
-      "url": "https://allevents.in/agartala/tripuras-got-latent/4100031043451111?ref=faq",
+      "url": "https://allevents.in/agartala/physical-meetup/200031306447957",
       "domain": "allevents.in",
       "tier": "aggregator",
       "sources": [
-        "allevents.in|https://allevents.in/agartala/tripuras-got-latent/4100031043451111?ref=faq"
+        "allevents.in|https://allevents.in/agartala/physical-meetup/200031306447957"
       ],
       "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events4/banners/206ce8e0-eed1-11f1-8f68-25b36ee46704-rimg-w1200-h675-dc180808-gmir.jpg?v=1796271738",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Tripura to host first-ever Forest Carnival and Tring festival on December 21–22",
-      "date": "2026-12-21",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "tripura-state",
-      "category": "community",
-      "url": "https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-2182112220261214034741/",
-      "domain": "aninews.in",
-      "tier": "local-news",
-      "sources": [
-        "aninews.in|https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-2182112220261214034741/"
-      ],
-      "source_count": 1,
-      "poster_image": "",
-      "origin": "gnews:to-host",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Tripura to host first-ever Forest Carnival and Tring festival on December 21-22",
-      "date": "2026-12-21",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.lokmattimes.com/national/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-21-22-a001-w01/",
-      "domain": "lokmattimes.com",
-      "tier": "other-web",
-      "sources": [
-        "lokmattimes.com|https://www.lokmattimes.com/national/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-21-22-a001-w01/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261213221731_202612.jpg",
-      "origin": "gnews:to-host",
+      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zN2E1Y2Y0NDE3MmJkYzhiYzE2ZGJlZWNjN2MzMjQ0MGUzMzBhNWQxNjA1M2FkNDEzYzYwOTAwZDE5NTNjNTI5LXJpbWctdzExOTktaDEzMTItZGNmOGY4ZjgtZ21pcj92PTE3OTc0MjcxOTc.avif",
+      "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
