@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-18T06:11:56",
+  "generated_at": "2026-12-18T12:34:24",
   "health": {
     "news.google.com": {
-      "attempts": 58,
-      "ok": 58,
+      "attempts": 66,
+      "ok": 66,
       "errors": [],
       "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
         200,
         200,
         200,
@@ -67,13 +75,15 @@
       ]
     },
     "northeasttoday.in": {
-      "attempts": 2,
+      "attempts": 3,
       "ok": 0,
       "errors": [
         "HTTP 403 https://northeasttoday.in/feed",
+        "HTTP 403 https://northeasttoday.in/northeast/500-youth-delegates-from-seven-countries-23-states-att",
         "HTTP 403 https://northeasttoday.in/northeast/tripura-minister-sushanta-chowdhury-defends-unity-prom"
       ],
       "statuses": [
+        403,
         403,
         403
       ]
@@ -111,14 +121,6 @@
         200
       ]
     },
-    "t.co": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "www.aninews.in": {
       "attempts": 1,
       "ok": 0,
@@ -129,12 +131,11 @@
         403
       ]
     },
-    "tripurachronicle.in": {
-      "attempts": 2,
-      "ok": 2,
+    "t.co": {
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
         200
       ]
     },
@@ -147,7 +148,7 @@
         200
       ]
     },
-    "www.indiagazette.com": {
+    "tripurachronicle.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -165,7 +166,24 @@
         200
       ]
     },
-    "newsonair.gov.in": {
+    "utkarsh.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "sundayguardianlive.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.indiatodayne.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -227,6 +245,14 @@
         403
       ]
     },
+    "insider.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
     "www.eventbrite.com": {
       "attempts": 1,
       "ok": 0,
@@ -235,14 +261,6 @@
       ],
       "statuses": [
         405
-      ]
-    },
-    "insider.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
       ]
     },
     "tripuratourism.gov.in": {
@@ -274,150 +292,179 @@
         200
       ]
     },
-    "www.honorsociety.org": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.facebook.com": {
+    "www.redfin.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 400 https://www.facebook.com/holyfamilyacad/posts/senior-spotlight-congratulations-to-cecilia-"
+        "HTTP 405 https://www.redfin.com/NJ/Whiting/1800-Paterson-Ave-08759/home/37440678?msockid=0ce47c557b"
       ],
       "statuses": [
-        400
+        405
       ]
     },
-    "www.transparencyusa.org": {
+    "www.realtor.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.transparencyusa.org/az/contributor/707110?cycle=2017-to-now"
+        "HTTP 429 https://www.realtor.com/realestateandhomes-detail/1800-Paterson-Ave_Whiting_NJ_08759_M5315"
+      ],
+      "statuses": [
+        429
+      ]
+    },
+    "www.zillow.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.zillow.com/homedetails/1800-Paterson-Ave-Whiting-NJ-08759/39674268_zpid/?msock"
       ],
       "statuses": [
         403
       ]
     },
-    "www.linkedin.com": {
+    "www.homes.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 999 https://www.linkedin.com/in/cecilia-obernuefemann-b03855288"
+        "HTTP 403 https://www.homes.com/property/1800-paterson-ave-whiting-nj/sq37v10dcvqyt/?msockid=0ce47c5"
       ],
       "statuses": [
-        999
+        403
       ]
     },
-    "www.findagrave.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "archwayveritas.greatheartsamerica.org": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.numuki.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "images.southmountaincc.edu": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "smoothdraw.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.thecolor.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.games-kids.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "entdr4c.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.gamekidgame.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.stpaul.org.hk": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.consumer.org.hk": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "coloringgames.net": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "TimeoutError: The read operation timed out https://coloringgames.net/games/strawberry-shortcake/",
-        "TimeoutError: The read operation timed out https://coloringgames.net/image/princess-strawberry-shortcake-coloring-page/"
-      ],
-      "statuses": []
-    },
-    "www.mch.org.tw": {
+    "www.trulia.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "TimeoutError: The read operation timed out https://www.mch.org.tw/UserFiles/20100319009/%E9%BC%BB%E5%99%B4%E5%8A%91%E6%AD%A"
+        "HTTP 403 https://www.trulia.com/home/1800-paterson-ave-whiting-nj-08759-39674268"
       ],
-      "statuses": []
+      "statuses": [
+        403
+      ]
+    },
+    "www.newjerseyrealestatenetwork.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 410 https://www.newjerseyrealestatenetwork.com/property-search/detail/187/22602023/1800-paters"
+      ],
+      "statuses": [
+        410
+      ]
+    },
+    "cavyro.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.remax.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "saidmediagency.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.meta.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 400 https://www.meta.com/account-recovery-support/ai-support-assistant/",
+        "HTTP 400 https://www.meta.com/account-recovery-support/"
+      ],
+      "statuses": [
+        400,
+        400
+      ]
+    },
+    "www.alphr.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.alphr.com/messenger-you-cant-message-this-account/"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.cloudspress.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.cloudspress.com/how-to-fix-messenger-error-you-cant-message-this-account/"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "247wallst.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "recoveraccount.eu": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.newsminimalist.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 429 https://www.newsminimalist.com/articles/steve-ballmers-1989-margin-bet-on-microsoft-turned"
+      ],
+      "statuses": [
+        429
+      ]
+    },
+    "www.cerritosnewspaper.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.guidingtech.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.europesays.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.coldwellbankerhomes.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
     }
   }
 }

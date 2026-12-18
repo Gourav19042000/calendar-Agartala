@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T06:16:17",
+  "generated_at": "2026-12-18T12:38:38",
   "curated_by": "partial_fallback",
-  "count": 4,
+  "count": 7,
   "events": [
     {
       "title": "Tripura CM Saha hails BJP's Agartala civic poll win",
@@ -76,6 +76,54 @@
       "status": "needs_verification"
     },
     {
+      "title": "500 Youth Delegates from Seven Countries, 23 States Attend International Youth Festival in Tripura",
+      "date": null,
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "tripura-state",
+      "category": "community",
+      "url": "https://northeasttoday.in/northeast/500-youth-delegates-from-seven-countries-23-states-attend-international-youth-festival-in-tripura/",
+      "domain": "northeasttoday.in",
+      "tier": "local-news",
+      "sources": [
+        "northeasttoday.in|https://northeasttoday.in/northeast/500-youth-delegates-from-seven-countries-23-states-attend-international-youth-festival-in-tripura/"
+      ],
+      "source_count": 1,
+      "poster_image": "",
+      "origin": "gnews:festival",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Tripura CM Inaugurates 5th International Youth Festival 2026",
+      "date": "2026-12-17",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://utkarsh.com/current-affairs/national/art-and-culture/tripura-cm-inaugurates-5th-international-youth-festival-in-agartala",
+      "domain": "utkarsh.com",
+      "tier": "other-web",
+      "sources": [
+        "utkarsh.com|https://utkarsh.com/current-affairs/national/art-and-culture/tripura-cm-inaugurates-5th-international-youth-festival-in-agartala"
+      ],
+      "source_count": 1,
+      "poster_image": "https://apps-s3-prod.utkarshapp.com/admin_v1/admin_v1/current_affairs/28802087576_Tripura%20CM%20Opens%20Youth%20Festival.png",
+      "origin": "gnews:festival",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "needs_verification"
+    },
+    {
       "title": "Tripura Minister Sushanta Chowdhury Defends Unity Promo Fest, Says Tourism Growth and Employment Generation Are Key Objectives",
       "date": null,
       "end_date": null,
@@ -92,6 +140,30 @@
       "source_count": 1,
       "poster_image": "",
       "origin": "gnews:festival",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Tripura CM Inaugurates 5th International Youth Festival 2026",
+      "date": null,
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "tripura-state",
+      "category": "community",
+      "url": "https://utkarsh.com/hi/current-affairs/national/art-and-culture/tripura-cm-inaugurates-5th-international-youth-festival-in-agartala",
+      "domain": "utkarsh.com",
+      "tier": "other-web",
+      "sources": [
+        "utkarsh.com|https://utkarsh.com/hi/current-affairs/national/art-and-culture/tripura-cm-inaugurates-5th-international-youth-festival-in-agartala"
+      ],
+      "source_count": 1,
+      "poster_image": "https://apps-s3-prod.utkarshapp.com/admin_v1/admin_v1/current_affairs/28802087576_Tripura%20CM%20Opens%20Youth%20Festival.png",
+      "origin": "gnews:tripura-tourism",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"

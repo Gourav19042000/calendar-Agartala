@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T06:16:17",
+  "generated_at": "2026-12-18T12:38:38",
   "curated_by": "partial_fallback",
-  "count": 15,
+  "count": 12,
   "events": [
     {
       "title": "Agartala Hosts National AI Healthcare Conference to Expand Digital Health Services in Rural India",
@@ -20,30 +20,6 @@
       "source_count": 1,
       "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.46.58-PM.jpeg",
       "origin": "gnews:events",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Tripura CM Manik Saha inaugurates 5th International Youth Festival-Heritage Fest 2026 in Agartala",
-      "date": "2026-12-18",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://www.indiagazette.com/news/279510409/tripura-cm-manik-saha-inaugurates-5th-international-youth-festival-heritage-fest-2026-in-agartala",
-      "domain": "indiagazette.com",
-      "tier": "other-web",
-      "sources": [
-        "indiagazette.com|https://www.indiagazette.com/news/279510409/tripura-cm-manik-saha-inaugurates-5th-international-youth-festival-heritage-fest-2026-in-agartala"
-      ],
-      "source_count": 1,
-      "poster_image": "https://chitra-api.kreatio.com/api/v1/wps/b2b3c33/8418f5f8-eb35-42fe-b8b8-497620dbd9ac/0/ANI-20261217203910-600x315.jpg",
-      "origin": "gnews:festival",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
@@ -100,21 +76,45 @@
       "status": "pending_human_approval"
     },
     {
-      "title": "Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala",
+      "title": "Watch Video: Woman Allegedly Possessed By A Ghost Seen Laughing And Behaving Unusually Inside Agartala-Guwahati Train's Sleeper Coach - What Really Happened?",
       "date": "2026-12-18",
       "end_date": null,
       "time": null,
       "venue": "Agartala",
       "scope": "agartala",
       "category": "community",
-      "url": "https://newsonair.gov.in/tripura-cm-dr-manik-saha-inaugurates-5th-international-youth-festival-and-heritage-fest-in-agartala/",
-      "domain": "newsonair.gov.in",
-      "tier": "official-venue/govt",
+      "url": "https://sundayguardianlive.com/trending/watch-video-woman-allegedly-possessed-by-a-ghost-seen-laughing-and-behaving-unusually-inside-agartala-guwahati-trains-sleeper-coach-what-really-happened-337784/",
+      "domain": "sundayguardianlive.com",
+      "tier": "other-web",
       "sources": [
-        "newsonair.gov.in|https://newsonair.gov.in/tripura-cm-dr-manik-saha-inaugurates-5th-international-youth-festival-and-heritage-fest-in-agartala/"
+        "sundayguardianlive.com|https://sundayguardianlive.com/trending/watch-video-woman-allegedly-possessed-by-a-ghost-seen-laughing-and-behaving-unusually-inside-agartala-guwahati-trains-sleeper-coach-what-really-happened-337784/"
       ],
       "source_count": 1,
-      "poster_image": "",
+      "poster_image": "https://sundayguardianlive.com/wp-content/uploads/2026/12/agartala-guwahati-train.jpg",
+      "origin": "gnews:show",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Tripura Tourism Minister defends Unity Promo Fest, says it boosts tourism and local livelihoods",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://www.indiatodayne.in/tripura/story/tripura-tourism-minister-defends-unity-promo-fest-says-it-boosts-tourism-and-local-livelihoods-1489344-2026-12-18",
+      "domain": "indiatodayne.in",
+      "tier": "local-news",
+      "sources": [
+        "indiatodayne.in|https://www.indiatodayne.in/tripura/story/tripura-tourism-minister-defends-unity-promo-fest-says-it-boosts-tourism-and-local-livelihoods-1489344-2026-12-18"
+      ],
+      "source_count": 1,
+      "poster_image": "https://cf-img-a-in.tosshub.com/lingo/itne/images/story/202612/6b25159f5d958-ff-181437989-16x9.jpeg",
       "origin": "gnews:tripura-tourism",
       "suggested_status": "confirmed",
       "reasons": [
@@ -148,30 +148,6 @@
       "status": "pending_human_approval"
     },
     {
-      "title": "NHM holds state-level workshop on vaccination safety; RBSK wins first prize at Para Games exhibition",
-      "date": "2026-12-18",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://tripurachronicle.in/local-news/nhm-holds-state-level-workshop-on-vaccination-safety-rbsk-wins-first-prize-at-para-games-exhibition/",
-      "domain": "tripurachronicle.in",
-      "tier": "local-news",
-      "sources": [
-        "tripurachronicle.in|https://tripurachronicle.in/local-news/nhm-holds-state-level-workshop-on-vaccination-safety-rbsk-wins-first-prize-at-para-games-exhibition/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://tripurachronicle.in/media/2026/12/10-1.png",
-      "origin": "gnews:unity-promo",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
       "title": "Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity",
       "date": "2026-12-18",
       "end_date": null,
@@ -196,21 +172,21 @@
       "status": "pending_human_approval"
     },
     {
-      "title": "CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026.",
+      "title": "12th Edition Of Natyamancha Begins In Dharmanagar With The Message Of Humanity, Featuring Various Cultural Programmes.",
       "date": "2026-12-18",
       "end_date": null,
       "time": null,
       "venue": "Agartala",
       "scope": "agartala",
       "category": "community",
-      "url": "https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026/?utm_source=rss&utm_medium=rss&utm_campaign=cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026",
+      "url": "https://www.tripurastarnews.com/12th-edition-of-natyamancha-begins-in-dharmanagar-with-the-message-of-humanity-featuring-various-cultural-programmes/?utm_source=rss&utm_medium=rss&utm_campaign=12th-edition-of-natyamancha-begins-in-dharmanagar-with-the-message-of-humanity-featuring-various-cultural-programmes",
       "domain": "tripurastarnews.com",
       "tier": "local-news",
       "sources": [
-        "tripurastarnews.com|https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026/?utm_source=rss&utm_medium=rss&utm_campaign=cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026"
+        "tripurastarnews.com|https://www.tripurastarnews.com/12th-edition-of-natyamancha-begins-in-dharmanagar-with-the-message-of-humanity-featuring-various-cultural-programmes/?utm_source=rss&utm_medium=rss&utm_campaign=12th-edition-of-natyamancha-begins-in-dharmanagar-with-the-message-of-humanity-featuring-various-cultural-programmes"
       ],
       "source_count": 1,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-3.00.48-AM.jpeg",
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-4.45.52-PM.jpeg",
       "origin": "rss:tripurastar-rss",
       "suggested_status": "confirmed",
       "reasons": [
@@ -223,7 +199,7 @@
       "title": "Kaushal Mahotsav",
       "date": "2026-12-18",
       "end_date": "2026-12-18",
-      "time": "09:00",
+      "time": null,
       "venue": "Hapania International Fair Ground",
       "scope": "agartala",
       "category": "community",
@@ -283,54 +259,6 @@
       ],
       "source_count": 1,
       "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy85YTdjY2FmNTg3NjljNWFjYzIwMGQzZTRmNGZlYmU0NWFiNmRkZDIyN2I5NGYxOWRkZTk3ZTBmNTFlOGNmOWNlLXJpbWctdzExOTktaDEzMTItZGNmOGY4ZjgtZ21pcj92PTE3OTUyMTYzOTM.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "physical meetup",
-      "date": "2026-12-20",
-      "end_date": null,
-      "time": "13:30",
-      "venue": "Agartala, Udaipur, Tripura, India",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/physical-meetup/200031306447957",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/physical-meetup/200031306447957"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zN2E1Y2Y0NDE3MmJkYzhiYzE2ZGJlZWNjN2MzMjQ0MGUzMzBhNWQxNjA1M2FkNDEzYzYwOTAwZDE5NTNjNTI5LXJpbWctdzExOTktaDEzMTItZGNmOGY4ZjgtZ21pcj92PTE3OTc0MjcxOTc.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "fishing special",
-      "date": "2027-01-01",
-      "end_date": null,
-      "time": "13:30",
-      "venue": "Krishna Nagar",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/fishing-special/200030802851946",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/fishing-special/200030802851946"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82NDFhYTVmYmQ3NTQzOWI1NjhmZWNkNjY5YTNkMzkwNDZlMDc5NGVkODkxZDI0NWQ0ODUyNWM2NjBjNzQyM2FhLXJpbWctdzEyMDAtaDE2MDAtZGNhOGE4OTgtZ21pcj92PTE3OTE0MzYzMDY.avif",
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "reasons": [

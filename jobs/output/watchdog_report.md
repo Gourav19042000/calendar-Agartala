@@ -6,17 +6,17 @@
 
 ## Inventory & Health
 
-- `pending_events.json`: {'count': 15, 'generated_at': '2026-12-18T06:16:17'}
-- `needs_verification.json`: {'count': 4, 'generated_at': '2026-12-18T06:16:17'}
-- `google_news_events.json`: {'count': 19, 'generated_at': '2026-12-18T06:11:27'}
-- `bing_ticketing_events.json`: {'count': 50, 'generated_at': '2026-12-18T06:11:56'}
+- `pending_events.json`: {'count': 12, 'generated_at': '2026-12-18T12:38:38'}
+- `needs_verification.json`: {'count': 7, 'generated_at': '2026-12-18T12:38:38'}
+- `google_news_events.json`: {'count': 22, 'generated_at': '2026-12-18T12:34:04'}
+- `bing_ticketing_events.json`: {'count': 50, 'generated_at': '2026-12-18T12:34:24'}
 - `social_pending.json`: {'count': 0, 'generated_at': '2026-12-13T18:15:40'}
 - `published_events`: 32
 - `holidays`: 142
 
 ## Critical Sources
 
-- `news.google.com`: {'attempts': 58, 'ok': 58, 'statuses': [200]}
+- `news.google.com`: {'attempts': 66, 'ok': 66, 'statuses': [200]}
 - `allevents.in`: {'attempts': 37, 'ok': 37, 'statuses': [200]}
 - `www.bing.com`: {'attempts': 14, 'ok': 14, 'statuses': [200]}
 - `enewstime.in`: {'attempts': 2, 'ok': 2, 'statuses': [200]}
