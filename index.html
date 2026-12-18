@@ -5,7 +5,60 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#0F766E">
-<title>Utsav — Agartala Calendar · Holidays &amp; Verified City Events</title>
+<title>Utsav — Agartala Calendar 2026–2027 | Tripura Holidays &amp; Verified Events</title>
+<meta name="description" content="Official Tripura public holidays and verified Agartala city events for 2025–2028. Check Durga Puja, Kharchi Puja, Agartala Book Fair, Unity Promo Fest, concerts, and local festivals with source links.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Gourav">
+<meta name="geo.region" content="IN-TR">
+<meta name="geo.placename" content="Agartala, Tripura">
+<link rel="canonical" href="https://calendar-agartala-l4nq.netlify.app/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F766E'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle'%3E%F0%9F%AA%94%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Utsav — Agartala Calendar">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://calendar-agartala-l4nq.netlify.app/">
+<meta property="og:title" content="Utsav — Agartala Calendar 2026–2027 | Tripura Holidays &amp; Events">
+<meta property="og:description" content="Check Tripura official holidays and verified Agartala events — Durga Puja, Kharchi Puja, Book Fair, concerts &amp; festivals — all with source links.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Utsav — Agartala Calendar 2026–2027 | Tripura Holidays &amp; Events">
+<meta name="twitter:description" content="Tripura public holidays and verified Agartala events (2025–2028) with trusted source links.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Utsav — Agartala Calendar",
+      "alternateName": ["Agartala Calendar", "Tripura Holiday Calendar", "Agartala Events Calendar"],
+      "url": "https://calendar-agartala-l4nq.netlify.app/",
+      "description": "Tripura official holidays and verified Agartala city events calendar for 2025–2028.",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@type": "Person",
+        "name": "Gourav",
+        "url": "https://www.linkedin.com/in/gourav-kr-roy-875b80192/"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Utsav — Agartala Calendar",
+      "url": "https://calendar-agartala-l4nq.netlify.app/",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "All",
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Agartala, Tripura, India"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      }
+    }
+  ]
+}
+</script>
+<script id="ld-events" type="application/ld+json">{"@context":"https://schema.org","@graph":[]}</script>
 <style>
 :root{
  --bg:#F7F6F2; --surface:#fff; --surface2:#F0EFE9; --border:#E2DFD6; --border2:#CFCBBF;
@@ -924,11 +977,36 @@ document.addEventListener("keydown",e=>{
  else if(k==="n")openEvent(null,state.selected);else if(e.key==="ArrowLeft")step(-1);else if(e.key==="ArrowRight")step(1);
 });
 
+function updateSeoEventsSchema(list){
+ const el=document.getElementById("ld-events");
+ if(!el||!Array.isArray(list))return;
+ const graph=list.filter(ev=>ev&&ev.title&&ev.date&&ev.status!=="rejected").slice(0,40).map(ev=>{
+  const item={
+   "@type":"Event",
+   name:ev.title,
+   startDate:ev.date,
+   eventStatus:"https://schema.org/EventScheduled",
+   eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",
+   location:{
+    "@type":"Place",
+    name:ev.venue||"Agartala, Tripura",
+    address:{"@type":"PostalAddress",addressLocality:ev.locality||"Agartala",addressRegion:"Tripura",addressCountry:"IN"}
+   },
+   description:ev.description||ev.notes||("Verified event in Agartala, Tripura ("+ev.date+")."),
+   url:ev.url||"https://calendar-agartala-l4nq.netlify.app/"
+  };
+  if(ev.end_date)item.endDate=ev.end_date;
+  if(ev.artists)item.performer={"@type":"PerformingGroup",name:ev.artists};
+  return item;
+ });
+ el.textContent=JSON.stringify({"@context":"https://schema.org","@graph":graph});
+}
+
 async function refreshHostedData(){
  if(!location.protocol.startsWith("http"))return;
  try{
   const r=await fetch("./data/published_events.json",{cache:"no-store"});
-  if(r.ok){const d=await r.json();if(d&&Array.isArray(d.events)){setCityEvents(d.events);renderFilters();render()}}
+  if(r.ok){const d=await r.json();if(d&&Array.isArray(d.events)){setCityEvents(d.events);updateSeoEventsSchema(d.events);renderFilters();render()}}
  }catch(_){}
 }
 
@@ -936,11 +1014,19 @@ loadStore();
 state.view=["day","week","month"].includes(store.prefs.view)?store.prefs.view:"month";
 if(store.prefs.selectedDate)state.selected=store.prefs.selectedDate;
 (function(){const now=Date.now();Object.keys(store.notified||{}).forEach(k=>{if(now-(store.notified[k]||0)>2592e6)delete store.notified[k]});saveStore()})();
+if(Array.isArray(window.UTSAV_EVENTS))updateSeoEventsSchema(window.UTSAV_EVENTS);
 renderFilters();render();refreshHostedData();
 setInterval(checkReminders,30000);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkReminders()});
 let rT;addEventListener("resize",()=>{clearTimeout(rT);rT=setTimeout(()=>{if(state.view==="week")render()},200)});
 checkReminders();
 </script>
+<noscript>
+<section style="max-width:720px;margin:24px auto;padding:16px;font-family:sans-serif">
+<h1>Utsav — Agartala Calendar 2026–2027 (Tripura Holidays &amp; Verified City Events)</h1>
+<p>Check official Tripura government holidays (2025–2028) and verified events in Agartala, Tripura — including Durga Puja (Shashthi, Saptami, Ashtami, Navami, Vijaya Dashami, Maayer Gomon Carnival), Kharchi Puja, Garia Puja, Agartala Book Fair (Boimela), Tripura Unity Promo Fest, concerts, and local festivals with source links.</p>
+<p>Please enable JavaScript to view the interactive Day, Week, and Month calendar.</p>
+</section>
+</noscript>
 </body>
 </html>
