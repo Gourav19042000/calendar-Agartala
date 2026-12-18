@@ -1,34 +1,15 @@
 {
-  "generated_at": "2026-12-17T06:51:27",
+  "generated_at": "2026-12-18T06:11:56",
   "health": {
     "news.google.com": {
-      "attempts": 34,
-      "ok": 27,
-      "errors": [
-        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20concert&hl=en-IN&gl=IN&ceid=IN:en",
-        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUO",
-        "HTTP 429 https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYmdQckd3Rm03Qmh0X0ZDZFQ3aTdsNFJQUGluS",
-        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUO",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlS",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlS",
-        "HTTP 429 https://news.google.com/rss/articles/CBMilAJBVV95cUxNanN2SXJrMGZvYkxqX3h4TndncEJLc1pOZmc5b"
-      ],
+      "attempts": 58,
+      "ok": 58,
+      "errors": [],
       "statuses": [
         200,
         200,
         200,
         200,
-        429,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        429,
-        429,
-        429,
         200,
         200,
         200,
@@ -43,31 +24,66 @@
         200,
         200,
         200,
-        429,
         200,
         200,
-        429,
-        429
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
       ]
     },
     "northeasttoday.in": {
-      "attempts": 1,
+      "attempts": 2,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://northeasttoday.in/feed"
+        "HTTP 403 https://northeasttoday.in/feed",
+        "HTTP 403 https://northeasttoday.in/northeast/tripura-minister-sushanta-chowdhury-defends-unity-prom"
       ],
       "statuses": [
+        403,
         403
       ]
     },
     "www.eastmojo.com": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 429 https://www.eastmojo.com/feed"
-      ],
+      "ok": 1,
+      "errors": [],
       "statuses": [
-        429
+        200
       ]
     },
     "enewstime.in": {
@@ -95,7 +111,7 @@
         200
       ]
     },
-    "boroktimes.com": {
+    "t.co": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -103,7 +119,35 @@
         200
       ]
     },
+    "www.aninews.in": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-inaugurates-5th-in"
+      ],
+      "statuses": [
+        403
+      ]
+    },
     "tripurachronicle.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "boroktimes.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "www.indiagazette.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -112,6 +156,16 @@
       ]
     },
     "www.tripurastarnews.com": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "newsonair.gov.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -120,10 +174,12 @@
       ]
     },
     "allevents.in": {
-      "attempts": 35,
-      "ok": 35,
+      "attempts": 37,
+      "ok": 37,
       "errors": [],
       "statuses": [
+        200,
+        200,
         200,
         200,
         200,
@@ -218,41 +274,7 @@
         200
       ]
     },
-    "quizlet.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://quizlet.com/309164479/arches-and-domes-flash-cards/",
-        "HTTP 403 https://quizlet.com/573769646/arches-and-domes-flash-cards/"
-      ],
-      "statuses": [
-        403,
-        403
-      ]
-    },
-    "brainly.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://brainly.com/question/66224715",
-        "HTTP 403 https://brainly.com/question/3424892"
-      ],
-      "statuses": [
-        403,
-        403
-      ]
-    },
-    "www.studocu.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.studocu.com/en-us/messages/question/12427894/an-arch-carries-the-thrust-of-wei"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "illustrarch.com": {
+    "www.honorsociety.org": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -260,54 +282,53 @@
         200
       ]
     },
-    "www.docs.google.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "docs.google.com": {
-      "attempts": 6,
-      "ok": 6,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200,
-        200
-      ]
-    },
-    "app.docs.google.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.gauthmath.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "nmaahc.si.edu": {
+    "www.facebook.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://nmaahc.si.edu/explore/stories/remembering-tulsa-before-massacre"
+        "HTTP 400 https://www.facebook.com/holyfamilyacad/posts/senior-spotlight-congratulations-to-cecilia-"
+      ],
+      "statuses": [
+        400
+      ]
+    },
+    "www.transparencyusa.org": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.transparencyusa.org/az/contributor/707110?cycle=2017-to-now"
       ],
       "statuses": [
         403
       ]
     },
-    "www.history.com": {
+    "www.linkedin.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 999 https://www.linkedin.com/in/cecilia-obernuefemann-b03855288"
+      ],
+      "statuses": [
+        999
+      ]
+    },
+    "www.findagrave.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "archwayveritas.greatheartsamerica.org": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.numuki.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -316,39 +337,87 @@
         200
       ]
     },
-    "tulsahistory.org": {
+    "images.southmountaincc.edu": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "smoothdraw.com": {
       "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.thecolor.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.games-kids.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "entdr4c.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.gamekidgame.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.stpaul.org.hk": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.consumer.org.hk": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "coloringgames.net": {
+      "attempts": 2,
       "ok": 0,
       "errors": [
-        "RemoteDisconnected: Remote end closed connection without response https://tulsahistory.org/exhibit/a-century-later-greenwood-the-tulsa-race-massac"
+        "TimeoutError: The read operation timed out https://coloringgames.net/games/strawberry-shortcake/",
+        "TimeoutError: The read operation timed out https://coloringgames.net/image/princess-strawberry-shortcake-coloring-page/"
       ],
       "statuses": []
     },
-    "www.missedhistory.com": {
+    "www.mch.org.tw": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 429 https://www.missedhistory.com/article/black-wall-street-before-massacre"
+        "TimeoutError: The read operation timed out https://www.mch.org.tw/UserFiles/20100319009/%E9%BC%BB%E5%99%B4%E5%8A%91%E6%AD%A"
       ],
-      "statuses": [
-        429
-      ]
-    },
-    "blogs.loc.gov": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.tulsalibrary.org": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
+      "statuses": []
     }
   }
 }

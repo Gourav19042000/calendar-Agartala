@@ -1,11 +1,51 @@
 {
-  "generated_at": "2026-12-17T06:51:10",
+  "generated_at": "2026-12-18T06:11:27",
   "source": "google_news_and_local_rss",
   "year": null,
   "days_back": 3,
-  "raw_count": 13,
-  "count": 10,
+  "raw_count": 29,
+  "count": 19,
   "events": [
+    {
+      "id": "cand_12ba55a716eb",
+      "title": "Tripura CM Saha hails BJP's Agartala civic poll win",
+      "url": "https://t.co/LEzej52VSt",
+      "domain": "t.co",
+      "tier": "other-web",
+      "origin": "gnews:events",
+      "published": "2026-12-17",
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "https://www.nationpress.com/national/tripura-cm-hails-agartala-civic-poll-win"
+    },
+    {
+      "id": "cand_7b8207b04832",
+      "title": "Tripura CM Manik Saha inaugurates 5th International Youth Festival-Heritage Fest 2026 in Agartala",
+      "url": "https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-inaugurates-5th-international-youth-festival-heritage-fest-2026-in-agartala20261218020923/",
+      "domain": "aninews.in",
+      "tier": "local-news",
+      "origin": "gnews:events",
+      "published": "2026-12-17",
+      "fetch_status": 403,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
+    },
     {
       "id": "cand_41096d8d4b05",
       "title": "Special trains to run for Tripura Kaushal Mahotsav (Mega Job Fair) in Agartala on December 18",
@@ -27,14 +67,94 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_e06c573d5323",
+      "id": "cand_de49bc3d2fa0",
       "title": "Agartala Hosts National AI Healthcare Conference to Expand Digital Health Services in Rural India",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUOFBEU2NCbktWUEE2M3RmLW9oNVJlWDg3TTN1QV9NTURVcXFjVGpHaXhscFdmaUotRDUxVjZsMUQwZURDMUVuV3F6blpmeVBJZjRJcl9PR1QtX3ZpRmU5SklWalVJY2dWcE1HS3FQOWVtSEhzdTV1clJxa2RGclJVVTVRdV9iOU5nTjIxUm9zeUtKV2hHM1hqOWd3cFVSYW9xbGVB0gHGAUFVX3lxTFBUZEhCR01ZRjdkT2dacVBSZWxnM1Bab2JNbURNa3Y5NVRkM1ZMOXlhbm9JZlNkX1pfS1NOS2JYanI1RndoMTVSakFDclNCdUJ3dFpheS1EX3VNTXQ4TUM0Tzg5Snh4TkZjbUM1TEVLRHN1N1JELWFpYzVzMjlmUlFJS1V1d3I4dFlKaHF4R2NHaEZyU0FLWl9Sb0d3VUh1VUxVZGJRU2lrY1FJZW9XZlZhUnZDTjdjSDVCV19HVDFMVnAwUlJJZw?oc=5",
-      "domain": "news.google.com",
+      "url": "https://boroktimes.com/agartala-hosts-national-ai-healthcare-conference-to-expand-digital-health-services-in-rural-india/",
+      "domain": "boroktimes.com",
       "tier": "other-web",
       "origin": "gnews:events",
       "published": "2026-12-15",
-      "fetch_status": "gnews_unresolved",
+      "fetch_status": 200,
+      "date_hint": "2026-12-18",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.46.58-PM.jpeg",
+      "text_excerpt": "Agartala Hosts National AI Healthcare Conference Sign in HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Sign in Welcome! Log into your account your username your password Forgot your password? Privacy Policy Password recovery Recover your password your email Search NewsWeek PRO Facebook Instagram X Youtube Friday, December 18, 2026 Search HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT TOP STORIES Asom Jatiya Parishad Marks Sixth Foundation Day with Pledge to Protect Indigenous Rights Delimitation and Women’s Reservation Bill Sparks Debate Over Manipur’s Hill–Valley Representation Over 1,700 Archers Compete at All India Inter-University Championship in Tezpur Subansiri Gorkha Festival 2026 Lineup Announced Ahead of Year-End Celebrations in Assam Mizoram’s First-Ever Drone Show and Giant Christmas Tree Open Winter Festival 2026 in Aizawl Meghalaya Launches 2nd Edition of Shyntor Festival 2026 in Ri-Bhoi Assam Assembly Told 206 People Have Died in Inter-State Border Clashes HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Home News Tripura News Agartala Hosts National AI Healthcare Conference to Expand Digital Health Services in... News Tripura News Agartala Hosts National AI Healthcare Conference to Expand Digital Health Services in Rural India By Boyar Debbarma - December 15, 2026 0 Facebook X Pinterest WhatsApp Ads A two-day national conference titled ‘Swasthya4All: AI-HealthNet India 2026’ began at Nazrul Kalakshetra in Agartala on Tuesday, bringing together experts to explore how Artificial Intelligence (AI), modern communication technologies and the Internet of Medical Things (IoMT) can improve healthcare access. The conference aims to develop affordable, technology-driven healthcare solutions for remote, rural and tribal-dominated communities. IIT Kharagpur organised the event, while Techno College of Engineering Agartala (TCEA) serves as the local host. Higher Education Minister Kishor Barman attended the inaugural programme and encouraged students to embrace technology, research and innovation. The event also features discussions on digital health, remote monitoring, smart medical devices and opportunities for health-tech startups. Read More: TUNF Cadre Detained in North Tripura Key Facts Conference: Swasthya4All: AI-HealthNet India 2026 Location: Nazrul Kalakshetra, Agartala, Tripura Duration: Two days, December 15–16, 2026 Organiser: IIT Kharagpur Local host:"
+    },
+    {
+      "id": "cand_9b8ec5b7000a",
+      "title": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate",
+      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/",
+      "domain": "tripurachronicle.in",
+      "tier": "local-news",
+      "origin": "gnews:concert",
+      "published": "2026-12-15",
+      "fetch_status": 200,
+      "date_hint": "2026-12-16",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://tripurachronicle.in/media/2026/12/24-1.png",
+      "text_excerpt": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate - Tripura Chronicle Sign in Join Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Create an account Privacy Policy Sign up Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email Search Menu Tripura Chronicle Subscribe Now Menu Home Contact us Terms & Conditions Privacy Policy Search Search 14.2 C Agartala Friday, December 18, 2026 My account Get into your account. Login Register Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Get help Create an account Privacy Policy Create an account Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Local News Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate By: Abhishek Dey Date: December 15, 2026 Agartala, 15 th December 2026 : The Tourism Department, Government of Tripura, is set to organise the Unity Promo Fest-2026 at the Sports Complex Ground in Udaipur, Gomati district, on Wednesday, December 16. The grand inaugural programme will begin at 5 PM. Chief Minister Prof. (Dr.) Manik Saha will inaugurate the festival and attend as the chief guest. Speaker of the Tripura Legislative Assembly Ram Pada Jamatia and Finance Minister Pranajit Singha Roy will be present as guests of honour, while Tourism Minister Sushanta Chowdhury will also attend. The festival aims to celebrate Tripura’s rich heritage, cultural diversity and indigenous traditions through captivating cultural performances, an indigenous fashion show and other colourful programmes. A special live concert by acclaimed singer duo Sachet-Parampara will be the major attraction of the event. Several other dignitaries, including local MLAs, senior government officials, representatives of the district administration and social workers, are"
+    },
+    {
+      "id": "cand_c02e03ee4bf9",
+      "title": "Tripura CM Manik Saha inaugurates 5th International Youth Festival-Heritage Fest 2026 in Agartala",
+      "url": "https://www.indiagazette.com/news/279510409/tripura-cm-manik-saha-inaugurates-5th-international-youth-festival-heritage-fest-2026-in-agartala",
+      "domain": "indiagazette.com",
+      "tier": "other-web",
+      "origin": "gnews:festival",
+      "published": "2026-12-17",
+      "fetch_status": 200,
+      "date_hint": "2026-12-18",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://chitra-api.kreatio.com/api/v1/wps/b2b3c33/8418f5f8-eb35-42fe-b8b8-497620dbd9ac/0/ANI-20261217203910-600x315.jpg",
+      "text_excerpt": "Tripura CM Manik Saha inaugurates 5th International Youth Festival-Heritage Fest 2026 in Agartala Tripura CM Manik Saha inaugurates 5th International Youth Festival-Heritage Fest 2026 in Agartala ANI 18 Dec 2026, 02:27 GMT+10 Agartala (Tripura) [India], December 18 (ANI): Tripura Chief Minister Manik Saha on Thursday inaugurated the 5th International Youth Festival-Heritage Fest 2026 at Swami Vivekananda Maidan in Agartala, bringing together youth participants and cultural groups from different states and countries for cultural exchange and interaction. The seven-day festival, organised by Yuva Vikas Kendra, will continue until December 23. The event is expected to bring together youth delegates from seven countries and 26 Indian states. Speaking to ANI, Saha said the festival had been organised for five consecutive years and that its participation had expanded from people within the country to participants from abroad as well. He said this year, participants had arrived from 23 Indian states and other countries. 'I've been coming for 5 years, and these guys have also been doing this for 5 years. People are coming from all over the country and abroad right now; earlier, only people from within the country used to come. People have come here from many states across the country. This time too, people have come from 23 states, along with people from outside the country. And this Yuva Vikas Kendra is from Tripura, and they are also helping them. Many organisations are helping them too,' Saha said. Highlighting the importance of youth participation in the country's development, the Chief Minister said young people were India's biggest human resource and referred to Prime Minister Narendra Modi's emphasis on their potential. 'So this is very important because our youth are our human resource. The Honourable Prime Minister always says that our biggest human resource is our youth, and if we develop our youth properly, then in the coming days, the dream of the Honourable Prime Minister, this developed India, will only be possible when 60 to 65% of the youth of India, if their potential comes forward well, if they understand this what I have here, I know this, how can we use this for the welfare of the country then this national slogan that we always say will never be possible without the youth,' he said. Saha also highlighted the role of the festival in promoting cultural exchange among participants, saying they get an opportunity to learn about each other's tradit"
+    },
+    {
+      "id": "cand_a0c312228e6e",
+      "title": "CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026.",
+      "url": "https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026/",
+      "domain": "tripurastarnews.com",
+      "tier": "local-news",
+      "origin": "gnews:festival",
+      "published": "2026-12-17",
+      "fetch_status": 200,
+      "date_hint": "2026-12-18",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-3.00.48-AM.jpeg",
+      "text_excerpt": "CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. - TRIPURA STAR NEWS Skip to content December 18, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Tripura Joins Six States In Guwahati To Strengthen Quality Secondary Education. Union Minister Bhupathiraju Srinivasa Varma Calls For Ensuring Benefits Of Development Reach The Last Person In Society. CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. Union Minister Ajay Tamta Reaffirms Centre’s Commitment To Developing Better-Connected National Highways In Tripura. Amul Proposes ₹100 Crore Dairy Development Initiative In Tripura Over Five Years. Search for: Watch Online Home Tripura News CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. Agartala Tripura News CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. tripurastarnews30 December 17, 2026 Spread the love Agartala, Tripura, 17th of December, 2026 : In the presence of many distinguished dignitaries Hon’ble Chief Minister Dr. Manik Saha inaugurated the 5th International Youth Festival-Heritage Fest 2026 by lighting the ceremonial Lamp at Swami Vivekananda Ground, Agartala, Tripura on Thursday (17th December, 2026). Addressing at the inauguration ceremony of 5th International Youth Festival-Heritage Fest 2026 Hon’ble Chief Minister Dr. Manik Saha said that the youth of today must develop positive thoughts, ideas and goals to dedicate themselves to protecting the country’s integrity and serving society. They must always keep their positive mindset alive to safeguard the nation. The role of youth is of utmost importance in ensuring the progress of the country, the state and society. The Chief Minister said that Prime Minister Narendra Modi has described the youth as the greatest strength of the nation, as 62 percent of the country’s population belongs to the youth category. There is no alternative to youth power. Therefore, priority is being given to young people in every sector of the country. He emphasised that the goal of Sabka Saath, Sabka Vikas can be achieved by guiding the youth in the right direction. He further stated that the development of states is equally essential for the overall development of the country. Dr. Saha said that technology is now playing an important role in the overall development and pr"
+    },
+    {
+      "id": "cand_bdff65450bbc",
+      "title": "Tripura Minister Sushanta Chowdhury Defends Unity Promo Fest, Says Tourism Growth and Employment Generation Are Key Objectives",
+      "url": "https://northeasttoday.in/northeast/tripura-minister-sushanta-chowdhury-defends-unity-promo-fest-says-tourism-growth-and-employment-generation-are-key-objectives/",
+      "domain": "northeasttoday.in",
+      "tier": "local-news",
+      "origin": "gnews:festival",
+      "published": "2026-12-18",
+      "fetch_status": 403,
       "date_hint": null,
       "end_date_hint": null,
       "time_hint": null,
@@ -47,13 +167,13 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_31c0f644aeba",
-      "title": "Tripura Prepares for First-Ever Forest Carnival and Tring Festival",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUVjeHNsN2pfalJObm1qNHRyRmNLMlZZZlNOLWM1WWZFczcyYXQ3X2JWbzBINnloTkZKNWEtblNHXzdjOFlMZUNBV28zblBQdUwzTlhsZFFJeE55R3Q0dmJZeVRuNVp6OTQ0QWR0WXZPM08xM2dFOFhKdzFpSFZCOHA2WW83dzRnZ1dXcG1xQUlEUDRpalVfQndtUFHSAZwBQVVfeXFMUGVFY3hzbDdqX2pSTm5tajR0ckZjSzJWWWZTTi1jNVlmRXM3MmF0N19iVm8wSDZ5aE5GSjVhLW5TR183YzhZTGVDQVdvM25QUHVMM05YbGRRSXhOeUd0NHZiWXlUbjVaejk0NEFkdFl2TzNPMTNnRThYSncxaUhWQjhwNllvN3c0Z2dXV3BtcUFJRFA0aWpVX0J3bVBR?oc=5",
+      "id": "cand_c1419a1ed114",
+      "title": "Tripura Hosts 5th International Youth Festival and Heritage Utsav, 23 States and 7 Countries Participate, CM Calls for Youth Leadership",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOY0NEN2RpNmFteGN1bTdhaG0weFZBT0hyMEstYWFjdVFjU1dDVjBhZUJFQ29sVkZCeFJTbDRfN0xvSkFVcjlGbmU5d2JVTHNfNE5hZmlnU0xGRjAyMWlNTExndVdRdlZ2VUQyVE1fTDAzWTZ4VEZaUzV3ak45NUpqeDFhcVpiV2pmcDJVcHlvbGRNQVRoZF8tSXNnSEFEMEZKQ1FqY0ZkRjY0NnFfam1OdDZNS2hHWl81RzN2T3luZG9zeGQ5Q3FGSmRNR195NzNZQ19JOF9CbXNib2tfTnk5b2lCVnVVVkc5MVFONWd3TFpsaWN1bkNxZnV2eUl5SEp3X0RCOVRrdE5aOHJFNmd4YWJKQTJ4NXpVQVFlRg?oc=5",
       "domain": "news.google.com",
       "tier": "other-web",
-      "origin": "gnews:events",
-      "published": "2026-12-14",
+      "origin": "gnews:festival",
+      "published": "2026-12-17",
       "fetch_status": "gnews_unresolved",
       "date_hint": null,
       "end_date_hint": null,
@@ -95,7 +215,7 @@
       "origin": "gnews:show",
       "published": "2026-12-15",
       "fetch_status": 200,
-      "date_hint": "2026-12-17",
+      "date_hint": "2026-12-18",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -104,21 +224,21 @@
       "has_jsonld": false,
       "price_hint": null,
       "poster_image": "https://boroktimes.com/wp-content/uploads/2023/05/Logo-05.png",
-      "text_excerpt": "Tripura BJP Removes Agartala Leader After Video Sign in HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Sign in Welcome! Log into your account your username your password Forgot your password? Privacy Policy Password recovery Recover your password your email Search NewsWeek PRO Facebook Instagram X Youtube Thursday, December 17, 2026 Search HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT TOP STORIES North Tripura: Medicines Worth Lakhs Allegedly Left Unprotected During Panisagar Hospital Demolition Tripura National Highway Projects Face Delays, Gadkari Reviews Progress of 13 Road Works Assam election spending: ADR reveals poll costs now Tripura Gramin Bank Holds Customer Meet in South Tripura, 71 Customers Share Suggestions Assam Drug Crackdown Records 18,181 Cases Since 2021 Tripura to Host Northeast India’s First Kaushal Mahotsav, Offering Over 9,000 Job Vacancies Assam Rifles and Customs Seize 4.8 Kg Yaba Tablets Worth ₹4.8 Crore in Tripura HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Home News Tripura News Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral News Tripura News Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral By Boyar Debbarma - December 15, 2026 0 Facebook X Pinterest WhatsApp Ads The Bharatiya Janata Party (BJP) in Tripura has removed Tapan Bhattacharya from his organisational post after a video purportedly showing him in an intoxicated condition and making derogatory remarks about senior party leaders circulated widely on social media. The party has also issued him a show-cause notice, asking him to explain his alleged conduct within five days. Bhattacharya headed the BJP’s 6-Agartala mandal in Sadar (Town) district. According to the notice, the party leadership considers the alleged behaviour unacceptable for a responsible office-bearer. Meanwhile, the BJP has temporarily relieved him of his organisational responsibilities pending his explanation. Read More: Northeast Frontier Railway Adds Over 80 New Train Services in 12 Years – Borok Times Person involved: Tapan Bhattacharya Party: Bharatiya Janata Party (BJP) Former position: President of the 6-Agartala mandal Location: Sadar (Town) district, Agartala, Tripura Action taken: Removal from organisational post and issuance of a show-cause notice Response deadline: Five days from receipt of the notice Party leaders mentioned: State presi"
+      "text_excerpt": "Tripura BJP Removes Agartala Leader After Video Sign in HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Sign in Welcome! Log into your account your username your password Forgot your password? Privacy Policy Password recovery Recover your password your email Search NewsWeek PRO Facebook Instagram X Youtube Friday, December 18, 2026 Search HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT TOP STORIES Asom Jatiya Parishad Marks Sixth Foundation Day with Pledge to Protect Indigenous Rights Delimitation and Women’s Reservation Bill Sparks Debate Over Manipur’s Hill–Valley Representation Over 1,700 Archers Compete at All India Inter-University Championship in Tezpur Subansiri Gorkha Festival 2026 Lineup Announced Ahead of Year-End Celebrations in Assam Mizoram’s First-Ever Drone Show and Giant Christmas Tree Open Winter Festival 2026 in Aizawl Meghalaya Launches 2nd Edition of Shyntor Festival 2026 in Ri-Bhoi Assam Assembly Told 206 People Have Died in Inter-State Border Clashes HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Home News Tripura News Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral News Tripura News Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral By Boyar Debbarma - December 15, 2026 0 Facebook X Pinterest WhatsApp Ads The Bharatiya Janata Party (BJP) in Tripura has removed Tapan Bhattacharya from his organisational post after a video purportedly showing him in an intoxicated condition and making derogatory remarks about senior party leaders circulated widely on social media. The party has also issued him a show-cause notice, asking him to explain his alleged conduct within five days. Bhattacharya headed the BJP’s 6-Agartala mandal in Sadar (Town) district. According to the notice, the party leadership considers the alleged behaviour unacceptable for a responsible office-bearer. Meanwhile, the BJP has temporarily relieved him of his organisational responsibilities pending his explanation. Read More: Northeast Frontier Railway Adds Over 80 New Train Services in 12 Years – Borok Times Person involved: Tapan Bhattacharya Party: Bharatiya Janata Party (BJP) Former position: President of the 6-Agartala mandal Location: Sadar (Town) district, Agartala, Tripura Action taken: Removal from organisational post and issuance of a show-cause notice Response deadline: Five days from receipt of the notice Party l"
     },
     {
-      "id": "cand_048ac0b34626",
-      "title": "Tripura to host first-ever Forest Carnival and Tring festival on December 21-22",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlSHd4Rjd5ekpWYVp5N3p3Zzh1U1U4cmNydEVPS2s2RlB6VUVNY2JheVdJdHRwX3hSSlM4VWI3Q1F0MGZabDliSmc5cXJtVGxFc25HTHdBczhtYUhOSFlGSGQwcUgxbDdaMnk1OGhfYmktcVhDOHdaVDhxc1I4TWUwM2dLR1BrQWpRVHRtZHJlcVN4amdXdndoUWw5QkRKVzdqOFdlZ19jLU5PODdrbVpB0gHKAUFVX3lxTE9QSVFzd0c3MUxvQ0FjYmozVTl5Yi1EcWM2ZmVId3hGN3l6SlZhWnk3endnOHVTVThyY3J0RU9LazZGUHpVRU1jYmF5V0l0dHBfeFJKUzhVYjdDUXQwZlpsOWJKZzlxcm1UbEVzbkdMd0FzOG1hSE5IWUZIZDBxSDFsN1oyeTU4aF9iaS1xWEM4d1pUOHFzUjhNZTAzZ0tHUGtBalFUdG1kcmVxU3hqZ1d2d2hRbDlCREpXN2o4V2VnX2MtTk84N2ttWkE?oc=5",
+      "id": "cand_09e2028f1d17",
+      "title": "Jitendra Chaudhury Questions Government’s Priorities Over Unity Promo Fest, Says Mega Events Cannot Divert Attention from Unemployment Concerns",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQYUNsTnI3OEdscF9rM1RjZXVWd1p0MVZfSFJhdU5PLV8wYVFwNTBkLVlVcWlZNW5OM3BtX3JBanIzenpYU2RGZ0ZZdGNHbmRrVjFhWFk2cnRINFRqWE9IQUpEYW1fdXJrc2gycFZ4OXJMOWhXaWFvWDg0ZXVDT0JWWFRrWmRKeGxTZElyeTEzUEMtVXJ6UHV3eEpZaHJnNG9PSGtwR0NKaTh0cmpoZ3lZZ0J4aE9mTlg5SkJOOGlGSnNrMy14N1FhRjZPZXJPbEF5ZDBvQnhIS1JmTEFrekZVMnZhalpkYUQ2ZVkxUXFsNm5IaEt0ME45dy1fSzVFcndFUzJXWUdPYUhxMlRpRkRHQ1Y5Y2NhSnJsVzJsRW1OaWxMT2lyb0c5WFppaG1xOW5jSUNJ?oc=5",
       "domain": "news.google.com",
       "tier": "other-web",
-      "origin": "gnews:to-host",
-      "published": "2026-12-14",
+      "origin": "gnews:tripura-tourism",
+      "published": "2026-12-18",
       "fetch_status": "gnews_unresolved",
-      "date_hint": "2026-12-21",
+      "date_hint": null,
       "end_date_hint": null,
       "time_hint": null,
-      "date_source": "explicit",
+      "date_source": null,
       "venue_hint": "",
       "locality_hint": "",
       "has_jsonld": false,
@@ -147,15 +267,35 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_9b8ec5b7000a",
-      "title": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate",
-      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-2026-to-begin-at-udaipur-on-december-16-cm-dr-manik-saha-to-inaugurate/",
-      "domain": "tripurachronicle.in",
-      "tier": "local-news",
+      "id": "cand_33f6012be6a1",
+      "title": "Ministers' Special Preference to Social Media Influencers in Promo Fest and Forest Carnival Raises Questions Over Traditional Journalism in Tripura",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNVWtxUzBORG5EdUpEd1I2UWwxY0R0MjdtcnZPaTk0VUVnT0pjYk9xc2xOc3ZGZ2g1cU5FclItcDE4M3Zsd0ViYTFBYnIzS05mTWMxbkFJUEFWSzBFVVN0dmxOQ1U5RUxwWWszNTVhajJkT2NhV0w5ZkgtRjAtSHpwWjFjcjJFUmdObTlkNWJ5NU1EVE1ubi1sd2dINC1EYWtpV1hTdHpmbXRMeERWbk15dGlHWHRMajZQZ2ZhQzVDNGRubldPVTdPdGZvYmd4U1JGS3hSYWZ1RlpIUF8tRzJZX3ZuR09Kd3dfZHFTRF9QSnJLX1JPc2xfYU9tYXh2X0hVNEFrV3p2TGE5U0xIYXFZcEpfZnRHa2Z4UHJuVUZYUkZwYVlTMFZwSGp2a1pmdw?oc=5",
+      "domain": "news.google.com",
+      "tier": "other-web",
       "origin": "gnews:tripura-tourism",
-      "published": "2026-12-15",
+      "published": "2026-12-17",
+      "fetch_status": "gnews_unresolved",
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
+    },
+    {
+      "id": "cand_82a66d709748",
+      "title": "Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala",
+      "url": "https://newsonair.gov.in/tripura-cm-dr-manik-saha-inaugurates-5th-international-youth-festival-and-heritage-fest-in-agartala/",
+      "domain": "newsonair.gov.in",
+      "tier": "official-venue/govt",
+      "origin": "gnews:tripura-tourism",
+      "published": "2026-12-18",
       "fetch_status": 200,
-      "date_hint": "2026-12-16",
+      "date_hint": "2026-12-18",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -163,8 +303,48 @@
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://tripurachronicle.in/media/2026/12/24-1.png",
-      "text_excerpt": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate - Tripura Chronicle Sign in Join Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Create an account Privacy Policy Sign up Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email Search Menu Tripura Chronicle Subscribe Now Menu Home Contact us Terms & Conditions Privacy Policy Search Search 15 C Agartala Wednesday, December 16, 2026 My account Get into your account. Login Register Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Get help Create an account Privacy Policy Create an account Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Local News Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate By: Abhishek Dey Date: December 15, 2026 Agartala, 15 th December 2026 : The Tourism Department, Government of Tripura, is set to organise the Unity Promo Fest-2026 at the Sports Complex Ground in Udaipur, Gomati district, on Wednesday, December 16. The grand inaugural programme will begin at 5 PM. Chief Minister Prof. (Dr.) Manik Saha will inaugurate the festival and attend as the chief guest. Speaker of the Tripura Legislative Assembly Ram Pada Jamatia and Finance Minister Pranajit Singha Roy will be present as guests of honour, while Tourism Minister Sushanta Chowdhury will also attend. The festival aims to celebrate Tripura’s rich heritage, cultural diversity and indigenous traditions through captivating cultural performances, an indigenous fashion show and other colourful programmes. A special live concert by acclaimed singer duo Sachet-Parampara will be the major attraction of the event. Several other dignitaries, including local MLAs, senior government officials, representatives of the district administration and social workers, ar"
+      "poster_image": "",
+      "text_excerpt": "Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala | Akashvani News Social Media Links Facebook Twitter Instagram YouTube Rss Podcast whatsapp Search Close Start Date to End Date Select Type Select Type News Listen News Regional Bulletins Bulletins Detail News Programmes Special Programs Mann ki Baat From Archives Circulars RTI Replies Vacancies Regional Units Detail Download Mobile App Language Selection English हिन्दी मराठी ગુજરાતી Urdu Dogri Assamese Rajasthani বাংলা Menu Listen News Morning News Mann Ki Baat Screen Reader Access Transcript summary Play Audio Morning News News On AIR | December 18, 2026 9:08 AM Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala Tripura Chief Minister Dr Manik Saha inaugurated the 5th International Youth Festival and Heritage Fest at Swami Vivekananda Maidan in Agartala last evening. Addressing the gathering, CM said that youth must maintain positive thoughts, ideas and goals and dedicate themselves to protecting national integrity and serving society. He emphasised that young people have a vital role in the development of the country, state and society. The Chief Minister highlighted the importance of technology in youth development and urged young people to remain alert against social challenges, including drug abuse and HIV. He also highlighted Tripura’s progress in healthcare, medical education, agriculture, sports and other sectors. He stated that NITI Aayog had recognised Tripura as a Front Runner State. He welcomed over 500 youth delegates from seven countries and 23 Indian states and invited them to explore Tripura’s tourist destinations and natural beauty. Youth Affairs and Sports Minister Tinku Roy and Debashish Majumder, Founder President of the State Youth Development Centre, also addressed the gathering. Among those present were Agartala Mayor Tushar Kanti Bhattacharya, West Tripura DM Dr. Vishal Kumar, Subrata Chakraborty and Bajaj Foundation CEO Uday Shankar Singh. The festival is jointly organised by the Youth Affairs and Sports Department, Youth Development Centre and Bajaj Foundation. Most Read View All 3 hours ago 145 PM Modi arrives in New Delhi after concluding his four nation visit to Czech Republic, ... 4 hours ago 109 India men storm into semifinals of World Squash Team Championships in Cheongju, South K... 3 hours ago 106 Coal Minister G Kishan Reddy visits blast-hit Asansol coal mine in West Bengal;"
+    },
+    {
+      "id": "cand_e89db023c7c7",
+      "title": "CM Of Tripura Dr. Manik Saha Inaugurates Two-Day Unity Promo Fest 2026 In Udaipur.",
+      "url": "https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-two-day-unity-promo-fest-2026-in-udaipur/",
+      "domain": "tripurastarnews.com",
+      "tier": "local-news",
+      "origin": "gnews:unity-promo",
+      "published": "2026-12-17",
+      "fetch_status": 200,
+      "date_hint": "2026-12-18",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-4.56.33-PM-1.jpeg",
+      "text_excerpt": "CM Of Tripura Dr. Manik Saha Inaugurates Two-Day Unity Promo Fest 2026 In Udaipur. - TRIPURA STAR NEWS Skip to content December 18, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Tripura Joins Six States In Guwahati To Strengthen Quality Secondary Education. Union Minister Bhupathiraju Srinivasa Varma Calls For Ensuring Benefits Of Development Reach The Last Person In Society. CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. Union Minister Ajay Tamta Reaffirms Centre’s Commitment To Developing Better-Connected National Highways In Tripura. Amul Proposes ₹100 Crore Dairy Development Initiative In Tripura Over Five Years. Search for: Watch Online Home Tripura News CM Of Tripura Dr. Manik Saha Inaugurates Two-Day Unity Promo Fest 2026 In Udaipur. Agartala Tripura News CM Of Tripura Dr. Manik Saha Inaugurates Two-Day Unity Promo Fest 2026 In Udaipur. tripurastarnews30 December 17, 2026 Spread the love Udaipur, Tripura, 17th of December, 2026 : With the initiative of Tourism Department Government of Tripura organized Unity Promo Fest – 2026 at Sports Ground, Udaipur under Gomati District on Wednesday (16th December, 2026). In the presence of many distinguished dignitaries Hon’ble Chief Minister Dr. Manik Saha inaugurated the two-day Third Unity Promo Fest – 2026 by lighting the lamp . Addressing at the inauguration ceremony of Third Unity Promo Fest – 2026 Hon’ble Chief Minister Dr. Manik Saha said that Unity Promo Fest is not merely about music and entertainment; it is being organised with the aim of fostering a sense of unity and harmony among people and placing Tripura on a higher platform on the global stage. If the tourism potential of Tripura is properly explored and developed, the state will benefit immensely. The present state government is working towards achieving this objective, and organising Unity Promo Fest is also part of this initiative. Chief Minister said that Prime Minister Narendra Modi is also placing special emphasis on the development of tourism as a key factor in the overall development of a state. Following his guidance, the state government is moving forward with various initiatives aimed at promoting tourism. Unity Promo Fest is being organised not merely for music and entertainment but also to foster a sense of unity and harmony among people and to showcase Tripura on a higher platform before the world. Since the launch of t"
+    },
+    {
+      "id": "cand_acf994e824fb",
+      "title": "NHM holds state-level workshop on vaccination safety; RBSK wins first prize at Para Games exhibition",
+      "url": "https://tripurachronicle.in/local-news/nhm-holds-state-level-workshop-on-vaccination-safety-rbsk-wins-first-prize-at-para-games-exhibition/",
+      "domain": "tripurachronicle.in",
+      "tier": "local-news",
+      "origin": "gnews:unity-promo",
+      "published": "2026-12-15",
+      "fetch_status": 200,
+      "date_hint": "2026-12-18",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://tripurachronicle.in/media/2026/12/10-1.png",
+      "text_excerpt": "NHM holds state-level workshop on vaccination safety; RBSK wins first prize at Para Games exhibition - Tripura Chronicle Sign in Join Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Create an account Privacy Policy Sign up Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email Search Menu Tripura Chronicle Subscribe Now Menu Home Contact us Terms & Conditions Privacy Policy Search Search 14 C Agartala Friday, December 18, 2026 My account Get into your account. Login Register Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Get help Create an account Privacy Policy Create an account Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Local News NHM holds state-level workshop on vaccination safety; RBSK wins first prize at Para Games exhibition By: Abhishek Dey Date: December 15, 2026 Agartala, 15 th December 2026 : The National Health Mission (NHM), Tripura, organized a two-day state-level workshop on December 14 and 15 to strengthen post-vaccination adverse event monitoring and improve the quality of healthcare services across the state. The workshop was held at the conference hall of the Mission Director, NHM, at Palace Compound, Agartala. The workshop focused on enhancing the knowledge and skills of healthcare personnel in identifying, monitoring, reporting and managing potential adverse events following immunization (AEFI). Participants also discussed maintaining healthcare standards, improving institutional management and ensuring quality service delivery. The initiative aims to strengthen the safe and effective implementation of vaccination programmes while building public confidence in immunization. Meanwhile, the Department of Health and Family Welfare’s Rashtriya Bal Swasthya Karyakram (RBSK) secured first place in the exhibition organized during t"
     },
     {
       "id": "cand_0d64b1d121ec",
@@ -184,12 +364,12 @@
       "has_jsonld": false,
       "price_hint": null,
       "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/Tripura-Minister-Santana-Chakma.jpg",
-      "text_excerpt": "Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity - ENewsTime Skip to content Thursday, December 17, 2026 21°C Agartala Open menu Menu Close menu Search Open menu Menu Close menu Search Search ENewsTime Just in Bengal Mine Disaster: Police Arrest Third Accused, Rescue Teams Reach Pillar 51 India-EU FTA Signed: Piyush Goyal Says Farmers, MSMEs Interests Protected Rashmi Jamatia Becomes First Indigenous Woman NIS Coach from Tripura Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity Tripura CM Pushes for Faster NH Projects During MoS Ajay Tamta’s State Visit Bengal Mine Disaster: Police Arrest Third Accused, Rescue Teams Reach Pillar 51 India-EU FTA Signed: Piyush Goyal Says Farmers, MSMEs Interests Protected Rashmi Jamatia Becomes First Indigenous Woman NIS Coach from Tripura Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity Tripura CM Pushes for Faster NH Projects During MoS Ajay Tamta’s State Visit Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity Job Fair Offers 9,000 Vacancies, Monthly Salaries Up to Rs 45,000 ED By Enewstime Desk · Dec 16, 2026, 11:12 PM Dec 16, 11:12 PM Industries and Commerce Minister Santana Chakma announced the recruitment initiative at a press conference at the Secretariat on December 16. A mega job fair, the first of its kind in the Northeast, Kaushal Mahotsav, is set to be held in Tripura . More than 50 companies will participate in the December 18 recruitment drive at Hapania International Exhibition Centre in Agartala, offering over 9,000 vacancies to candidates aged 18 and above with educational qualifications ranging from Class 10 and below to graduate degrees. Educational qualifications will not be a major barrier for job seekers attending the upcoming Kaushal Mahotsav in Agartala. The mega recruitment drive will offer employment opportunities to candidates with diverse academic backgrounds, ranging from Class 10 and below to diploma holders and university graduates. Scheduled for December 18, the event will bring more than 50 companies to the International Exhibition Centre at Hapania. Organisers expect the participating companies to offer over 9,000 vacancies across different sectors. Monthly salaries may range from Rs 9,000 to Rs 45,000, depending on the position and candidates’ qualifications. The initiative aims to connect Tripura’s unemployed youth directly with recruiters. It will also provide opportuniti"
+      "text_excerpt": "Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity - ENewsTime Skip to content Thursday, December 17, 2026 14°C Agartala Open menu Menu Close menu Search Open menu Menu Close menu Search Search ENewsTime Just in Sharma River Iron Bridge Collapses in Gandachhara, Locals Allege PWD Neglect Khowai Paddy Destruction: Ratan Lal Nath Extends Rs 2.91 Lakh Aid to Three Farmers Khowai to Get Permanent Rural Entrepreneurship Training Campus, Thanks To TGB Microbial Farming Initiative of TU For Regenerative Agriculture Earns National Recognition Punit Rastogi Appointed New Tripura DGP Sharma River Iron Bridge Collapses in Gandachhara, Locals Allege PWD Neglect Khowai Paddy Destruction: Ratan Lal Nath Extends Rs 2.91 Lakh Aid to Three Farmers Khowai to Get Permanent Rural Entrepreneurship Training Campus, Thanks To TGB Microbial Farming Initiative of TU For Regenerative Agriculture Earns National Recognition Punit Rastogi Appointed New Tripura DGP Class 10 to graduates: Agartala Kaushal Mahotsav Offers Job-Market Inclusivity Job Fair Offers 9,000 Vacancies, Monthly Salaries Up to Rs 45,000 ED By Enewstime Desk · Dec 16, 2026, 11:12 PM Dec 16, 11:12 PM Industries and Commerce Minister Santana Chakma announced the recruitment initiative at a press conference at the Secretariat on December 16. A mega job fair, the first of its kind in the Northeast, Kaushal Mahotsav, is set to be held in Tripura . More than 50 companies will participate in the December 18 recruitment drive at Hapania International Exhibition Centre in Agartala, offering over 9,000 vacancies to candidates aged 18 and above with educational qualifications ranging from Class 10 and below to graduate degrees. Educational qualifications will not be a major barrier for job seekers attending the upcoming Kaushal Mahotsav in Agartala. The mega recruitment drive will offer employment opportunities to candidates with diverse academic backgrounds, ranging from Class 10 and below to diploma holders and university graduates. Scheduled for December 18, the event will bring more than 50 companies to the International Exhibition Centre at Hapania. Organisers expect the participating companies to offer over 9,000 vacancies across different sectors. Monthly salaries may range from Rs 9,000 to Rs 45,000, depending on the position and candidates’ qualifications. The initiative aims to connect Tripura’s unemployed youth directly with recruiters. It will also provide opportunities for candidates wh"
     },
     {
-      "id": "cand_33d6f1e45b4e",
-      "title": "Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma.",
-      "url": "https://www.tripurastarnews.com/kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma/?utm_source=rss&utm_medium=rss&utm_campaign=kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma",
+      "id": "cand_52c2f01e7713",
+      "title": "CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026.",
+      "url": "https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026/?utm_source=rss&utm_medium=rss&utm_campaign=cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026",
       "domain": "tripurastarnews.com",
       "tier": "local-news",
       "origin": "rss:tripurastar-rss",
@@ -203,39 +383,20 @@
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-9.03.38-AM.jpeg",
-      "text_excerpt": "Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma. - TRIPURA STAR NEWS Skip to content December 17, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Disaster Management Mock Drill Conducted At Kendriya Vidyalaya In Agartala. SIR Preparations Finalised In Sepahijala District, 94.32% Voter Mapping Completed. Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma. Awareness Programme Held On Building A Child Marriage-Free India And Women Empowerment. Barbeque Nation expands its Wings in Agartala,Tripura Launched its 1st Outlet in PRM Centre Point Mall, Motor Stand. Search for: Watch Online Home Tripura News Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma. Agartala Tripura News Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma. tripurastarnews30 December 17, 2026 Spread the love Agartala, Tripura, 16th of December, 2026 : The Kaushal Mahotsav Mega Job Fair will be organised on December 18 at the International Indoor Exhibition Centre in Hapania, Agartala. The job fair will remain open from 9:00 AM to 5:00 PM. Representatives from several reputed companies, including Maruti, Apollo Tyres, MRF and Reliance Jio, will participate in the event and offer employment opportunities to eligible candidates. Candidates with different educational qualifications will be eligible to participate in the job fair. These include candidates who have passed or not passed Class X, Class XII pass-outs, ITI holders, diploma holders in various disciplines and graduates from different academic streams. Applicants aged 18 years and above will be eligible to attend the job fair. This was announced by Santana Chakma, Minister for Industries and Commerce, Government of Tripura, during a press conference organised by the Directorate of Skill Development at the Press Conference Hall of the Secretariat today. During the press conference, Industries Minister Santwana Chakma stated that this would be the first and largest-ever Kaushal Mahotsav Mega Job Fair in the Northeast. She said that the state government’s objective is to build a self-reliant Tripur"
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-3.00.48-AM.jpeg",
+      "text_excerpt": "CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. - TRIPURA STAR NEWS Skip to content December 18, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Tripura Joins Six States In Guwahati To Strengthen Quality Secondary Education. Union Minister Bhupathiraju Srinivasa Varma Calls For Ensuring Benefits Of Development Reach The Last Person In Society. CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. Union Minister Ajay Tamta Reaffirms Centre’s Commitment To Developing Better-Connected National Highways In Tripura. Amul Proposes ₹100 Crore Dairy Development Initiative In Tripura Over Five Years. Search for: Watch Online Home Tripura News CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. Agartala Tripura News CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. tripurastarnews30 December 17, 2026 Spread the love Agartala, Tripura, 17th of December, 2026 : In the presence of many distinguished dignitaries Hon’ble Chief Minister Dr. Manik Saha inaugurated the 5th International Youth Festival-Heritage Fest 2026 by lighting the ceremonial Lamp at Swami Vivekananda Ground, Agartala, Tripura on Thursday (17th December, 2026). Addressing at the inauguration ceremony of 5th International Youth Festival-Heritage Fest 2026 Hon’ble Chief Minister Dr. Manik Saha said that the youth of today must develop positive thoughts, ideas and goals to dedicate themselves to protecting the country’s integrity and serving society. They must always keep their positive mindset alive to safeguard the nation. The role of youth is of utmost importance in ensuring the progress of the country, the state and society. The Chief Minister said that Prime Minister Narendra Modi has described the youth as the greatest strength of the nation, as 62 percent of the country’s population belongs to the youth category. There is no alternative to youth power. Therefore, priority is being given to young people in every sector of the country. He emphasised that the goal of Sabka Saath, Sabka Vikas can be achieved by guiding the youth in the right direction. He further stated that the development of states is equally essential for the overall development of the country. Dr. Saha said that technology is now playing an important role in the overall development and pr"
     }
   ],
   "health": {
     "news.google.com": {
-      "attempts": 34,
-      "ok": 27,
-      "errors": [
-        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20concert&hl=en-IN&gl=IN&ceid=IN:en",
-        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUO",
-        "HTTP 429 https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYmdQckd3Rm03Qmh0X0ZDZFQ3aTdsNFJQUGluS",
-        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnp1NXVDdjBZaF8wZVE1aEhOR3F6VDhuWXVUO",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlS",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiygFBVV95cUxPUElRc3dHNzFMb0NBY2JqM1U5eWItRHFjNmZlS",
-        "HTTP 429 https://news.google.com/rss/articles/CBMilAJBVV95cUxNanN2SXJrMGZvYkxqX3h4TndncEJLc1pOZmc5b"
-      ],
+      "attempts": 58,
+      "ok": 58,
+      "errors": [],
       "statuses": [
         200,
         200,
         200,
         200,
-        429,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        429,
-        429,
-        429,
         200,
         200,
         200,
@@ -250,31 +411,66 @@
         200,
         200,
         200,
-        429,
         200,
         200,
-        429,
-        429
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
       ]
     },
     "northeasttoday.in": {
-      "attempts": 1,
+      "attempts": 2,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://northeasttoday.in/feed"
+        "HTTP 403 https://northeasttoday.in/feed",
+        "HTTP 403 https://northeasttoday.in/northeast/tripura-minister-sushanta-chowdhury-defends-unity-prom"
       ],
       "statuses": [
+        403,
         403
       ]
     },
     "www.eastmojo.com": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 429 https://www.eastmojo.com/feed"
-      ],
+      "ok": 1,
+      "errors": [],
       "statuses": [
-        429
+        200
       ]
     },
     "enewstime.in": {
@@ -302,7 +498,7 @@
         200
       ]
     },
-    "boroktimes.com": {
+    "t.co": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -310,7 +506,35 @@
         200
       ]
     },
+    "www.aninews.in": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-inaugurates-5th-in"
+      ],
+      "statuses": [
+        403
+      ]
+    },
     "tripurachronicle.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "boroktimes.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "www.indiagazette.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -319,6 +543,16 @@
       ]
     },
     "www.tripurastarnews.com": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "newsonair.gov.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],

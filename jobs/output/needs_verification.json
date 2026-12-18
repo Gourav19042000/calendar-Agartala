@@ -1,8 +1,56 @@
 {
-  "generated_at": "2026-12-17T06:55:18",
+  "generated_at": "2026-12-18T06:16:17",
   "curated_by": "partial_fallback",
-  "count": 1,
+  "count": 4,
   "events": [
+    {
+      "title": "Tripura CM Saha hails BJP's Agartala civic poll win",
+      "date": null,
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://t.co/LEzej52VSt",
+      "domain": "t.co",
+      "tier": "other-web",
+      "sources": [
+        "t.co|https://t.co/LEzej52VSt"
+      ],
+      "source_count": 1,
+      "poster_image": "",
+      "origin": "gnews:events",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Tripura CM Manik Saha inaugurates 5th International Youth Festival-Heritage Fest 2026 in Agartala",
+      "date": null,
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-inaugurates-5th-international-youth-festival-heritage-fest-2026-in-agartala20261218020923/",
+      "domain": "aninews.in",
+      "tier": "local-news",
+      "sources": [
+        "aninews.in|https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-inaugurates-5th-international-youth-festival-heritage-fest-2026-in-agartala20261218020923/"
+      ],
+      "source_count": 1,
+      "poster_image": "",
+      "origin": "gnews:events",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "needs_verification"
+    },
     {
       "title": "Unity Promo Fest 2026 to begin at Udaipur on December 16, CM Dr Manik Saha to inaugurate",
       "date": "2026-12-16",
@@ -19,7 +67,31 @@
       ],
       "source_count": 1,
       "poster_image": "https://tripurachronicle.in/media/2026/12/24-1.png",
-      "origin": "gnews:tripura-tourism",
+      "origin": "gnews:concert",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Tripura Minister Sushanta Chowdhury Defends Unity Promo Fest, Says Tourism Growth and Employment Generation Are Key Objectives",
+      "date": null,
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "tripura-state",
+      "category": "community",
+      "url": "https://northeasttoday.in/northeast/tripura-minister-sushanta-chowdhury-defends-unity-promo-fest-says-tourism-growth-and-employment-generation-are-key-objectives/",
+      "domain": "northeasttoday.in",
+      "tier": "local-news",
+      "sources": [
+        "northeasttoday.in|https://northeasttoday.in/northeast/tripura-minister-sushanta-chowdhury-defends-unity-promo-fest-says-tourism-growth-and-employment-generation-are-key-objectives/"
+      ],
+      "source_count": 1,
+      "poster_image": "",
+      "origin": "gnews:festival",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"

@@ -1,11 +1,83 @@
 {
-  "generated_at": "2026-12-17T06:55:18",
+  "generated_at": "2026-12-18T06:16:17",
   "curated_by": "partial_fallback",
-  "count": 17,
+  "count": 15,
   "events": [
     {
+      "title": "Agartala Hosts National AI Healthcare Conference to Expand Digital Health Services in Rural India",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://boroktimes.com/agartala-hosts-national-ai-healthcare-conference-to-expand-digital-health-services-in-rural-india/",
+      "domain": "boroktimes.com",
+      "tier": "other-web",
+      "sources": [
+        "boroktimes.com|https://boroktimes.com/agartala-hosts-national-ai-healthcare-conference-to-expand-digital-health-services-in-rural-india/"
+      ],
+      "source_count": 1,
+      "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-1.46.58-PM.jpeg",
+      "origin": "gnews:events",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Tripura CM Manik Saha inaugurates 5th International Youth Festival-Heritage Fest 2026 in Agartala",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://www.indiagazette.com/news/279510409/tripura-cm-manik-saha-inaugurates-5th-international-youth-festival-heritage-fest-2026-in-agartala",
+      "domain": "indiagazette.com",
+      "tier": "other-web",
+      "sources": [
+        "indiagazette.com|https://www.indiagazette.com/news/279510409/tripura-cm-manik-saha-inaugurates-5th-international-youth-festival-heritage-fest-2026-in-agartala"
+      ],
+      "source_count": 1,
+      "poster_image": "https://chitra-api.kreatio.com/api/v1/wps/b2b3c33/8418f5f8-eb35-42fe-b8b8-497620dbd9ac/0/ANI-20261217203910-600x315.jpg",
+      "origin": "gnews:festival",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026.",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026/",
+      "domain": "tripurastarnews.com",
+      "tier": "local-news",
+      "sources": [
+        "tripurastarnews.com|https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026/"
+      ],
+      "source_count": 1,
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-3.00.48-AM.jpeg",
+      "origin": "gnews:festival",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
       "title": "Tripura BJP Removes Agartala Mandal Leader After Controversial Video Goes Viral",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "end_date": null,
       "time": null,
       "venue": "Agartala",
@@ -20,6 +92,78 @@
       "source_count": 1,
       "poster_image": "https://boroktimes.com/wp-content/uploads/2023/05/Logo-05.png",
       "origin": "gnews:show",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://newsonair.gov.in/tripura-cm-dr-manik-saha-inaugurates-5th-international-youth-festival-and-heritage-fest-in-agartala/",
+      "domain": "newsonair.gov.in",
+      "tier": "official-venue/govt",
+      "sources": [
+        "newsonair.gov.in|https://newsonair.gov.in/tripura-cm-dr-manik-saha-inaugurates-5th-international-youth-festival-and-heritage-fest-in-agartala/"
+      ],
+      "source_count": 1,
+      "poster_image": "",
+      "origin": "gnews:tripura-tourism",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "CM Of Tripura Dr. Manik Saha Inaugurates Two-Day Unity Promo Fest 2026 In Udaipur.",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-two-day-unity-promo-fest-2026-in-udaipur/",
+      "domain": "tripurastarnews.com",
+      "tier": "local-news",
+      "sources": [
+        "tripurastarnews.com|https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-two-day-unity-promo-fest-2026-in-udaipur/"
+      ],
+      "source_count": 1,
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-4.56.33-PM-1.jpeg",
+      "origin": "gnews:unity-promo",
+      "suggested_status": "confirmed",
+      "reasons": [
+        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
+      ],
+      "curated_by": "partial_fallback",
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "NHM holds state-level workshop on vaccination safety; RBSK wins first prize at Para Games exhibition",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://tripurachronicle.in/local-news/nhm-holds-state-level-workshop-on-vaccination-safety-rbsk-wins-first-prize-at-para-games-exhibition/",
+      "domain": "tripurachronicle.in",
+      "tier": "local-news",
+      "sources": [
+        "tripurachronicle.in|https://tripurachronicle.in/local-news/nhm-holds-state-level-workshop-on-vaccination-safety-rbsk-wins-first-prize-at-para-games-exhibition/"
+      ],
+      "source_count": 1,
+      "poster_image": "https://tripurachronicle.in/media/2026/12/10-1.png",
+      "origin": "gnews:unity-promo",
       "suggested_status": "confirmed",
       "reasons": [
         "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
@@ -52,21 +196,21 @@
       "status": "pending_human_approval"
     },
     {
-      "title": "Kaushal Mahotsav Mega Job Fair To Be Held At Hapania International Exhibition Centre In Agartala On December 18: Industries Minister Santana Chakma.",
+      "title": "CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026.",
       "date": "2026-12-18",
       "end_date": null,
       "time": null,
       "venue": "Agartala",
       "scope": "agartala",
       "category": "community",
-      "url": "https://www.tripurastarnews.com/kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma/?utm_source=rss&utm_medium=rss&utm_campaign=kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma",
+      "url": "https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026/?utm_source=rss&utm_medium=rss&utm_campaign=cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026",
       "domain": "tripurastarnews.com",
       "tier": "local-news",
       "sources": [
-        "tripurastarnews.com|https://www.tripurastarnews.com/kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma/?utm_source=rss&utm_medium=rss&utm_campaign=kaushal-mahotsav-mega-job-fair-to-be-held-at-hapania-international-exhibition-centre-in-agartala-on-december-18-industries-minister-santana-chakma"
+        "tripurastarnews.com|https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026/?utm_source=rss&utm_medium=rss&utm_campaign=cm-of-tripura-dr-manik-saha-inaugurates-the-5th-international-youth-festival-heritage-fest-2026"
       ],
       "source_count": 1,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-9.03.38-AM.jpeg",
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-3.00.48-AM.jpeg",
       "origin": "rss:tripurastar-rss",
       "suggested_status": "confirmed",
       "reasons": [
@@ -196,30 +340,6 @@
       "status": "pending_human_approval"
     },
     {
-      "title": "DA BIRAJ",
-      "date": "2027-01-01",
-      "end_date": null,
-      "time": "00:00",
-      "venue": "devendra para, Agartala, Tripura, India",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/da-biraj/200030766936213",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/da-biraj/200030766936213"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8yZTk3OTRjNWYzYTAzZDkxMzA1NjQxMzE3Y2NmNTcxOWM1OWI0ZmZmM2YzZmFkZDg4ZWI3MTJlMTZiYjc5OGE2LXJpbWctdzEyMDAtaDE2MDAtZGMxODE4MTgtZ21pcj92PTE3OTEwNDQyOTM.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
       "title": "Prabashi Tripurabashi Summit 3.0",
       "date": "2027-01-10",
       "end_date": null,
@@ -235,174 +355,6 @@
       ],
       "source_count": 1,
       "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9jYTZjNmJlZDM4NGYxYzQwN2RjOGFlNzcxZDM5YjlkOGRkOTBiY2YyYjhlOWE4Mjc1NDkyMmUxMjVmNGNjYzUyLXJpbWctdzEyMDAtaDYyOC1kYzE4MTg1OC1nbWlyP3Y9MTc5NjE0NjM1OQ.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Indian Youth Parliament - Tripura North East National Session- 2027",
-      "date": "2027-01-19",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/indian-youth-parliament-tripura-north-east-national-session-2027-tickets/80003304082761?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/indian-youth-parliament-tripura-north-east-national-session-2027-tickets/80003304082761?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn2.allevents.in/thumbs/thumb6a7ae1d81b8f2.jpg",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Sreemangal Half Marathon 2027",
-      "date": "2027-01-29",
-      "end_date": "2027-01-29",
-      "time": "06:00",
-      "venue": "Sreemangal",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/sreemangal-half-marathon-2027/200030827743602",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/sreemangal-half-marathon-2027/200030827743602"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvMmM2YzFkZDEwNDBmMzI1YTcxNjhjYzRjNTU0YzBkNmM2OGU3MDI2NjYyZTJhMmIyYjg2NTQ1Y2NjZDU0MDk0NS1yaW1nLXcxMjAwLWg2NTUtZGMwODA4MDgtZ21pcj92PTE3OTE4NTIxODI.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Indian Youth Parliament : Tripura National Session-2027",
-      "date": "2027-02-11",
-      "end_date": null,
-      "time": null,
-      "venue": "Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/indian-youth-parliament-tripura-national-session-2027/100002004813957515?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/indian-youth-parliament-tripura-national-session-2027/100002004813957515?ref=faq"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-az.allevents.in/events3/banners/364622a8c3f2fd015b4eb4db3de67e51ae9dc7082509b5b0ddb1f3cc705be374-rimg-w1080-h1080-dc585848-gmir.jpg?v=1794682983",
-      "origin": "direct-listing-link",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Laureates Playhouse 🫟🫟",
-      "date": "2027-03-22",
-      "end_date": null,
-      "time": "12:30",
-      "venue": "Agartala, Tripura",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/laureates-playhouse-%F0%9F%AB%9F%F0%9F%AB%9F/200030952771127",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/laureates-playhouse-%F0%9F%AB%9F%F0%9F%AB%9F/200030952771127"
-      ],
-      "source_count": 1,
-      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Laureates+Playhouse+%F0%9F%AB%9F%F0%9F%AB%9F&date=Mon+Mar+22+2027+at+12%3A30+pm&bg=3",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Sreemangal Marathon 2027",
-      "date": "2027-03-26",
-      "end_date": "2027-03-26",
-      "time": "05:00",
-      "venue": "Sreemangal",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/sreemangal-marathon-2027/200030839094224",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/sreemangal-marathon-2027/200030839094224"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8xNTMwNjM2YzZhYmUwYzZmMjE3YjUxN2YzN2QwZmQ5YWY5MGRlN2U4NWFmODcwOTVmMTQ4MjUyYjMzMjdmNTY2LXJpbWctdzEyMDAtaDU1NC1kYzA4MDgwOC1nbWlyP3Y9MTc5MjA5MjU2MQ.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "EDUCATION",
-      "date": "2027-04-01",
-      "end_date": null,
-      "time": "00:00",
-      "venue": "NEAR BY NORTH GATE AGARTALA WEST TRIPURA 799001,WHATSAP AND CALL NOW @9862819221, Agartala, India 7990001, Tripura",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/education/200030828483916",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/education/200030828483916"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xZTMyOGMwYjc2ZGE0ZjMzMmUxYzVjMjAxZGI2ZDFmYjBlNzkxNmMyZWQzNmVlODQ1ZDEwODhhOTU4MDU2Zjk2LXJpbWctdzEyMDAtaDEwMzUtZGNmOGY4ZjgtZ21pcj92PTE3OTE4NjkyOTY.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "reasons": [
-        "Fallback deterministic pre-filter (set GEMINI_API_KEY or OPENAI_API_KEY for full AI curation)"
-      ],
-      "curated_by": "partial_fallback",
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Independence day",
-      "date": "2027-07-04",
-      "end_date": null,
-      "time": "07:30",
-      "venue": "Badharghat",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/independence-day/200031180426353",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/independence-day/200031180426353"
-      ],
-      "source_count": 1,
-      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Independence+day+&date=Sun+Jul+04+2027+at+07%3A30+am&bg=4",
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "reasons": [
