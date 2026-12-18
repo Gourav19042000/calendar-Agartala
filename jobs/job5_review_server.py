@@ -45,6 +45,20 @@ ALLOWED_JOBS = {
     "job2_social": [sys.executable, str(JOBS_DIR / "job2_social.py"), "collect", "--max-fetch", "40"],
     "job6_publish": [sys.executable, str(JOBS_DIR / "job6_publish.py")],
     "job7_watchdog": [sys.executable, str(JOBS_DIR / "job7_watchdog.py")],
+    "run_full_pipeline": [
+        sys.executable, "-c",
+        (
+            "import subprocess, sys; "
+            "cmds = ["
+            "[sys.executable, 'jobs/job2_social.py', 'collect', '--max-fetch', '40'], "
+            "[sys.executable, 'jobs/job_google_news.py', '--days-back', '7', '--max-fetch', '40'], "
+            "[sys.executable, 'jobs/job_bing_ticketing.py', '--max-fetch', '40'], "
+            "[sys.executable, 'jobs/ai_curator.py'], "
+            "[sys.executable, 'jobs/job7_watchdog.py', '--strict-fail-on-zero']"
+            "]; "
+            "[subprocess.run(c, check=True) for c in cmds]"
+        ),
+    ],
 }
 
 
@@ -115,6 +129,8 @@ def gather_queues() -> dict:
                 "end_date": ev.get("end_date") or "",
                 "time": ev.get("time") or "",
                 "venue": ev.get("venue") or "",
+                "artists": ev.get("artists") or "",
+                "description": ev.get("description") or "",
                 "locality": ev.get("locality") or "Agartala",
                 "scope": ev.get("scope") or "agartala",
                 "category": ev.get("category") or infer_category(title, ev.get("venue", "")),
@@ -130,6 +146,7 @@ def gather_queues() -> dict:
                 "poster_image": ev.get("poster_image") or "",
                 "origin": ev.get("origin") or bucket,
                 "suggested_status": ev.get("suggested_status") or default_status,
+                "priority": ev.get("priority") or "normal",
                 "expected_date_label": ev.get("expected_date") or "",
                 "years_observed": ev.get("years_observed") or [],
             })
@@ -137,6 +154,7 @@ def gather_queues() -> dict:
     add_items(OUTPUT_DIR / "pending_events.json", "ai_pending", "confirmed")
     add_items(OUTPUT_DIR / "needs_verification.json", "ai_needs", "confirmed")
     add_items(OUTPUT_DIR / "social_pending.json", "job2_social_raw", "confirmed")
+    review_items.sort(key=lambda x: (-int(x.get("score") or 0), x.get("date") or "9999"))
 
     reports = _read_json(REPORTS_FILE, {"reports": []}).get("reports", [])
     watchdog = _read_json(OUTPUT_DIR / "watchdog.json", {})
@@ -196,11 +214,14 @@ def apply_decision(payload: dict) -> tuple[bool, str, dict]:
             "end_date": end_dt,
             "time": (item.get("time") or "").strip() or None,
             "venue": (item.get("venue") or "").strip(),
+            "artists": (item.get("artists") or "").strip(),
+            "description": (item.get("description") or "").strip(),
             "locality": (item.get("locality") or "Agartala").strip(),
             "scope": item.get("scope") if item.get("scope") in ("agartala", "tripura-state") else "agartala",
             "category": item.get("category") or infer_category(title, item.get("venue", "")),
             "status": status,
             "confidence": confidence,
+            "priority": item.get("priority") if item.get("priority") in ("high", "normal", "low") else ("high" if int(item.get("source_count") or 1) >= 4 and (item.get("category") or "") == "festival" else "normal"),
             "approved": True,
             "url": url,
             "domain": domain,
@@ -234,6 +255,42 @@ def apply_decision(payload: dict) -> tuple[bool, str, dict]:
         }
         _write_json(REVIEW_DECISIONS_FILE, decisions_doc)
         return True, "Rejected item recorded.", {}
+
+    if action == "edit_published":
+        eid = (item.get("id") or payload.get("id") or "").strip()
+        match = next((e for e in pub_events if e.get("id") == eid), None)
+        if not match:
+            return False, "Published event not found.", {}
+        title = (item.get("title") or match.get("title") or "").strip()
+        dt = (item.get("date") or match.get("date") or "").strip()
+        end_dt = (item.get("end_date") or "").strip() or None
+        url = (item.get("url") or match.get("url") or "").strip()
+        if not title:
+            return False, "Festival / event name is required.", {}
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", dt):
+            return False, "Valid YYYY-MM-DD start date is required.", {}
+        if end_dt and not re.match(r"^\d{4}-\d{2}-\d{2}$", end_dt):
+            return False, "End date must be YYYY-MM-DD.", {}
+        if not url:
+            return False, "Source URL is required.", {}
+        match.update({
+            "title": title,
+            "description": (item.get("description") or "").strip(),
+            "artists": (item.get("artists") or "").strip(),
+            "venue": (item.get("venue") or "").strip(),
+            "date": dt,
+            "end_date": end_dt,
+            "time": (item.get("time") or "").strip() or None,
+            "category": item.get("category") or match.get("category") or "community",
+            "scope": item.get("scope") if item.get("scope") in ("agartala", "tripura-state") else match.get("scope", "agartala"),
+            "url": url,
+            "basis": (item.get("basis") or "").strip(),
+            "year": int(dt[:4]),
+            "updated_at": datetime.now().isoformat(timespec="seconds"),
+        })
+        _write_json(PUBLISHED_FILE, pub_doc)
+        publish_bundle()
+        return True, f"Updated festival: {title}", match
 
     if action == "unpublish":
         eid = item.get("id") or payload.get("id")
@@ -341,6 +398,7 @@ class Handler(BaseHTTPRequestHandler):
                 "event_date": match.get("date", ""),
                 "reason": reason[:500],
                 "suggested_correction": sugg[:500],
+                "suggested_fields": body.get("suggested_fields") if isinstance(body.get("suggested_fields"), dict) else {},
                 "reporter_note": note[:500],
                 "status": "open",
                 "created_at": datetime.now().isoformat(timespec="seconds"),

@@ -530,5 +530,5 @@ def fetch_raw_candidate(rec: dict, ref_date: date, prefer_future: bool = True, h
         "has_jsonld": bool(ld),
         "price_hint": (ld or {}).get("price") if ld else None,
         "poster_image": poster_image,
-        "text_excerpt": text[:2500] if text else (rec.get("snippet", "")[:800]),
+        "text_excerpt": text[:3500] if text else (rec.get("snippet", "")[:1200]),
     }

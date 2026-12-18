@@ -191,6 +191,84 @@
       "status": "expected",
       "at": "2026-12-13T18:19:50",
       "title": "Tripura Unity Promo Fest (2027–2028 Edition)"
+    },
+    "city_3a2ce7450361": {
+      "decision": "rejected",
+      "url": "https://allevents.in/agartala/fishing-special/200030802851946",
+      "reason": "Rejected during Job 5 review",
+      "at": "2026-12-18T13:06:02",
+      "title": "fishing special"
+    },
+    "city_67bab72cd08d": {
+      "decision": "rejected",
+      "url": "https://allevents.in/agartala/da-biraj/200030766936213?ref=faq",
+      "reason": "Rejected during Job 5 review",
+      "at": "2026-12-18T13:15:49",
+      "title": "DA BIRAJ"
+    },
+    "city_7a7236367494": {
+      "decision": "rejected",
+      "url": "https://allevents.in/agartala/fishing-special/200030802851946?ref=faq",
+      "reason": "Rejected during Job 5 review",
+      "at": "2026-12-18T13:15:57",
+      "title": "fishing special"
+    },
+    "city_0e1136d232a5": {
+      "decision": "rejected",
+      "url": "https://allevents.in/agartala/laureates-playhouse-%F0%9F%AB%9F%F0%9F%AB%9F/200030952771127",
+      "reason": "Rejected during Job 5 review",
+      "at": "2026-12-18T13:16:00",
+      "title": "Laureates Playhouse"
+    },
+    "city_fa84a6025730": {
+      "decision": "rejected",
+      "url": "https://allevents.in/agartala/da-biraj/200030766936213",
+      "reason": "Rejected during Job 5 review",
+      "at": "2026-12-18T13:16:01",
+      "title": "DA BIRAJ"
+    },
+    "city_fb44174209f8": {
+      "decision": "approved",
+      "status": "confirmed",
+      "at": "2026-12-18T13:30:43",
+      "title": "45th Agartala Book Fair (Jora Publications Stall)"
+    },
+    "city_8a9d8f53557b": {
+      "decision": "rejected",
+      "url": "https://allevents.in/agartala/prabashi-tripurabashi-summit-30/200031185355740",
+      "reason": "Rejected during Job 5 review",
+      "at": "2026-12-18T13:31:16",
+      "title": "Prabashi Tripurabashi Summit 3.0"
+    },
+    "city_477af5c3c0ff": {
+      "decision": "approved",
+      "status": "confirmed",
+      "at": "2026-12-18T13:31:25",
+      "title": "Second Unity Promo Fest: Papon Live in Concert"
+    },
+    "city_955abb3e3fb2": {
+      "decision": "approved",
+      "status": "confirmed",
+      "at": "2026-12-18T18:02:42",
+      "title": "Unity Promo Fest: Jampui Hills",
+      "url": "https://www.indiatodayne.in/tripura/story/papon-monali-thakur-ankit-tiwari-to-headline-tripuras-unity-promo-fest-2026-1483681-2026-12-04",
+      "auto": true
+    },
+    "city_5f78c1c6ee20": {
+      "decision": "approved",
+      "status": "confirmed",
+      "at": "2026-12-18T18:02:42",
+      "title": "Unity Promo Fest: Belonia",
+      "url": "https://www.indiatodayne.in/tripura/story/papon-monali-thakur-ankit-tiwari-to-headline-tripuras-unity-promo-fest-2026-1483681-2026-12-04",
+      "auto": true
+    },
+    "city_66da5a4e8c67": {
+      "decision": "approved",
+      "status": "confirmed",
+      "at": "2026-12-18T18:02:42",
+      "title": "Unity Promo Fest: Dumboor",
+      "url": "https://www.indiatodayne.in/tripura/story/papon-monali-thakur-ankit-tiwari-to-headline-tripuras-unity-promo-fest-2026-1483681-2026-12-04",
+      "auto": true
     }
   }
 }

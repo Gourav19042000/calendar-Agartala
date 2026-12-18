@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/data/published_events.json"
+  [headers.values]
+    Cache-Control = "public, max-age=60, must-revalidate"
+
+[[headers]]
+  for = "/data/events.js"
+  [headers.values]
+    Cache-Control = "public, max-age=60, must-revalidate"

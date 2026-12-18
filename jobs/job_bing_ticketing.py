@@ -37,6 +37,8 @@ BING_QUERIES = [
     ("eventbrite", "site:eventbrite.com Agartala"),
     ("ticketnew", "site:ticketnew.com Agartala"),
     ("tripura-tourism", "site:tripuratourism.gov.in festival"),
+    ("tripurainfo", "site:tripurainfo.com Agartala OR Tripura"),
+    ("newsonair", "site:newsonair.gov.in Agartala OR Tripura"),
 ]
 
 DIRECT_LISTING_PAGES = [

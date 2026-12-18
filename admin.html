@@ -151,9 +151,10 @@ pre.log{background:#18181B;color:#E4E4E7;padding:12px;border-radius:10px;font-si
     <div class="card">
       <h3 style="margin:0 0 8px">Run Collectors & Watchdog Manually</h3>
       <div class="actions">
+        <button class="btn primary" data-run="run_full_pipeline">Run Full Pipeline (1A + 1B + Job 2 → AI Curator → Watchdog)</button>
         <button class="btn" data-run="job_google_news">Run Job 1A (Google News + RSS)</button>
         <button class="btn" data-run="job_bing_ticketing">Run Job 1B (Bing + Ticketing)</button>
-        <button class="btn primary" data-run="ai_curator">Run AI Curator</button>
+        <button class="btn" data-run="ai_curator">Run AI Curator Only</button>
         <button class="btn" data-run="job6_publish">Rebuild Publish Bundle (Job 6)</button>
         <button class="btn" data-run="job7_watchdog">Run Watchdog (Job 7)</button>
       </div>
@@ -220,7 +221,7 @@ function renderReview() {
     if (bkt !== "all" && it.bucket !== bkt) return false;
     if (q && !(it.title + " " + it.venue + " " + it.domain + " " + it.url).toLowerCase().includes(q)) return false;
     return true;
-  });
+  }).sort((a, b) => (Number(b.score || 0) - Number(a.score || 0)) || (a.date || "9999").localeCompare(b.date || "9999"));
   if (!list.length) {
     $("#reviewList").innerHTML = `<div class="card"><p class="meta">No review items match the current filter.</p></div>`;
     return;
@@ -230,9 +231,10 @@ function renderReview() {
       <div class="rcard">
         <div>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+            <span class="pill ok">Rank #${idx + 1} · Score ${esc(it.score || 0)}</span>
             <span class="pill">${esc(it.bucket)}</span>
             <span class="pill ${it.suggested_status === 'expected' ? 'warn' : 'ok'}">Suggested: ${esc(it.suggested_status)}</span>
-            <span class="meta">Score: <b>${esc(it.score)}</b> · Sources: <b>${esc(it.source_count)}</b> · Domain: <b>${esc(it.domain || it.origin)}</b></span>
+            <span class="meta">Sources: <b>${esc(it.source_count)}</b> · Domain: <b>${esc(it.domain || it.origin)}</b></span>
           </div>
           ${it.reasons && it.reasons.length ? `<div class="meta" style="color:var(--warn);margin-top:6px">⚠️ ${esc(it.reasons.join("; "))}</div>` : ""}
           ${it.expected_date_label ? `<div class="meta" style="margin-top:4px">Pattern window: <b>${esc(it.expected_date_label)}</b></div>` : ""}
@@ -241,7 +243,8 @@ function renderReview() {
             <div class="f"><label>Date (YYYY-MM-DD)</label><input data-f="date" value="${esc(it.date)}"></div>
             <div class="f"><label>End Date (optional)</label><input data-f="end_date" value="${esc(it.end_date)}"></div>
             <div class="f"><label>Time (HH:MM)</label><input data-f="time" value="${esc(it.time)}"></div>
-            <div class="f"><label>Venue</label><input data-f="venue" value="${esc(it.venue)}"></div>
+            <div class="f"><label>Venue / Place</label><input data-f="venue" value="${esc(it.venue)}"></div>
+            <div class="f"><label>Artist(s) Performing</label><input data-f="artists" value="${esc(it.artists || '')}" placeholder="e.g. Papon, speakers"></div>
             <div class="f"><label>Category</label>
               <select data-f="category">
                 ${["festival","concert","cultural","fair","sports","youth","community"].map(c => `<option value="${c}" ${it.category===c?"selected":""}>${c}</option>`).join("")}
@@ -255,6 +258,7 @@ function renderReview() {
             </div>
             <div class="f"><label>Source URL</label><input data-f="url" value="${esc(it.url)}"></div>
           </div>
+          <div class="f" style="margin-top:8px"><label>Description</label><input data-f="description" value="${esc(it.description || '')}" placeholder="Short event description"></div>
           <div class="f" style="margin-top:8px"><label>Public Note / Basis (shown for Expected or extra info)</label><input data-f="basis" value="${esc(it.expected_date_label || (it.years_observed && it.years_observed.length ? 'Observed in ' + it.years_observed.join(', ') : ''))}"></div>
           <div class="actions">
             <button class="btn primary" data-act="approve_confirmed">✓ Approve as Confirmed</button>
@@ -282,14 +286,42 @@ function renderPublished() {
       <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">
         <div>
           <span class="pill ${e.status === 'expected' ? 'warn' : 'ok'}">${e.status === 'expected' ? '~ Expected Pattern' : '✓ Confirmed'}</span>
+          <span class="pill">${e.verified_by === 'auto_rank_high' ? '🤖 Auto-published' : '👤 Human verified'}</span>
           <span class="pill">${esc(e.category)}</span>
           <strong style="margin-left:6px">${esc(e.title)}</strong>
           <div class="meta" style="margin-top:4px">
             📅 ${esc(e.date)}${e.end_date && e.end_date !== e.date ? " to " + esc(e.end_date) : ""} ${e.time ? "· " + esc(e.time) : ""} · 📍 ${esc(e.venue || "Agartala")} · Source: <a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.domain || e.url)}</a>
           </div>
+          ${e.artists ? `<div class="meta">🎤 Performing: ${esc(e.artists)}</div>` : ""}
+          ${e.description ? `<div class="meta">${esc(e.description)}</div>` : ""}
           ${e.basis ? `<div class="meta">Basis: ${esc(e.basis)}</div>` : ""}
         </div>
-        <button class="btn danger" data-unpub="${esc(e.id)}">Unpublish</button>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn" data-edit-pub="${esc(e.id)}">✏️ Edit</button>
+          <button class="btn danger" data-unpub="${esc(e.id)}">Unpublish</button>
+        </div>
+      </div>
+      <div class="pub-edit-form" hidden style="margin-top:12px;border-top:1px solid var(--border);padding-top:12px">
+        <div class="fields">
+          <div class="f"><label>Festival / Event Name</label><input data-pe="title" value="${esc(e.title)}"></div>
+          <div class="f"><label>Artist(s) Performing</label><input data-pe="artists" value="${esc(e.artists || '')}" placeholder="e.g. Papon, local artists"></div>
+          <div class="f"><label>Place / Venue</label><input data-pe="venue" value="${esc(e.venue || '')}"></div>
+          <div class="f"><label>Start Date (YYYY-MM-DD)</label><input data-pe="date" value="${esc(e.date)}"></div>
+          <div class="f"><label>End Date (optional)</label><input data-pe="end_date" value="${esc(e.end_date || '')}"></div>
+          <div class="f"><label>Time (HH:MM)</label><input data-pe="time" value="${esc(e.time || '')}"></div>
+          <div class="f"><label>Category</label>
+            <select data-pe="category">
+              ${["festival","concert","cultural","fair","sports","youth","community"].map(c => `<option value="${c}" ${e.category===c?"selected":""}>${c}</option>`).join("")}
+            </select>
+          </div>
+          <div class="f"><label>Source URL</label><input data-pe="url" value="${esc(e.url || '')}"></div>
+        </div>
+        <div class="f" style="margin-top:8px"><label>Description</label><input data-pe="description" value="${esc(e.description || '')}"></div>
+        <div class="f" style="margin-top:8px"><label>Public Note / Basis</label><input data-pe="basis" value="${esc(e.basis || '')}"></div>
+        <div class="actions">
+          <button class="btn primary" data-save-pub="${esc(e.id)}">Save Changes</button>
+          <button class="btn" data-cancel-pub="${esc(e.id)}">Cancel</button>
+        </div>
       </div>
     </div>
   `).join("") : `<div class="card"><p class="meta">No published events match.</p></div>`;
@@ -394,6 +426,28 @@ $("#reviewList").addEventListener("click", async e => {
 });
 
 $("#publishedList").addEventListener("click", async e => {
+  const editBtn = e.target.closest("[data-edit-pub]");
+  if (editBtn) {
+    const form = editBtn.closest("[data-pid]").querySelector(".pub-edit-form");
+    if (form) form.hidden = !form.hidden;
+    return;
+  }
+  const cancelBtn = e.target.closest("[data-cancel-pub]");
+  if (cancelBtn) {
+    const form = cancelBtn.closest("[data-pid]").querySelector(".pub-edit-form");
+    if (form) form.hidden = true;
+    return;
+  }
+  const saveBtn = e.target.closest("[data-save-pub]");
+  if (saveBtn) {
+    const card = saveBtn.closest("[data-pid]");
+    const item = {id: saveBtn.dataset.savePub};
+    card.querySelectorAll("[data-pe]").forEach(inp => { item[inp.dataset.pe] = inp.value; });
+    const res = await api("/api/admin/decide", {method: "POST", body: JSON.stringify({action: "edit_published", item})});
+    toast(res.message || res.error || "Saved");
+    if (res.ok) loadData();
+    return;
+  }
   const btn = e.target.closest("[data-unpub]");
   if (!btn) return;
   const res = await api("/api/admin/decide", {

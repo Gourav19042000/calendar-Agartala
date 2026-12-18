@@ -1,10 +1,14 @@
 {
-  "generated_at": "2026-12-18T12:34:24",
+  "generated_at": "2026-12-18T23:11:42",
   "health": {
     "news.google.com": {
-      "attempts": 66,
-      "ok": 66,
-      "errors": [],
+      "attempts": 100,
+      "ok": 97,
+      "errors": [
+        "HTTP 429 https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMkx6Q0dGQXZNWUtyV2pFYXM2MUhYLWY0SF8yW",
+        "HTTP 429 https://news.google.com/rss/articles/CBMijwJBVV95cUxQWGUtVi1PUVRBYmEtMm9fb1VXTVR6U0dMdDdod",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHdWeFNudjRQelBRaTJDLUg5bnpCVDVwazFIM"
+      ],
       "statuses": [
         200,
         200,
@@ -39,6 +43,40 @@
         200,
         200,
         200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
         200,
         200,
         200,
@@ -74,21 +112,7 @@
         200
       ]
     },
-    "northeasttoday.in": {
-      "attempts": 3,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://northeasttoday.in/feed",
-        "HTTP 403 https://northeasttoday.in/northeast/500-youth-delegates-from-seven-countries-23-states-att",
-        "HTTP 403 https://northeasttoday.in/northeast/tripura-minister-sushanta-chowdhury-defends-unity-prom"
-      ],
-      "statuses": [
-        403,
-        403,
-        403
-      ]
-    },
-    "www.eastmojo.com": {
+    "tripuratimes.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -97,6 +121,18 @@
       ]
     },
     "enewstime.in": {
+      "attempts": 5,
+      "ok": 5,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "northeasttoday.in": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -105,7 +141,7 @@
         200
       ]
     },
-    "nenow.in": {
+    "www.eastmojo.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -123,9 +159,51 @@
     },
     "www.aninews.in": {
       "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.aninews.in": {
+      "attempts": 9,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-inaugurates-5th-in"
+        "HTTP 403 https://www.aninews.in/news/national/general-news/agartala-to-become-clean-modern-and-city",
+        "HTTP 403 https://www.aninews.in/news/national/general-news/agartala-tea-auction-centre-to-boost-tri",
+        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-attends-32nd-tripe",
+        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-one-killed-in-suspected-gas-pipe",
+        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carniv",
+        "HTTP 403 https://www.aninews.in/news/national/general-news/albert-ekka-brigade-conducts-know-your-a",
+        "HTTP 403 https://www.aninews.in/news/national/general-news/agartala-spear-corps-assam-rifles-pay-tr",
+        "HTTP 403 https://www.aninews.in/news/national/politics/tripura-cm-manik-saha-flags-off-agartala-kar",
+        "HTTP 403 https://www.aninews.in/news/national/general-news/indian-army-celebrates-international-day"
+      ],
+      "statuses": [
+        403,
+        403,
+        403,
+        403,
+        403,
+        403,
+        403,
+        403,
+        403
+      ]
+    },
+    "www.scconline.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.indiagazette.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)> https://www.indiagazette.com/news/279510329/tripura-to-organise-kaushal-mahotsav"
       ],
       "statuses": [
         403
@@ -183,7 +261,69 @@
         200
       ]
     },
+    "theshillongtimes.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.newindianexpress.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.sentinelassam.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
     "www.indiatodayne.in": {
+      "attempts": 4,
+      "ok": 4,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "barakbulletin.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "timesofindia.indiatimes.com": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "safariindia.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "m.dailyhunt.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -192,15 +332,10 @@
       ]
     },
     "allevents.in": {
-      "attempts": 37,
-      "ok": 37,
+      "attempts": 32,
+      "ok": 32,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -247,10 +382,12 @@
     },
     "insider.in": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
+      "ok": 0,
+      "errors": [
+        "HTTP 502 https://insider.in/city/agartala"
+      ],
       "statuses": [
-        200
+        502
       ]
     },
     "www.eventbrite.com": {
@@ -265,15 +402,23 @@
     },
     "tripuratourism.gov.in": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "URLError: <urlopen error timed out> https://tripuratourism.gov.in/"
-      ],
-      "statuses": []
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.eventbrite.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
     },
     "www.bing.com": {
-      "attempts": 14,
-      "ok": 14,
+      "attempts": 16,
+      "ok": 16,
       "errors": [],
       "statuses": [
         200,
@@ -289,180 +434,8 @@
         200,
         200,
         200,
-        200
-      ]
-    },
-    "www.redfin.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 405 https://www.redfin.com/NJ/Whiting/1800-Paterson-Ave-08759/home/37440678?msockid=0ce47c557b"
-      ],
-      "statuses": [
-        405
-      ]
-    },
-    "www.realtor.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 429 https://www.realtor.com/realestateandhomes-detail/1800-Paterson-Ave_Whiting_NJ_08759_M5315"
-      ],
-      "statuses": [
-        429
-      ]
-    },
-    "www.zillow.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.zillow.com/homedetails/1800-Paterson-Ave-Whiting-NJ-08759/39674268_zpid/?msock"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.homes.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.homes.com/property/1800-paterson-ave-whiting-nj/sq37v10dcvqyt/?msockid=0ce47c5"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.trulia.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.trulia.com/home/1800-paterson-ave-whiting-nj-08759-39674268"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.newjerseyrealestatenetwork.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 410 https://www.newjerseyrealestatenetwork.com/property-search/detail/187/22602023/1800-paters"
-      ],
-      "statuses": [
-        410
-      ]
-    },
-    "cavyro.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.remax.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "saidmediagency.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.meta.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 400 https://www.meta.com/account-recovery-support/ai-support-assistant/",
-        "HTTP 400 https://www.meta.com/account-recovery-support/"
-      ],
-      "statuses": [
-        400,
-        400
-      ]
-    },
-    "www.alphr.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.alphr.com/messenger-you-cant-message-this-account/"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.cloudspress.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.cloudspress.com/how-to-fix-messenger-error-you-cant-message-this-account/"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "247wallst.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "recoveraccount.eu": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.newsminimalist.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 429 https://www.newsminimalist.com/articles/steve-ballmers-1989-margin-bet-on-microsoft-turned"
-      ],
-      "statuses": [
-        429
-      ]
-    },
-    "www.cerritosnewspaper.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.guidingtech.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.europesays.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.coldwellbankerhomes.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
+        200,
+        200,
         200
       ]
     }

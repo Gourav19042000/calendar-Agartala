@@ -33,12 +33,16 @@ GNEWS_QUERIES = [
     ("tripura-tourism", "Tripura Tourism Agartala festival"),
     ("unity-promo", "Tripura Unity Promo Fest Agartala"),
     ("book-fair", "Agartala Book Fair"),
+    ("durga-puja", "Agartala Durga Puja Saptami Ashtami Navami Dashami"),
     ("gomon", "Agartala Mayer Gomon OR Maayer Gomon carnival"),
+    ("tripurainfo", "site:tripurainfo.com Agartala OR Tripura"),
+    ("newsonair", "site:newsonair.gov.in Agartala OR Tripura"),
 ]
 
 LOCAL_RSS_FEEDS = [
     ("enewstime-rss", "https://enewstime.in/feed"),
     ("tripurastar-rss", "https://tripurastarnews.com/feed"),
+    ("tripuratimes-rss", "https://tripuratimes.com/rss.xml"),
     ("northeasttoday-rss", "https://northeasttoday.in/feed"),
     ("eastmojo-rss", "https://www.eastmojo.com/feed"),
     ("nenow-rss", "https://nenow.in/feed"),

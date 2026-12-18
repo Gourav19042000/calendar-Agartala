@@ -6,150 +6,1426 @@
     "tentative_flag": "tent=1 marks moon-sighting dates (±1 day) or unconfirmed provisional rows."
   },
   "holidays": [
-    ["2025-01-14", null, "Pous Parban", ["tripura"], "🌾"],
-    ["2025-01-14", null, "Makara Sankranti", ["karnataka"], "🪁"],
-    ["2025-01-23", null, "Netaji Subhas Chandra Bose Jayanti", ["tripura"], "🎖️"],
-    ["2025-01-26", null, "Republic Day", ["national", "tripura", "karnataka"], "🇮🇳"],
-    ["2025-02-03", null, "Saraswati Puja", ["tripura"], "📖"],
-    ["2025-02-26", null, "Maha Shivaratri", ["national", "tripura", "karnataka"], "🔱"],
-    ["2025-03-14", null, "Holi", ["national"], "🎨"],
-    ["2025-03-15", null, "Holi (Tripura date)", ["tripura"], "🎨"],
-    ["2025-03-30", null, "Ugadi", ["karnataka"], "🌸"],
-    ["2025-03-31", null, "Eid al-Fitr", ["national", "tripura", "karnataka"], "🌙"],
-    ["2025-04-10", null, "Mahavir Jayanti", ["national", "karnataka"], "☸️"],
-    ["2025-04-14", null, "Dr. B. R. Ambedkar Jayanti", ["karnataka"], "📘"],
-    ["2025-04-14", null, "Biju / Buisu Festival", ["tripura"], "🎊"],
-    ["2025-04-15", null, "Bengali New Year's Day", ["tripura"], "🌾"],
-    ["2025-04-18", null, "Good Friday", ["national", "tripura", "karnataka"], "✝️"],
-    ["2025-04-21", null, "Garia Puja", ["tripura"], "🌱"],
-    ["2025-04-30", null, "Basava Jayanti", ["karnataka"], "🌿"],
-    ["2025-05-01", null, "May Day", ["karnataka"], "🔨"],
-    ["2025-05-09", null, "Rabindranath Tagore Jayanti", ["tripura"], "✒️"],
-    ["2025-05-12", null, "Buddha Purnima", ["national", "tripura"], "🧘"],
-    ["2025-05-26", null, "Kazi Nazrul Islam Jayanti", ["tripura"], "📚"],
-    ["2025-06-07", null, "Eid al-Adha (Bakrid)", ["national", "tripura", "karnataka"], "🌙"],
-    ["2025-07-03", null, "Kharchi Puja", ["tripura"], "🔱"],
-    ["2025-07-06", null, "Muharram", ["national", "tripura", "karnataka"], "🌙"],
-    ["2025-07-19", null, "Ker Puja", ["tripura"], "🛡️"],
-    ["2025-08-15", null, "Independence Day", ["national", "tripura", "karnataka"], "🇮🇳"],
-    ["2025-08-16", null, "Janmashtami", ["national", "tripura"], "🪈"],
-    ["2025-08-19", null, "Maharaja Bir Bikram Jayanti", ["tripura"], "👑"],
-    ["2025-08-27", null, "Ganesh Chaturthi", ["karnataka"], "🐘"],
-    ["2025-09-05", null, "Milad un-Nabi", ["national", "tripura", "karnataka"], "🌙"],
-    ["2025-09-21", null, "Mahalaya Amavasye", ["karnataka"], "🪷"],
-    ["2025-09-29", "2025-10-04", "Durga Puja", ["tripura"], "🪷"],
-    ["2025-10-01", null, "Maha Navami / Ayudha Puja / Vijaya Dashami", ["karnataka"], "🛠️"],
-    ["2025-10-02", null, "Gandhi Jayanti", ["national", "tripura", "karnataka"], "🕊️"],
-    ["2025-10-02", null, "Dussehra", ["national"], "🏹"],
-    ["2025-10-06", null, "Lakshmi Puja", ["tripura"], "🪙"],
-    ["2025-10-07", null, "Maharshi Valmiki Jayanti", ["karnataka"], "📖"],
-    ["2025-10-20", null, "Diwali / Deepavali", ["national", "tripura"], "🪔"],
-    ["2025-10-20", null, "Naraka Chaturdashi", ["karnataka"], "🪔"],
-    ["2025-10-22", null, "Balipadyami / Deepavali", ["karnataka"], "🪔"],
-    ["2025-11-01", null, "Kannada Rajyothsava", ["karnataka"], "🎉"],
-    ["2025-11-05", null, "Guru Nanak Jayanti", ["national"], "🪯"],
-    ["2025-11-08", null, "Kanaka Dasa Jayanti", ["karnataka"], "📿"],
-    ["2025-12-25", null, "Christmas", ["national", "tripura", "karnataka"], "🎄"],
-
-    ["2026-01-14", null, "Pous Parban", ["tripura"], "🌾"],
-    ["2026-01-15", null, "Makara Sankranti", ["karnataka"], "🪁"],
-    ["2026-01-23", null, "Netaji Subhas Chandra Bose Jayanti", ["tripura"], "🎖️"],
-    ["2026-01-26", null, "Republic Day", ["national", "tripura", "karnataka"], "🇮🇳"],
-    ["2026-02-15", null, "Maha Shivaratri", ["karnataka"], "🔱"],
-    ["2026-03-04", null, "Holi", ["national", "tripura"], "🎨"],
-    ["2026-03-19", null, "Ugadi", ["karnataka"], "🌸"],
-    ["2026-03-21", null, "Eid al-Fitr", ["national", "tripura", "karnataka"], "🌙", 1],
-    ["2026-03-26", null, "Ram Navami", ["national"], "🏹"],
-    ["2026-03-31", null, "Mahavir Jayanti", ["national", "karnataka"], "☸️"],
-    ["2026-04-03", null, "Good Friday", ["national", "tripura", "karnataka"], "✝️"],
-    ["2026-04-14", null, "Dr. B. R. Ambedkar Jayanti", ["karnataka"], "📘"],
-    ["2026-04-14", null, "Biju / Buisu Festival", ["tripura"], "🎊"],
-    ["2026-04-15", null, "Bengali New Year's Day", ["tripura"], "🌾"],
-    ["2026-04-20", null, "Basava Jayanti", ["karnataka"], "🌿"],
-    ["2026-04-21", null, "Garia Puja", ["tripura"], "🌱"],
-    ["2026-05-01", null, "Buddha Purnima", ["national", "tripura"], "🧘"],
-    ["2026-05-01", null, "May Day", ["karnataka"], "🔨"],
-    ["2026-05-26", null, "Kazi Nazrul Islam Jayanti", ["tripura"], "📚"],
-    ["2026-05-27", null, "Eid al-Adha (Tripura date)", ["tripura"], "🌙", 1],
-    ["2026-05-28", null, "Eid al-Adha (Bakrid)", ["national", "karnataka"], "🌙", 1],
-    ["2026-06-26", null, "Muharram", ["national", "tripura", "karnataka"], "🌙", 1],
-    ["2026-07-22", null, "Kharchi Puja", ["tripura"], "🔱"],
-    ["2026-08-04", null, "Ker Puja", ["tripura"], "🛡️"],
-    ["2026-08-15", null, "Independence Day", ["national", "tripura", "karnataka"], "🇮🇳"],
-    ["2026-08-19", null, "Maharaja Bir Bikram Jayanti", ["tripura"], "👑"],
-    ["2026-08-26", null, "Milad un-Nabi", ["national", "tripura", "karnataka"], "🌙", 1],
-    ["2026-09-04", null, "Janmashtami", ["national", "tripura"], "🪈"],
-    ["2026-09-14", null, "Ganesh Chaturthi", ["karnataka"], "🐘"],
-    ["2026-10-02", null, "Gandhi Jayanti", ["national", "tripura", "karnataka"], "🕊️"],
-    ["2026-10-10", null, "Mahalaya Amavasye", ["karnataka"], "🪷"],
-    ["2026-10-17", "2026-10-23", "Durga Puja", ["tripura"], "🪷"],
-    ["2026-10-20", null, "Dussehra", ["national"], "🏹"],
-    ["2026-10-20", null, "Maha Navami / Ayudha Puja", ["karnataka"], "🛠️"],
-    ["2026-10-21", null, "Vijaya Dashami", ["tripura", "karnataka"], "🏹"],
-    ["2026-10-25", null, "Maharshi Valmiki Jayanti", ["karnataka"], "📖"],
-    ["2026-10-26", null, "Lakshmi Puja", ["tripura"], "🪙"],
-    ["2026-11-01", null, "Kannada Rajyothsava", ["karnataka"], "🎉"],
-    ["2026-11-08", null, "Diwali / Deepavali", ["national"], "🪔"],
-    ["2026-11-08", null, "Naraka Chaturdashi", ["karnataka"], "🪔"],
-    ["2026-11-09", null, "Diwali", ["tripura"], "🪔"],
-    ["2026-11-10", null, "Balipadyami / Deepavali", ["karnataka"], "🪔"],
-    ["2026-11-24", null, "Guru Nanak Jayanti", ["national"], "🪯"],
-    ["2026-11-27", null, "Kanaka Dasa Jayanti", ["karnataka"], "📿"],
-    ["2026-12-25", null, "Christmas", ["national", "tripura", "karnataka"], "🎄"],
-
-    ["2027-01-15", null, "Pous Parban", ["tripura"], "🌾"],
-    ["2027-01-15", null, "Makara Sankranti", ["karnataka"], "🪁"],
-    ["2027-01-23", null, "Netaji Subhas Chandra Bose Jayanti", ["tripura"], "🎖️"],
-    ["2027-01-26", null, "Republic Day", ["national", "tripura", "karnataka"], "🇮🇳"],
-    ["2027-02-11", null, "Saraswati Puja", ["tripura"], "📖"],
-    ["2027-03-06", null, "Maha Shivaratri", ["karnataka"], "🔱"],
-    ["2027-03-10", null, "Eid al-Fitr", ["national", "tripura", "karnataka"], "🌙", 1],
-    ["2027-03-23", null, "Holi", ["national", "tripura"], "🎨"],
-    ["2027-03-26", null, "Good Friday", ["national", "tripura", "karnataka"], "✝️"],
-    ["2027-04-07", null, "Ugadi", ["karnataka"], "🌸"],
-    ["2027-04-14", null, "Dr. B. R. Ambedkar Jayanti", ["karnataka"], "📘"],
-    ["2027-04-14", null, "Biju / Buisu Festival", ["tripura"], "🎊"],
-    ["2027-04-15", null, "Ram Navami", ["national"], "🏹"],
-    ["2027-04-15", null, "Bengali New Year's Day", ["tripura"], "🌾"],
-    ["2027-04-18", null, "Mahavir Jayanti (Karnataka date)", ["karnataka"], "☸️"],
-    ["2027-04-19", null, "Mahavir Jayanti", ["national"], "☸️"],
-    ["2027-04-21", "2027-04-22", "Garia Puja", ["tripura"], "🌱"],
-    ["2027-05-01", null, "May Day", ["karnataka"], "🔨"],
-    ["2027-05-09", null, "Basava Jayanti", ["karnataka"], "🌿"],
-    ["2027-05-17", null, "Eid al-Adha (Bakrid)", ["national", "tripura", "karnataka"], "🌙", 1],
-    ["2027-05-20", null, "Buddha Purnima", ["national", "tripura"], "🧘"],
-    ["2027-05-26", null, "Kazi Nazrul Islam Jayanti", ["tripura"], "📚"],
-    ["2027-06-16", null, "Muharram", ["national", "tripura", "karnataka"], "🌙", 1],
-    ["2027-07-11", null, "Kharchi Puja", ["tripura"], "🔱", 1],
-    ["2027-07-27", null, "Ker Puja", ["tripura"], "🛡️"],
-    ["2027-08-15", null, "Independence Day", ["national", "tripura", "karnataka"], "🇮🇳"],
-    ["2027-08-15", null, "Milad un-Nabi", ["national", "tripura", "karnataka"], "🌙", 1],
-    ["2027-08-19", null, "Maharaja Bir Bikram Jayanti", ["tripura"], "👑"],
-    ["2027-08-25", null, "Janmashtami", ["national", "tripura"], "🪈"],
-    ["2027-09-04", null, "Ganesh Chaturthi", ["karnataka"], "🐘"],
-    ["2027-09-29", null, "Mahalaya Amavasye", ["tripura", "karnataka"], "🪷"],
-    ["2027-10-02", null, "Gandhi Jayanti", ["national", "tripura", "karnataka"], "🕊️"],
-    ["2027-10-06", "2027-10-14", "Durga Puja", ["tripura"], "🪷"],
-    ["2027-10-09", null, "Dussehra", ["national"], "🏹"],
-    ["2027-10-09", null, "Maha Navami / Ayudha Puja", ["karnataka"], "🛠️"],
-    ["2027-10-10", null, "Vijaya Dashami", ["tripura", "karnataka"], "🏹"],
-    ["2027-10-15", null, "Maharshi Valmiki Jayanti", ["karnataka"], "📖"],
-    ["2027-10-15", null, "Lakshmi Puja", ["tripura"], "🪙"],
-    ["2027-10-28", null, "Naraka Chaturdashi", ["karnataka"], "🪔"],
-    ["2027-10-29", null, "Diwali / Deepavali", ["national", "tripura"], "🪔"],
-    ["2027-10-30", null, "Balipadyami / Deepavali", ["karnataka"], "🪔"],
-    ["2027-11-01", null, "Kannada Rajyothsava", ["karnataka"], "🎉"],
-    ["2027-11-14", null, "Guru Nanak Jayanti", ["national"], "🪯"],
-    ["2027-11-16", null, "Kanaka Dasa Jayanti", ["karnataka"], "📿"],
-    ["2027-12-25", null, "Christmas", ["national", "tripura", "karnataka"], "🎄"],
-
-    ["2028-01-23", null, "Netaji Subhas Chandra Bose Jayanti", ["tripura"], "🎖️"],
-    ["2028-01-26", null, "Republic Day", ["national", "tripura", "karnataka"], "🇮🇳"],
-    ["2028-05-26", null, "Kazi Nazrul Islam Jayanti", ["tripura"], "📚"],
-    ["2028-08-15", null, "Independence Day", ["national", "tripura", "karnataka"], "🇮🇳"],
-    ["2028-08-19", null, "Maharaja Bir Bikram Jayanti", ["tripura"], "👑"],
-    ["2028-10-02", null, "Gandhi Jayanti", ["national", "tripura", "karnataka"], "🕊️"],
-    ["2028-11-01", null, "Kannada Rajyothsava", ["karnataka"], "🎉"],
-    ["2028-12-25", null, "Christmas", ["national", "tripura", "karnataka"], "🎄"]
-  ]
+    [
+      "2025-01-14",
+      null,
+      "Pous Parban",
+      [
+        "tripura"
+      ],
+      "🌾"
+    ],
+    [
+      "2025-01-14",
+      null,
+      "Makara Sankranti",
+      [
+        "karnataka"
+      ],
+      "🪁"
+    ],
+    [
+      "2025-01-23",
+      null,
+      "Netaji Subhas Chandra Bose Jayanti",
+      [
+        "tripura"
+      ],
+      "🎖️"
+    ],
+    [
+      "2025-01-26",
+      null,
+      "Republic Day",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🇮🇳"
+    ],
+    [
+      "2025-02-03",
+      null,
+      "Saraswati Puja",
+      [
+        "tripura"
+      ],
+      "📖"
+    ],
+    [
+      "2025-02-26",
+      null,
+      "Maha Shivaratri",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🔱"
+    ],
+    [
+      "2025-03-14",
+      null,
+      "Holi",
+      [
+        "national"
+      ],
+      "🎨"
+    ],
+    [
+      "2025-03-15",
+      null,
+      "Holi (Tripura date)",
+      [
+        "tripura"
+      ],
+      "🎨"
+    ],
+    [
+      "2025-03-30",
+      null,
+      "Ugadi",
+      [
+        "karnataka"
+      ],
+      "🌸"
+    ],
+    [
+      "2025-03-31",
+      null,
+      "Eid al-Fitr",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙"
+    ],
+    [
+      "2025-04-10",
+      null,
+      "Mahavir Jayanti",
+      [
+        "national",
+        "karnataka"
+      ],
+      "☸️"
+    ],
+    [
+      "2025-04-14",
+      null,
+      "Dr. B. R. Ambedkar Jayanti",
+      [
+        "karnataka"
+      ],
+      "📘"
+    ],
+    [
+      "2025-04-14",
+      null,
+      "Biju / Buisu Festival",
+      [
+        "tripura"
+      ],
+      "🎊"
+    ],
+    [
+      "2025-04-15",
+      null,
+      "Bengali New Year's Day",
+      [
+        "tripura"
+      ],
+      "🌾"
+    ],
+    [
+      "2025-04-18",
+      null,
+      "Good Friday",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "✝️"
+    ],
+    [
+      "2025-04-21",
+      null,
+      "Garia Puja",
+      [
+        "tripura"
+      ],
+      "🌱"
+    ],
+    [
+      "2025-04-30",
+      null,
+      "Basava Jayanti",
+      [
+        "karnataka"
+      ],
+      "🌿"
+    ],
+    [
+      "2025-05-01",
+      null,
+      "May Day",
+      [
+        "karnataka"
+      ],
+      "🔨"
+    ],
+    [
+      "2025-05-09",
+      null,
+      "Rabindranath Tagore Jayanti",
+      [
+        "tripura"
+      ],
+      "✒️"
+    ],
+    [
+      "2025-05-12",
+      null,
+      "Buddha Purnima",
+      [
+        "national",
+        "tripura"
+      ],
+      "🧘"
+    ],
+    [
+      "2025-05-26",
+      null,
+      "Kazi Nazrul Islam Jayanti",
+      [
+        "tripura"
+      ],
+      "📚"
+    ],
+    [
+      "2025-06-07",
+      null,
+      "Eid al-Adha (Bakrid)",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙"
+    ],
+    [
+      "2025-07-03",
+      null,
+      "Kharchi Puja",
+      [
+        "tripura"
+      ],
+      "🔱"
+    ],
+    [
+      "2025-07-06",
+      null,
+      "Muharram",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙"
+    ],
+    [
+      "2025-07-19",
+      null,
+      "Ker Puja",
+      [
+        "tripura"
+      ],
+      "🛡️"
+    ],
+    [
+      "2025-08-15",
+      null,
+      "Independence Day",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🇮🇳"
+    ],
+    [
+      "2025-08-16",
+      null,
+      "Janmashtami",
+      [
+        "national",
+        "tripura"
+      ],
+      "🪈"
+    ],
+    [
+      "2025-08-19",
+      null,
+      "Maharaja Bir Bikram Jayanti",
+      [
+        "tripura"
+      ],
+      "👑"
+    ],
+    [
+      "2025-08-27",
+      null,
+      "Ganesh Chaturthi",
+      [
+        "karnataka"
+      ],
+      "🐘"
+    ],
+    [
+      "2025-09-05",
+      null,
+      "Milad un-Nabi",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙"
+    ],
+    [
+      "2025-09-21",
+      null,
+      "Mahalaya Amavasye",
+      [
+        "karnataka"
+      ],
+      "🪷"
+    ],
+    [
+      "2025-09-29",
+      "2025-10-04",
+      "Durga Puja",
+      [
+        "tripura"
+      ],
+      "🪷"
+    ],
+    [
+      "2025-10-01",
+      null,
+      "Maha Navami / Ayudha Puja / Vijaya Dashami",
+      [
+        "karnataka"
+      ],
+      "🛠️"
+    ],
+    [
+      "2025-10-02",
+      null,
+      "Gandhi Jayanti",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🕊️"
+    ],
+    [
+      "2025-10-02",
+      null,
+      "Dussehra",
+      [
+        "national"
+      ],
+      "🏹"
+    ],
+    [
+      "2025-10-06",
+      null,
+      "Lakshmi Puja",
+      [
+        "tripura"
+      ],
+      "🪙"
+    ],
+    [
+      "2025-10-07",
+      null,
+      "Maharshi Valmiki Jayanti",
+      [
+        "karnataka"
+      ],
+      "📖"
+    ],
+    [
+      "2025-10-20",
+      null,
+      "Diwali / Deepavali",
+      [
+        "national",
+        "tripura"
+      ],
+      "🪔"
+    ],
+    [
+      "2025-10-20",
+      null,
+      "Naraka Chaturdashi",
+      [
+        "karnataka"
+      ],
+      "🪔"
+    ],
+    [
+      "2025-10-22",
+      null,
+      "Balipadyami / Deepavali",
+      [
+        "karnataka"
+      ],
+      "🪔"
+    ],
+    [
+      "2025-11-01",
+      null,
+      "Kannada Rajyothsava",
+      [
+        "karnataka"
+      ],
+      "🎉"
+    ],
+    [
+      "2025-11-05",
+      null,
+      "Guru Nanak Jayanti",
+      [
+        "national"
+      ],
+      "🪯"
+    ],
+    [
+      "2025-11-08",
+      null,
+      "Kanaka Dasa Jayanti",
+      [
+        "karnataka"
+      ],
+      "📿"
+    ],
+    [
+      "2025-12-25",
+      null,
+      "Christmas",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🎄"
+    ],
+    [
+      "2026-01-14",
+      null,
+      "Pous Parban",
+      [
+        "tripura"
+      ],
+      "🌾"
+    ],
+    [
+      "2026-01-15",
+      null,
+      "Makara Sankranti",
+      [
+        "karnataka"
+      ],
+      "🪁"
+    ],
+    [
+      "2026-01-23",
+      null,
+      "Netaji Subhas Chandra Bose Jayanti",
+      [
+        "tripura"
+      ],
+      "🎖️"
+    ],
+    [
+      "2026-01-26",
+      null,
+      "Republic Day",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🇮🇳"
+    ],
+    [
+      "2026-02-15",
+      null,
+      "Maha Shivaratri",
+      [
+        "karnataka"
+      ],
+      "🔱"
+    ],
+    [
+      "2026-03-04",
+      null,
+      "Holi",
+      [
+        "national",
+        "tripura"
+      ],
+      "🎨"
+    ],
+    [
+      "2026-03-19",
+      null,
+      "Ugadi",
+      [
+        "karnataka"
+      ],
+      "🌸"
+    ],
+    [
+      "2026-03-21",
+      null,
+      "Eid al-Fitr",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙",
+      1
+    ],
+    [
+      "2026-03-26",
+      null,
+      "Ram Navami",
+      [
+        "national"
+      ],
+      "🏹"
+    ],
+    [
+      "2026-03-31",
+      null,
+      "Mahavir Jayanti",
+      [
+        "national",
+        "karnataka"
+      ],
+      "☸️"
+    ],
+    [
+      "2026-04-03",
+      null,
+      "Good Friday",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "✝️"
+    ],
+    [
+      "2026-04-14",
+      null,
+      "Dr. B. R. Ambedkar Jayanti",
+      [
+        "karnataka"
+      ],
+      "📘"
+    ],
+    [
+      "2026-04-14",
+      null,
+      "Biju / Buisu Festival",
+      [
+        "tripura"
+      ],
+      "🎊"
+    ],
+    [
+      "2026-04-15",
+      null,
+      "Bengali New Year's Day",
+      [
+        "tripura"
+      ],
+      "🌾"
+    ],
+    [
+      "2026-04-20",
+      null,
+      "Basava Jayanti",
+      [
+        "karnataka"
+      ],
+      "🌿"
+    ],
+    [
+      "2026-04-21",
+      null,
+      "Garia Puja",
+      [
+        "tripura"
+      ],
+      "🌱"
+    ],
+    [
+      "2026-05-01",
+      null,
+      "Buddha Purnima",
+      [
+        "national",
+        "tripura"
+      ],
+      "🧘"
+    ],
+    [
+      "2026-05-01",
+      null,
+      "May Day",
+      [
+        "karnataka"
+      ],
+      "🔨"
+    ],
+    [
+      "2026-05-26",
+      null,
+      "Kazi Nazrul Islam Jayanti",
+      [
+        "tripura"
+      ],
+      "📚"
+    ],
+    [
+      "2026-05-27",
+      null,
+      "Eid al-Adha (Tripura date)",
+      [
+        "tripura"
+      ],
+      "🌙",
+      1
+    ],
+    [
+      "2026-05-28",
+      null,
+      "Eid al-Adha (Bakrid)",
+      [
+        "national",
+        "karnataka"
+      ],
+      "🌙",
+      1
+    ],
+    [
+      "2026-06-26",
+      null,
+      "Muharram",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙",
+      1
+    ],
+    [
+      "2026-07-22",
+      null,
+      "Kharchi Puja",
+      [
+        "tripura"
+      ],
+      "🔱"
+    ],
+    [
+      "2026-08-04",
+      null,
+      "Ker Puja",
+      [
+        "tripura"
+      ],
+      "🛡️"
+    ],
+    [
+      "2026-08-15",
+      null,
+      "Independence Day",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🇮🇳"
+    ],
+    [
+      "2026-08-19",
+      null,
+      "Maharaja Bir Bikram Jayanti",
+      [
+        "tripura"
+      ],
+      "👑"
+    ],
+    [
+      "2026-08-26",
+      null,
+      "Milad un-Nabi",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙",
+      1
+    ],
+    [
+      "2026-09-04",
+      null,
+      "Janmashtami",
+      [
+        "national",
+        "tripura"
+      ],
+      "🪈"
+    ],
+    [
+      "2026-09-14",
+      null,
+      "Ganesh Chaturthi",
+      [
+        "karnataka"
+      ],
+      "🐘"
+    ],
+    [
+      "2026-10-02",
+      null,
+      "Gandhi Jayanti",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🕊️"
+    ],
+    [
+      "2026-10-10",
+      null,
+      "Mahalaya Amavasye",
+      [
+        "karnataka"
+      ],
+      "🪷"
+    ],
+    [
+      "2026-10-17",
+      null,
+      "Maha Shashthi (Durga Puja)",
+      [
+        "tripura"
+      ],
+      "🪷"
+    ],
+    [
+      "2026-10-18",
+      null,
+      "Maha Saptami (Durga Puja)",
+      [
+        "tripura"
+      ],
+      "🪷"
+    ],
+    [
+      "2026-10-19",
+      null,
+      "Maha Ashtami (Durga Puja)",
+      [
+        "tripura"
+      ],
+      "🪷"
+    ],
+    [
+      "2026-10-20",
+      null,
+      "Maha Navami (Durga Puja)",
+      [
+        "tripura"
+      ],
+      "🪷"
+    ],
+    [
+      "2026-10-20",
+      null,
+      "Dussehra",
+      [
+        "national"
+      ],
+      "🏹"
+    ],
+    [
+      "2026-10-20",
+      null,
+      "Maha Navami / Ayudha Puja",
+      [
+        "karnataka"
+      ],
+      "🛠️"
+    ],
+    [
+      "2026-10-21",
+      null,
+      "Vijaya Dashami",
+      [
+        "tripura",
+        "karnataka"
+      ],
+      "🏹"
+    ],
+    [
+      "2026-10-25",
+      null,
+      "Maharshi Valmiki Jayanti",
+      [
+        "karnataka"
+      ],
+      "📖"
+    ],
+    [
+      "2026-10-26",
+      null,
+      "Lakshmi Puja",
+      [
+        "tripura"
+      ],
+      "🪙"
+    ],
+    [
+      "2026-11-01",
+      null,
+      "Kannada Rajyothsava",
+      [
+        "karnataka"
+      ],
+      "🎉"
+    ],
+    [
+      "2026-11-08",
+      null,
+      "Diwali / Deepavali",
+      [
+        "national"
+      ],
+      "🪔"
+    ],
+    [
+      "2026-11-08",
+      null,
+      "Naraka Chaturdashi",
+      [
+        "karnataka"
+      ],
+      "🪔"
+    ],
+    [
+      "2026-11-09",
+      null,
+      "Diwali",
+      [
+        "tripura"
+      ],
+      "🪔"
+    ],
+    [
+      "2026-11-10",
+      null,
+      "Balipadyami / Deepavali",
+      [
+        "karnataka"
+      ],
+      "🪔"
+    ],
+    [
+      "2026-11-24",
+      null,
+      "Guru Nanak Jayanti",
+      [
+        "national"
+      ],
+      "🪯"
+    ],
+    [
+      "2026-11-27",
+      null,
+      "Kanaka Dasa Jayanti",
+      [
+        "karnataka"
+      ],
+      "📿"
+    ],
+    [
+      "2026-12-25",
+      null,
+      "Christmas",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🎄"
+    ],
+    [
+      "2027-01-15",
+      null,
+      "Pous Parban",
+      [
+        "tripura"
+      ],
+      "🌾"
+    ],
+    [
+      "2027-01-15",
+      null,
+      "Makara Sankranti",
+      [
+        "karnataka"
+      ],
+      "🪁"
+    ],
+    [
+      "2027-01-23",
+      null,
+      "Netaji Subhas Chandra Bose Jayanti",
+      [
+        "tripura"
+      ],
+      "🎖️"
+    ],
+    [
+      "2027-01-26",
+      null,
+      "Republic Day",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🇮🇳"
+    ],
+    [
+      "2027-02-11",
+      null,
+      "Saraswati Puja",
+      [
+        "tripura"
+      ],
+      "📖"
+    ],
+    [
+      "2027-03-06",
+      null,
+      "Maha Shivaratri",
+      [
+        "karnataka"
+      ],
+      "🔱"
+    ],
+    [
+      "2027-03-10",
+      null,
+      "Eid al-Fitr",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙",
+      1
+    ],
+    [
+      "2027-03-23",
+      null,
+      "Holi",
+      [
+        "national",
+        "tripura"
+      ],
+      "🎨"
+    ],
+    [
+      "2027-03-26",
+      null,
+      "Good Friday",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "✝️"
+    ],
+    [
+      "2027-04-07",
+      null,
+      "Ugadi",
+      [
+        "karnataka"
+      ],
+      "🌸"
+    ],
+    [
+      "2027-04-14",
+      null,
+      "Dr. B. R. Ambedkar Jayanti",
+      [
+        "karnataka"
+      ],
+      "📘"
+    ],
+    [
+      "2027-04-14",
+      null,
+      "Biju / Buisu Festival",
+      [
+        "tripura"
+      ],
+      "🎊"
+    ],
+    [
+      "2027-04-15",
+      null,
+      "Ram Navami",
+      [
+        "national"
+      ],
+      "🏹"
+    ],
+    [
+      "2027-04-15",
+      null,
+      "Bengali New Year's Day",
+      [
+        "tripura"
+      ],
+      "🌾"
+    ],
+    [
+      "2027-04-18",
+      null,
+      "Mahavir Jayanti (Karnataka date)",
+      [
+        "karnataka"
+      ],
+      "☸️"
+    ],
+    [
+      "2027-04-19",
+      null,
+      "Mahavir Jayanti",
+      [
+        "national"
+      ],
+      "☸️"
+    ],
+    [
+      "2027-04-21",
+      "2027-04-22",
+      "Garia Puja",
+      [
+        "tripura"
+      ],
+      "🌱"
+    ],
+    [
+      "2027-05-01",
+      null,
+      "May Day",
+      [
+        "karnataka"
+      ],
+      "🔨"
+    ],
+    [
+      "2027-05-09",
+      null,
+      "Basava Jayanti",
+      [
+        "karnataka"
+      ],
+      "🌿"
+    ],
+    [
+      "2027-05-17",
+      null,
+      "Eid al-Adha (Bakrid)",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙",
+      1
+    ],
+    [
+      "2027-05-20",
+      null,
+      "Buddha Purnima",
+      [
+        "national",
+        "tripura"
+      ],
+      "🧘"
+    ],
+    [
+      "2027-05-26",
+      null,
+      "Kazi Nazrul Islam Jayanti",
+      [
+        "tripura"
+      ],
+      "📚"
+    ],
+    [
+      "2027-06-16",
+      null,
+      "Muharram",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙",
+      1
+    ],
+    [
+      "2027-07-11",
+      null,
+      "Kharchi Puja",
+      [
+        "tripura"
+      ],
+      "🔱",
+      1
+    ],
+    [
+      "2027-07-27",
+      null,
+      "Ker Puja",
+      [
+        "tripura"
+      ],
+      "🛡️"
+    ],
+    [
+      "2027-08-15",
+      null,
+      "Independence Day",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🇮🇳"
+    ],
+    [
+      "2027-08-15",
+      null,
+      "Milad un-Nabi",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🌙",
+      1
+    ],
+    [
+      "2027-08-19",
+      null,
+      "Maharaja Bir Bikram Jayanti",
+      [
+        "tripura"
+      ],
+      "👑"
+    ],
+    [
+      "2027-08-25",
+      null,
+      "Janmashtami",
+      [
+        "national",
+        "tripura"
+      ],
+      "🪈"
+    ],
+    [
+      "2027-09-04",
+      null,
+      "Ganesh Chaturthi",
+      [
+        "karnataka"
+      ],
+      "🐘"
+    ],
+    [
+      "2027-09-29",
+      null,
+      "Mahalaya Amavasye",
+      [
+        "tripura",
+        "karnataka"
+      ],
+      "🪷"
+    ],
+    [
+      "2027-10-02",
+      null,
+      "Gandhi Jayanti",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🕊️"
+    ],
+    [
+      "2027-10-05",
+      null,
+      "Maha Shashthi (Durga Puja)",
+      [
+        "tripura"
+      ],
+      "🪷"
+    ],
+    [
+      "2027-10-06",
+      null,
+      "Maha Saptami (Durga Puja)",
+      [
+        "tripura"
+      ],
+      "🪷"
+    ],
+    [
+      "2027-10-07",
+      null,
+      "Maha Ashtami (Durga Puja)",
+      [
+        "tripura"
+      ],
+      "🪷"
+    ],
+    [
+      "2027-10-09",
+      null,
+      "Maha Navami (Durga Puja)",
+      [
+        "tripura"
+      ],
+      "🪷"
+    ],
+    [
+      "2027-10-09",
+      null,
+      "Dussehra",
+      [
+        "national"
+      ],
+      "🏹"
+    ],
+    [
+      "2027-10-09",
+      null,
+      "Maha Navami / Ayudha Puja",
+      [
+        "karnataka"
+      ],
+      "🛠️"
+    ],
+    [
+      "2027-10-10",
+      null,
+      "Vijaya Dashami",
+      [
+        "tripura",
+        "karnataka"
+      ],
+      "🏹"
+    ],
+    [
+      "2027-10-15",
+      null,
+      "Maharshi Valmiki Jayanti",
+      [
+        "karnataka"
+      ],
+      "📖"
+    ],
+    [
+      "2027-10-15",
+      null,
+      "Lakshmi Puja",
+      [
+        "tripura"
+      ],
+      "🪙"
+    ],
+    [
+      "2027-10-28",
+      null,
+      "Naraka Chaturdashi",
+      [
+        "karnataka"
+      ],
+      "🪔"
+    ],
+    [
+      "2027-10-29",
+      null,
+      "Diwali / Deepavali",
+      [
+        "national",
+        "tripura"
+      ],
+      "🪔"
+    ],
+    [
+      "2027-10-30",
+      null,
+      "Balipadyami / Deepavali",
+      [
+        "karnataka"
+      ],
+      "🪔"
+    ],
+    [
+      "2027-11-01",
+      null,
+      "Kannada Rajyothsava",
+      [
+        "karnataka"
+      ],
+      "🎉"
+    ],
+    [
+      "2027-11-14",
+      null,
+      "Guru Nanak Jayanti",
+      [
+        "national"
+      ],
+      "🪯"
+    ],
+    [
+      "2027-11-16",
+      null,
+      "Kanaka Dasa Jayanti",
+      [
+        "karnataka"
+      ],
+      "📿"
+    ],
+    [
+      "2027-12-25",
+      null,
+      "Christmas",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🎄"
+    ],
+    [
+      "2028-01-23",
+      null,
+      "Netaji Subhas Chandra Bose Jayanti",
+      [
+        "tripura"
+      ],
+      "🎖️"
+    ],
+    [
+      "2028-01-26",
+      null,
+      "Republic Day",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🇮🇳"
+    ],
+    [
+      "2028-05-26",
+      null,
+      "Kazi Nazrul Islam Jayanti",
+      [
+        "tripura"
+      ],
+      "📚"
+    ],
+    [
+      "2028-08-15",
+      null,
+      "Independence Day",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🇮🇳"
+    ],
+    [
+      "2028-08-19",
+      null,
+      "Maharaja Bir Bikram Jayanti",
+      [
+        "tripura"
+      ],
+      "👑"
+    ],
+    [
+      "2028-10-02",
+      null,
+      "Gandhi Jayanti",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🕊️"
+    ],
+    [
+      "2028-11-01",
+      null,
+      "Kannada Rajyothsava",
+      [
+        "karnataka"
+      ],
+      "🎉"
+    ],
+    [
+      "2028-12-25",
+      null,
+      "Christmas",
+      [
+        "national",
+        "tripura",
+        "karnataka"
+      ],
+      "🎄"
+    ]
+  ],
+  "count": 148
 }

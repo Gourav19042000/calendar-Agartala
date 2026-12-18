@@ -9,7 +9,7 @@
 <style>
 :root{
  --bg:#F7F6F2; --surface:#fff; --surface2:#F0EFE9; --border:#E2DFD6; --border2:#CFCBBF;
- --ink:#191C24; --ink2:#4E5566; --ink3:#7A8091; --accent:#0F766E; --accentH:#0B5F59; --accentSoft:#E6F4F1;
+ --ink:#191C24; --ink2:#4E5566; --ink3:#5B6270; --accent:#0F766E; --accentH:#0B5F59; --accentSoft:#E6F4F1;
  --danger:#C92A2A; --focus:#2563EB; --warn:#92400E; --warnBg:#FEF3C7; --ok:#166534; --okBg:#DCFCE7;
  --shSm:0 1px 2px rgba(25,28,36,.06); --shMd:0 2px 8px rgba(25,28,36,.07),0 1px 2px rgba(25,28,36,.04); --shLg:0 12px 32px rgba(25,28,36,.16);
  --font:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Noto Sans Bengali",sans-serif;
@@ -69,6 +69,11 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .fchip.tent{border-bottom:1px dotted currentColor}
 .cechip{background:#FEF3C7;color:#92400E;border-color:#F59E0B55}
 .cechip.exp{background:#FFFBEB;color:#92400E;border:1px dashed #D97706}
+.cechip.cont{border-left:3px solid #D97706;opacity:.85}
+.cechip.subtle{min-height:15px;padding:1px 6px;font-size:9.5px;font-weight:500;background:transparent;color:var(--ink3);border:1px dashed var(--border);opacity:.48}
+.pill.subtle{font-size:10px;font-weight:500;background:transparent;color:var(--ink3);border:1px dashed var(--border);opacity:.48}
+.ongoing-row{background:transparent;border:1px dashed var(--border);border-radius:10px;padding:7px 9px;margin-top:6px;display:flex;gap:8px;align-items:flex-start;font-size:12px;opacity:.68}
+#datePick.pick-open{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal}
 .more{font-size:11px;font-weight:700;color:var(--ink2);padding:1px 4px;text-align:left}
 .edots{display:flex;gap:3px;flex-wrap:wrap;margin-top:auto;padding-top:2px}
 .edot{width:8px;height:8px;border-radius:50%}
@@ -108,20 +113,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .uprow:hover{background:var(--surface2)}
 .uprow .when{margin-left:auto;text-align:right;font-size:12px;color:var(--ink3);white-space:nowrap}
 .mini{font-size:12px;font-weight:750;color:var(--accent)}
-
-/* Part B: Events in Agartala explorer */
-.citywrap{max-width:1440px;margin:18px auto 8px;padding:0 24px}
-.cityhead{display:flex;gap:12px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}
-.cityhead h2{margin:0;font-size:22px;font-weight:800}
-.citybar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
-.citybar select,.citybar input{min-height:36px;padding:6px 10px;border:1px solid var(--border2);border-radius:10px;background:var(--surface);font:inherit;font-size:13px}
-.citygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
-.ecard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:15px;box-shadow:var(--shSm);display:flex;flex-direction:column;gap:8px}
-.ecard.exp{border-style:dashed;border-color:#D97706}
-.ecard-top{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.ecard h3{margin:0;font-size:16px;line-height:1.3}
-.ecard-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
-.trustbox{background:var(--accentSoft);border:1px solid #0F766E33;border-radius:12px;padding:10px 14px;font-size:12px;color:var(--ink2);margin-bottom:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 
 footer{max-width:1440px;margin:0 auto;padding:16px 24px 32px;color:var(--ink3);font-size:12px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 dialog{border:0;border-radius:20px;padding:0;width:min(440px,calc(100vw - 24px));box-shadow:var(--shLg);background:var(--surface)}
@@ -170,6 +161,7 @@ dialog::backdrop{background:rgba(25,28,36,.42)}
  .agenda{display:flex;flex-direction:column;gap:10px}
  .agenda+.wkscroll,.agenda~.wkscroll{display:none}
  .wkwrap .wkscroll{display:none}
+ .field input,.field select,.field textarea{font-size:16px}
 }
 </style>
 </head>
@@ -189,7 +181,6 @@ dialog::backdrop{background:rgba(25,28,36,.42)}
    <button data-view="week" aria-pressed="false">Week</button>
    <button data-view="month" aria-pressed="true">Month</button>
   </div>
-  <a class="btn" href="#cityEventsSection" id="jumpEventsBtn">🎪 Events</a>
   <button class="iconbtn" id="pickBtn" aria-label="Choose date">📅</button>
   <input type="date" id="datePick" class="sr-only" min="1900-01-01" max="2100-12-31" aria-label="Jump to date">
   <span class="bellwrap"><button class="iconbtn" id="bellBtn" aria-label="Reminders">🔔</button><span class="badge" id="bellBadge" hidden>0</span></span>
@@ -202,50 +193,10 @@ dialog::backdrop{background:rgba(25,28,36,.42)}
  <aside class="side" id="sidePanel" aria-label="Day details and upcoming holidays"></aside>
 </main>
 
-<section class="citywrap" id="cityEventsSection" aria-label="Events in Agartala">
- <div class="card">
-  <div class="cityhead">
-   <div>
-    <h2>🎪 Events in Agartala (2025 – 2027)</h2>
-    <div class="meta">Human-approved concerts, festivals, fairs, theatre &amp; youth events — every listing links to its source.</div>
-   </div>
-   <div class="seg" role="group" aria-label="City events year filter" id="cityYearSeg">
-    <button data-eyear="2027" aria-pressed="true">2027</button>
-    <button data-eyear="2026" aria-pressed="false">2026</button>
-    <button data-eyear="2025" aria-pressed="false">2025</button>
-    <button data-eyear="all" aria-pressed="false">All</button>
-   </div>
-  </div>
-  <div class="trustbox">
-   <span>🛡️ <b>Trust rule:</b></span>
-   <span><span class="stpill conf">✓ Confirmed</span> = verified from official/ticketing/news source &amp; human-approved.</span>
-   <span><span class="stpill exp">~ Expected Pattern</span> = projected from 2025–2026 history, <b>not yet confirmed</b> for 2027.</span>
-  </div>
-  <div class="citybar">
-   <select id="cityStatusFilter" aria-label="Filter by verification status">
-    <option value="all">All statuses</option>
-    <option value="confirmed">Confirmed only</option>
-    <option value="expected">Expected (~) only</option>
-   </select>
-   <select id="cityCatFilter" aria-label="Filter by event type">
-    <option value="all">All categories</option>
-    <option value="festival">Festival / Puja / Carnival</option>
-    <option value="concert">Concert / Music</option>
-    <option value="fair">Book Fair / Expo / Haat</option>
-    <option value="cultural">Comedy / Theatre / Culture</option>
-    <option value="youth">Youth / Summit</option>
-    <option value="sports">Sports / Marathon</option>
-   </select>
-   <input id="citySearch" placeholder="Search events, venues (e.g. Rabindra Bhawan, Book Fair)..." style="flex:1;min-width:220px">
-  </div>
-  <div class="citygrid" id="cityEventsGrid"></div>
- </div>
-</section>
-
 <footer>
- <span>Public holidays: India (national), Tripura, Karnataka/Bangalore (2025–2028). `~` = tentative date (±1 day) or expected pattern.</span>
+ <span>Utsav · Tripura Holidays &amp; Verified Agartala Events (2025–2028). <code>~</code> = tentative or expected pattern.</span>
  <button class="mini" id="aboutBtn">About these dates &amp; trust model</button>
- <span>Keep this tab open for reminders. System notifications may be unavailable when opened as a local file.</span>
+ <span style="margin-left:auto">Made with love, by <a href="https://www.linkedin.com/in/gourav-kr-roy-875b80192/" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700">Gourav</a></span>
 </footer>
 
 <button class="fab" id="fab" aria-label="Add event">+</button>
@@ -285,33 +236,40 @@ dialog::backdrop{background:rgba(25,28,36,.42)}
 
 <dialog id="reportDialog" aria-labelledby="repDlgTitle">
  <form class="dlg-in" id="reportForm" method="dialog" novalidate>
-  <h2 id="repDlgTitle">Report wrong info</h2>
+  <h2 id="repDlgTitle">Suggest edit / Report</h2>
   <p class="mut" id="repEventLabel"></p>
   <div class="err" id="repErr" role="alert"></div>
+  <div class="field"><label for="repTitle">Festival / Event Name *</label><input id="repTitle" required></div>
+  <div class="field"><label for="repDesc">Description</label><textarea id="repDesc" rows="2" placeholder="What is happening at this festival or event?"></textarea></div>
+  <div class="field"><label for="repArtists">Artist(s) / Performer(s)</label><input id="repArtists" placeholder="e.g. Papon, local bands, speakers"></div>
+  <div class="field"><label for="repVenue">Place / Venue</label><input id="repVenue" placeholder="e.g. Rabindra Bhawan, Astabal Ground"></div>
+  <div class="frow">
+   <div class="field"><label for="repStart">Start Date</label><input type="date" id="repStart"></div>
+   <div class="field"><label for="repEnd">End Date</label><input type="date" id="repEnd"></div>
+  </div>
   <div class="field">
-   <label for="repReason">What looks wrong? *</label>
+   <label for="repReason">Reason for edit</label>
    <select id="repReason">
+    <option value="Updated event details">Updated event details (name / artist / description)</option>
     <option value="Wrong date or time">Wrong date or time</option>
-    <option value="Event cancelled or postponed">Event cancelled or postponed</option>
     <option value="Wrong venue or location">Wrong venue or location</option>
+    <option value="Event cancelled or postponed">Event cancelled or postponed</option>
     <option value="Duplicate or not in Agartala">Duplicate or not in Agartala</option>
-    <option value="Other inaccuracy">Other inaccuracy</option>
    </select>
   </div>
-  <div class="field"><label for="repSugg">Suggested correction / source link (optional)</label><textarea id="repSugg" rows="3" placeholder="e.g. Official notice says Jan 20 instead of Jan 19, link: https://..."></textarea></div>
+  <div class="field"><label for="repSugg">Source link or extra note (optional)</label><input id="repSugg" placeholder="https://... or quick note"></div>
   <div class="dlg-actions">
    <span class="sp"></span>
    <button type="button" class="btn ghost" id="repCancel">Cancel</button>
-   <button type="submit" class="btn primary">Submit report</button>
+   <button type="submit" class="btn primary">Submit edit</button>
   </div>
  </form>
 </dialog>
 
 <dialog id="aboutDialog" aria-labelledby="aboutTitle"><div class="dlg-in">
  <h2 id="aboutTitle">About these dates &amp; trust model</h2>
- <p class="mut"><b>Holidays (2025–2028):</b> Listed <b>only if a public holiday</b> in the India national gazetted list, Tripura government list, or Karnataka (Bangalore) government list — never religion categories. Split official dates (such as Diwali or Holi across state lists) are kept separate. 2025, 2026, and 2027 rows reflect official notifications (including Tripura <code>F.17(1)-GA(SA)/2026/1039</code> &amp; Karnataka <code>DPAR 12 HHL 2026</code>); <code>~</code> marks moon-sighting dates (±1 day) or provisional Kharchi Puja.</p>
- <p class="mut"><b>City Events in Agartala:</b> Every event passes deterministic collectors (Google News, Tripura RSS, Bing/ticketing, and manual social review) and requires <b>human approval (Job 5)</b> plus a source link before publishing. Recurring annual series without an official 2027 announcement are clearly labelled <b>~ Expected Pattern</b> and never shown as confirmed.</p>
- <p class="meta">Full verification notes: <code>HOLIDAYS.md</code> &amp; <code>jobs/output/CONFIRMED_2026.md</code>.</p>
+ <p class="mut"><b>Tripura Holidays (2025–2028):</b> Listed <b>only if an official public holiday</b> in Tripura (including national gazetted holidays observed in Tripura). <code>~</code> marks moon-sighting dates (±1 day) or provisional Kharchi Puja.</p>
+ <p class="mut"><b>Agartala Events:</b> Collected from Tripura newspapers, ticketing pages, and curated social links, then reviewed by a human moderator before publishing. Recurring annual events without an official 2027 announcement are clearly labelled <b>~ Expected Pattern</b>.</p>
  <div class="dlg-actions"><span class="sp"></span><button class="btn primary" id="aboutClose">Close</button></div>
 </div></dialog>
 
@@ -409,7 +367,10 @@ const INLINE_HOLIDAYS=[
 ["2026-09-14",null,"Ganesh Chaturthi",["karnataka"],"🐘"],
 ["2026-10-02",null,"Gandhi Jayanti",["national","tripura","karnataka"],"🕊️"],
 ["2026-10-10",null,"Mahalaya Amavasye",["karnataka"],"🪷"],
-["2026-10-17","2026-10-23","Durga Puja",["tripura"],"🪷"],
+["2026-10-17",null,"Maha Shashthi (Durga Puja)",["tripura"],"🪷"],
+["2026-10-18",null,"Maha Saptami (Durga Puja)",["tripura"],"🪷"],
+["2026-10-19",null,"Maha Ashtami (Durga Puja)",["tripura"],"🪷"],
+["2026-10-20",null,"Maha Navami (Durga Puja)",["tripura"],"🪷"],
 ["2026-10-20",null,"Dussehra",["national"],"🏹"],
 ["2026-10-20",null,"Maha Navami / Ayudha Puja",["karnataka"],"🛠️"],
 ["2026-10-21",null,"Vijaya Dashami",["tripura","karnataka"],"🏹"],
@@ -456,7 +417,10 @@ const INLINE_HOLIDAYS=[
 ["2027-09-04",null,"Ganesh Chaturthi",["karnataka"],"🐘"],
 ["2027-09-29",null,"Mahalaya Amavasye",["tripura","karnataka"],"🪷"],
 ["2027-10-02",null,"Gandhi Jayanti",["national","tripura","karnataka"],"🕊️"],
-["2027-10-06","2027-10-14","Durga Puja",["tripura"],"🪷"],
+["2027-10-05",null,"Maha Shashthi (Durga Puja)",["tripura"],"🪷"],
+["2027-10-06",null,"Maha Saptami (Durga Puja)",["tripura"],"🪷"],
+["2027-10-07",null,"Maha Ashtami (Durga Puja)",["tripura"],"🪷"],
+["2027-10-09",null,"Maha Navami (Durga Puja)",["tripura"],"🪷"],
 ["2027-10-09",null,"Dussehra",["national"],"🏹"],
 ["2027-10-09",null,"Maha Navami / Ayudha Puja",["karnataka"],"🛠️"],
 ["2027-10-10",null,"Vijaya Dashami",["tripura","karnataka"],"🏹"],
@@ -484,10 +448,12 @@ let HOLIDAYS=((Array.isArray(window.UTSAV_HOLIDAYS)&&window.UTSAV_HOLIDAYS.lengt
  .map(a=>({s:a[0],e:a[1]||a[0],name:a[2],tags:a[3],icon:a[4],tent:!!a[5]}));
 let CITY_EVENTS=[];
 function setCityEvents(list){
- CITY_EVENTS=(Array.isArray(list)?list:[]).filter(e=>e&&e.approved&&e.url&&e.date).map(e=>({
+ CITY_EVENTS=(Array.isArray(list)?list:[]).filter(e=>e&&e.approved&&/^https:\/\//i.test(e.url||"")&&e.date).map(e=>({
   id:e.id,title:e.title,date:e.date,end_date:e.end_date||e.date,time:e.time||null,
   venue:e.venue||"Agartala",scope:e.scope||"agartala",category:e.category||"community",
   status:e.status==="expected"?"expected":"confirmed",confidence:e.confidence||"medium",
+  priority:e.priority||(Number(e.source_count||1)>=4&&e.category==="festival"?"high":"normal"),
+  artists:e.artists||"",description:e.description||"",
   url:e.url,domain:e.domain||"",source_count:e.source_count||1,basis:e.basis||"",
   notes:e.notes||"",year:Number(e.year||String(e.date).slice(0,4))
  }));
@@ -517,24 +483,33 @@ function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&l
 const KEY="utsav.v2";let saveT=null;
 const DEF_prefs=()=>({view:"month",selectedDate:ymd(new Date()),weekStart:1,categories:{national:true,tripura:true,karnataka:true},showCityEvents:true,lastNotifiedPrune:""});
 let store={version:2,events:[],prefs:DEF_prefs(),notified:{},reports:[]};
+function validStoredEvents(list){return (Array.isArray(list)?list:[]).filter(ev=>ev&&typeof ev.title==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(ev.date||""))}
 function loadStore(){
  try{const raw=localStorage.getItem(KEY);
-  if(raw){const p=JSON.parse(raw);if(p&&Array.isArray(p.events)){store={version:2,events:p.events,prefs:Object.assign(DEF_prefs(),p.prefs||{}),notified:p.notified||{},reports:p.reports||[]};return}}
+  if(raw){const p=JSON.parse(raw);if(p&&Array.isArray(p.events)){store={version:2,events:validStoredEvents(p.events),prefs:Object.assign(DEF_prefs(),p.prefs||{}),notified:p.notified||{},reports:p.reports||[]};return}}
   const old=localStorage.getItem("utsav.v1");
-  if(old){const p=JSON.parse(old);if(p&&Array.isArray(p.events)){store.events=p.events;store.notified=p.notified||{}}}
+  if(old){const p=JSON.parse(old);if(p&&Array.isArray(p.events)){store.events=validStoredEvents(p.events);store.notified=p.notified||{}}}
  }catch(e){try{localStorage.setItem(KEY+".bak",localStorage.getItem(KEY)||"")}catch(_){}}
 }
 function saveStore(){clearTimeout(saveT);saveT=setTimeout(()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){toast("Storage full","Changes kept for this session only.")}},150)}
 function savePrefs(){store.prefs.view=state.view;store.prefs.selectedDate=state.selected;saveStore()}
 
-const state={view:"month",selected:ymd(new Date()),cityYear:"2027"};
+const state={view:"month",selected:ymd(new Date())};
 const todayYmd=()=>ymd(new Date());
 const isMobile=()=>matchMedia("(max-width:640px)").matches;
 
 /* ===== Holidays & City Events helpers ===== */
-function holOn(s){return HOLIDAYS.filter(h=>s>=h.s&&s<=h.e&&h.tags.some(t=>store.prefs.categories[t]!==false))}
-function cityEventsOn(s,startOnly){if(store.prefs.showCityEvents===false)return[];return CITY_EVENTS.filter(ev=>startOnly?ev.date===s:(s>=ev.date&&s<=ev.end_date))}
-function upcomingHolidays(from,limit){return HOLIDAYS.filter(h=>h.e>=from&&h.tags.some(t=>store.prefs.categories[t]!==false)).sort((a,b)=>a.s<b.s?-1:1).slice(0,limit||5)}
+function holOn(s){return store.prefs.categories.tripura===false?[]:HOLIDAYS.filter(h=>s>=h.s&&s<=h.e&&h.tags.includes("tripura"))}
+function citySpanDays(ev){return ev.end_date&&ev.end_date!==ev.date?Math.max(1,diffDays(ev.date,ev.end_date)+1):1}
+function isMajorFestival(ev){return ev.priority==="high"||(ev.category==="festival"&&(ev.source_count||1)>=4)||/\b(durga puja|kharchi puja)\b/i.test(ev.title||"")}
+function isSubtleOngoing(ev,s){return !isMajorFestival(ev)&&citySpanDays(ev)>5&&diffDays(ev.date,s)>=3}
+function cityPriorityScore(ev,s){return (isSubtleOngoing(ev,s)?-500:0)+(isMajorFestival(ev)?1000:0)+(ev.status==="confirmed"?100:0)+((ev.source_count||1)*10)+(ev.category==="festival"?5:0)}
+function cityEventsOn(s,startOnly){
+ if(store.prefs.showCityEvents===false)return[];
+ return CITY_EVENTS.filter(ev=>startOnly?ev.date===s:(s>=ev.date&&s<=ev.end_date))
+  .sort((a,b)=>cityPriorityScore(b,s)-cityPriorityScore(a,s));
+}
+function upcomingHolidays(from,limit){return store.prefs.categories.tripura===false?[]:HOLIDAYS.filter(h=>h.e>=from&&h.tags.includes("tripura")).sort((a,b)=>a.s<b.s?-1:1).slice(0,limit||5)}
 function tagBadges(h){return h.tags.map(t=>{const c=HTAGS[t];return '<span class="tagpill" style="background:'+c.tint+';color:'+c.text+'">'+c.icon+" "+c.label.split(" ·")[0]+'</span>'}).join("")}
 function tagLabel(h){return h.tags.map(t=>HTAGS[t].label).join(", ")}
 function cityBadgeHTML(ev){return ev.status==="expected"?'<span class="stpill exp">~ Expected Pattern</span>':'<span class="stpill conf">✓ Confirmed</span>'}
@@ -552,7 +527,7 @@ function occursOn(ev,s){
  }
 }
 function eventsOn(s){return store.events.filter(ev=>occursOn(ev,s)).sort((a,b)=>((a.allDay?0:1)-(b.allDay?0:1))||String(a.start||"").localeCompare(String(b.start||"")))}
-function evColor(ev){return ev.color||EV_CATS[ev.category]||EV_CATS.personal}
+function evColor(ev){const c=ev.color||EV_CATS[ev.category]||EV_CATS.personal;return /^#[0-9a-fA-F]{6}$/.test(c)?c:EV_CATS.personal}
 function evOccurrences(ev,from,to){const out=[];let d=parseYmd(from);const end=parseYmd(to);let g=0;while(d<=end&&g++<800){const s=ymd(d);if(occursOn(ev,s))out.push(s);d=addDays(d,1)}return out}
 function reminderDateTime(ev,occS){
  if(ev.reminder===null||ev.reminder===undefined||ev.reminder==="")return null;
@@ -600,28 +575,25 @@ function renderHeader(){
  const n=upcomingReminders(99).length,b=$("#bellBadge");b.hidden=!n;b.textContent=n>9?"9+":n;
 }
 function renderFilters(){
- const defs=[["all","All holidays"],["national","National"],["tripura","Tripura"],["karnataka","Karnataka · Bangalore"]];
- let html=defs.map(([k,l])=>{
-  const on=k==="all"?Object.values(store.prefs.categories).every(v=>v!==false):store.prefs.categories[k]!==false;
-  const dot=k==="all"?'background:conic-gradient(#1D4ED8,#BE185D,#16A34A)':"background:"+HTAGS[k].dot;
-  const ic=k==="all"?"🗓️":HTAGS[k].icon;
-  return '<button class="chipf" data-filter="'+k+'" aria-pressed="'+on+'"><span aria-hidden="true">'+ic+'</span><span class="dot" style="'+dot+'"></span>'+l+'</button>';
- }).join("");
+ const trOn=store.prefs.categories.tripura!==false;
  const ceOn=store.prefs.showCityEvents!==false;
- html+='<button class="chipf" data-filter="city" aria-pressed="'+ceOn+'"><span aria-hidden="true">🎪</span><span class="dot" style="background:#D97706"></span>Agartala Events ('+CITY_EVENTS.length+')</button>';
- $("#filterRow").innerHTML=html;
+ $("#filterRow").innerHTML=
+  '<button class="chipf" data-filter="tripura" aria-pressed="'+trOn+'"><span aria-hidden="true">🌺</span><span class="dot" style="background:'+HTAGS.tripura.dot+'"></span>Holiday</button>'+
+  '<button class="chipf" data-filter="city" aria-pressed="'+ceOn+'"><span aria-hidden="true">🎪</span><span class="dot" style="background:#D97706"></span>Agartala Events ('+CITY_EVENTS.length+')</button>';
 }
 function holChip(h){
  const c=HTAGS[primaryTag(h)];
  return '<span class="fchip'+(h.tent?" tent":"")+'" style="background:'+c.tint+';color:'+c.text+';border-color:'+c.dot+'33" title="'+esc((h.tent?"~ Tentative date: ":"")+h.name+" — "+tagLabel(h)+" holiday")+'">'+esc(h.icon+" "+(h.tent?"~ ":"")+h.name)+'</span>';
 }
-function cityChip(ev){
+function cityChip(ev,s){
  const ic=CITY_CAT_ICONS[ev.category]||"🎪";
- const lbl=(ev.status==="expected"?"~ ":"")+ev.title;
- return '<span class="cechip'+(ev.status==="expected"?" exp":"")+'" title="'+esc((ev.status==="expected"?"Expected pattern (unconfirmed): ":"Confirmed event: ")+ev.title+" — "+ev.venue)+'">'+esc(ic+" "+lbl)+'</span>';
+ const span=citySpanDays(ev),dayNum=diffDays(ev.date,s)+1,cont=s!==ev.date;
+ const subtle=isSubtleOngoing(ev,s);
+ const lbl=subtle?("↳ "+ev.title+" ("+dayNum+"/"+span+")"):((cont?"↳ ":"")+(ev.status==="expected"?"~ ":"")+ev.title);
+ return '<span class="cechip'+(subtle?" subtle":((ev.status==="expected"?" exp":"")+(cont?" cont":"")))+'" title="'+esc((ev.status==="expected"?"Expected pattern (unconfirmed): ":"Confirmed event: ")+ev.title+" ("+fmtRange(ev.date,ev.end_date)+") — "+ev.venue)+'">'+esc(ic+" "+lbl)+'</span>';
 }
 function ariaForCell(s){
- const f=holOn(s),ce=cityEventsOn(s,true),e=eventsOn(s);let a=fmtLong(s);if(s===todayYmd())a+=", today";
+ const f=holOn(s),ce=cityEventsOn(s,false),e=eventsOn(s);let a=fmtLong(s);if(s===todayYmd())a+=", today";
  if(e.length)a+=", "+e.length+" personal event"+(e.length>1?"s":"");
  if(ce.length)a+=", "+ce.length+" city event"+(ce.length>1?"s":"");
  if(f.length)a+=", holiday: "+f.map(x=>x.name+" ("+tagLabel(x)+(x.tent?", tentative date":"")+")").join("; ");
@@ -633,23 +605,24 @@ function renderMonth(){
  const anchor=parseYmd(state.selected);
  const first=new Date(anchor.getFullYear(),anchor.getMonth(),1);
  const start=startOfWeekMon(first);const t=todayYmd();let cells="";
- for(let i=0;i<42;i++){
+ const leading=diffDays(ymd(start),ymd(first)),daysInMonth=new Date(anchor.getFullYear(),anchor.getMonth()+1,0).getDate(),totalCells=Math.ceil((leading+daysInMonth)/7)*7;
+ for(let i=0;i<totalCells;i++){
   const d=addDays(start,i),s=ymd(d),out=d.getMonth()!==anchor.getMonth();
-  const f=holOn(s),ce=cityEventsOn(s,true),e=eventsOn(s),wknd=d.getDay()===0||d.getDay()===6;
+  const f=holOn(s),ce=cityEventsOn(s,false),e=eventsOn(s),wknd=d.getDay()===0||d.getDay()===6;
   const pc=f.length?HTAGS[primaryTag(f[0])]:null;
   let inner='<span class="dnum">'+d.getDate()+'</span>';
   const chips=[];
   f.forEach(x=>chips.push(holChip(x)));
-  ce.forEach(x=>chips.push(cityChip(x)));
+  ce.forEach(x=>chips.push(cityChip(x,s)));
   chips.slice(0,2).forEach(ch=>{inner+=ch});
   if(chips.length>2)inner+='<span class="more" data-date="'+s+'">+'+(chips.length-2)+' more</span>';
   if(e.length)inner+='<span class="edots" aria-hidden="true">'+e.slice(0,5).map(ev=>'<span class="edot" style="background:'+evColor(ev)+'"></span>').join("")+'</span>';
-  if(f.length||ce.length)inner+='<span class="hdots" aria-hidden="true">'+f.slice(0,2).map(x=>'<span style="width:8px;height:8px;border-radius:50%;display:inline-block;background:'+HTAGS[primaryTag(x)].dot+'"></span>').join("")+ce.slice(0,2).map(()=>'<span style="width:8px;height:8px;border-radius:50%;display:inline-block;background:#D97706"></span>').join("")+'</span>';
+  if(f.length||ce.length)inner+='<span class="hdots" aria-hidden="true">'+f.slice(0,2).map(x=>'<span style="width:8px;height:8px;border-radius:50%;display:inline-block;background:'+HTAGS[primaryTag(x)].dot+'"></span>').join("")+ce.slice(0,2).map(ev=>isSubtleOngoing(ev,s)?'<span class="cdot-subtle" style="width:5px;height:5px;border-radius:50%;display:inline-block;background:rgba(122,128,145,.28)"></span>':'<span class="cdot-feat" style="width:8px;height:8px;border-radius:50%;display:inline-block;background:#D97706"></span>').join("")+'</span>';
   const sel=s===state.selected;
   const styleBits=[];
   if(pc)styleBits.push("--domc:"+pc.dot);
   if(pc&&!sel)styleBits.push("background:"+pc.tint);
-  cells+='<button type="button" role="gridcell" tabindex="-1" data-date="'+s+'" aria-label="'+esc(ariaForCell(s))+'" aria-selected="'+sel+'"'+(s===t?' aria-current="date"':"")+' class="cell'+(out?" out":"")+(wknd?" weekend":"")+(sel?" selected":"")+(s===t?" today":"")+(s<t?" past":"")+(f.length?" ishol":"")+'"'+(styleBits.length?' style="'+styleBits.join(";")+'"':"")+'>'+inner+'</button>';
+  cells+='<button type="button" role="gridcell" tabindex="'+(s===state.selected?"0":"-1")+'" data-date="'+s+'" aria-label="'+esc(ariaForCell(s))+'" aria-selected="'+sel+'"'+(s===t?' aria-current="date"':"")+' class="cell'+(out?" out":"")+(wknd?" weekend":"")+(sel?" selected":"")+(s===t?" today":"")+(s<t?" past":"")+(f.length?" ishol":"")+'"'+(styleBits.length?' style="'+styleBits.join(";")+'"':"")+'>'+inner+'</button>';
  }
  return '<div class="wdrow" aria-hidden="true">'+WD_S.map(w=>"<div>"+w+"</div>").join("")+'</div><div class="mgrid" role="grid" aria-label="Month calendar with holidays and city events">'+cells+'</div>';
 }
@@ -671,7 +644,7 @@ function renderTimeGrid(days,dayMode){
    const st=toMins(ev.start),en=Math.max(toMins(ev.end),st+30);
    const top=Math.max(0,(st-H0*60))*H/60,hgt=Math.max(22,(en-st)*H/60);
    const w=dayMode?96:(100/lanesUsed),left=dayMode?2:(lane*(100/lanesUsed)+1);
-   blocks+='<button type="button" class="evblock" data-edit="'+ev.id+'" style="top:'+top+'px;height:'+hgt+'px;left:'+left+'%;width:calc('+w+'% - 6px);border-left-color:'+evColor(ev)+';background:'+evColor(ev)+'22"><b>'+esc(ev.title)+'</b><span>'+esc(ev.start||"")+(ev.end?"–"+esc(ev.end):"")+'</span></button>';
+   blocks+='<button type="button" class="evblock" data-edit="'+esc(ev.id)+'" style="top:'+top+'px;height:'+hgt+'px;left:'+left+'%;width:calc('+w+'% - 6px);border-left-color:'+evColor(ev)+';background:'+evColor(ev)+'22"><b>'+esc(ev.title)+'</b><span>'+esc(ev.start||"")+(ev.end?"–"+esc(ev.end):"")+'</span></button>';
   }
   let nowline="";if(s===t&&nowM>=H0*60&&nowM<=H1*60)nowline='<div class="nowline" style="top:'+((nowM-H0*60)*H/60)+'px"></div>';
   cols+='<div class="wkcol'+(s===t?" todayc":"")+'" data-daycol="'+s+'">'+blocks+nowline+'</div>';
@@ -681,8 +654,11 @@ function renderTimeGrid(days,dayMode){
 function allDayPills(s){
  const f=holOn(s),ce=cityEventsOn(s,false),e=eventsOn(s).filter(x=>x.allDay);let h="";
  h+=f.map(x=>{const c=HTAGS[primaryTag(x)];return '<span class="pill" style="background:'+c.tint+';color:'+c.text+'" title="'+esc(x.name+" — "+tagLabel(x))+'">'+esc(x.icon+" "+x.name)+'</span>'}).join("");
- h+=ce.map(ev=>'<button type="button" class="pill" data-date="'+ev.date+'" style="background:#FEF3C7;color:#92400E;border:1px '+(ev.status==="expected"?"dashed":"solid")+' #D97706">'+(CITY_CAT_ICONS[ev.category]||"🎪")+' '+(ev.status==="expected"?"~ ":"")+esc(ev.title)+'</button>').join("");
- h+=e.map(ev=>'<button type="button" class="pill" data-edit="'+ev.id+'" style="background:'+evColor(ev)+'22;border-left:3px solid '+evColor(ev)+'">📌 '+esc(ev.title)+'</button>').join("");
+ h+=ce.map(ev=>{
+  const subtle=isSubtleOngoing(ev,s);
+  return '<button type="button" class="pill'+(subtle?" subtle":"")+'" data-date="'+ev.date+'"'+(subtle?"":' style="background:#FEF3C7;color:#92400E;border:1px '+(ev.status==="expected"?"dashed":"solid")+' #D97706"')+'>'+(CITY_CAT_ICONS[ev.category]||"🎪")+' '+(ev.status==="expected"?"~ ":"")+esc(ev.title)+'</button>';
+ }).join("");
+ h+=e.map(ev=>'<button type="button" class="pill" data-edit="'+esc(ev.id)+'" style="background:'+evColor(ev)+'22;border-left:3px solid '+evColor(ev)+'">📌 '+esc(ev.title)+'</button>').join("");
  return h||'<span class="meta" style="padding:4px">—</span>';
 }
 function renderWeek(){
@@ -694,8 +670,11 @@ function renderWeek(){
    const d=parseYmd(s),f=holOn(s),ce=cityEventsOn(s,false),e=eventsOn(s);
    return '<div class="card" style="padding:12px"><button type="button" data-date="'+s+'" style="text-align:left;width:100%"><b>'+WD[d.getDay()]+' '+d.getDate()+'</b> <span class="meta">'+relLabel(s)+'</span></button>'+
    f.map(x=>{const c=HTAGS[primaryTag(x)];return '<div class="rowline"><span class="tile" style="background:'+c.tint+'" aria-hidden="true">'+esc(x.icon)+'</span><div><b>'+esc(x.name)+'</b><div>'+tagBadges(x)+'</div></div></div>'}).join("")+
-   ce.map(ev=>'<div class="rowline"><span class="tile" style="background:#FEF3C7">'+(CITY_CAT_ICONS[ev.category]||"🎪")+'</span><div><b>'+esc(ev.title)+'</b><div>'+cityBadgeHTML(ev)+' <span class="meta">'+esc(ev.venue)+'</span></div></div></div>').join("")+
-   e.map(ev=>'<button type="button" class="rowline" data-edit="'+ev.id+'"><span class="edot" style="background:'+evColor(ev)+';margin-top:6px"></span><span><b>'+esc(ev.title)+'</b> <span class="meta">'+(ev.allDay?"All day":esc(ev.start||""))+'</span></span></button>').join("")+
+   ce.map(ev=>{
+    const sub=isSubtleOngoing(ev,s);
+    return '<div class="rowline"'+(sub?' style="opacity:.48"':'')+'><span class="tile" style="background:'+(sub?'var(--surface2)':'#FEF3C7')+'">'+(CITY_CAT_ICONS[ev.category]||"🎪")+'</span><div><b>'+esc(ev.title)+'</b><div>'+(sub?'<span class="meta">Day '+(diffDays(ev.date,s)+1)+'/'+citySpanDays(ev)+'</span>':cityBadgeHTML(ev))+' <span class="meta">'+esc(ev.venue)+'</span></div></div></div>';
+   }).join("")+
+   e.map(ev=>'<button type="button" class="rowline" data-edit="'+esc(ev.id)+'"><span class="edot" style="background:'+evColor(ev)+';margin-top:6px"></span><span><b>'+esc(ev.title)+'</b> <span class="meta">'+(ev.allDay?"All day":esc(ev.start||""))+'</span></span></button>').join("")+
    ((!f.length&&!ce.length&&!e.length)?'<div class="meta" style="padding:8px 0">No holiday or city events.</div>':"")+'</div>'}).join("")+'</div>';
  return '<div class="wkwrap">'+head+ad+renderTimeGrid(days,false)+agenda+'</div>';
 }
@@ -716,51 +695,24 @@ function dayPanelHTML(s){
  else h+='<div class="mut">— no holiday today</div>';
 
  h+='<div class="secTitle" style="margin-top:16px">Events in Agartala</div>';
- if(ce.length)h+=ce.map(ev=>{
+ const featured=ce.filter(ev=>!isSubtleOngoing(ev,s)),ongoing=ce.filter(ev=>isSubtleOngoing(ev,s));
+ if(featured.length)h+=featured.map(ev=>{
   const saved=isSavedInMyCal(ev.id);
-  return '<div class="rowline"><span class="tile" style="background:#FEF3C7">'+(CITY_CAT_ICONS[ev.category]||"🎪")+'</span><div style="flex:1"><b>'+esc(ev.title)+'</b><div style="margin:3px 0">'+cityBadgeHTML(ev)+' <span class="meta">'+(ev.time?esc(ev.time)+" · ":"")+esc(ev.venue)+'</span></div>'+(ev.basis?'<div class="meta">'+esc(ev.basis)+'</div>':"")+'<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px"><button type="button" class="btn sm primary" data-save-city="'+esc(ev.id)+'">'+(saved?"✓ Saved":"＋ Add to calendar")+'</button><a class="btn sm" href="'+esc(ev.url)+'" target="_blank" rel="noopener">Source ↗</a><button type="button" class="btn sm" data-report-city="'+esc(ev.id)+'">⚠️ Report</button></div></div></div>';
+  return '<div class="rowline"><span class="tile" style="background:#FEF3C7">'+(CITY_CAT_ICONS[ev.category]||"🎪")+'</span><div style="flex:1"><b>'+esc(ev.title)+'</b><div style="margin:3px 0">'+cityBadgeHTML(ev)+' <span class="meta">'+(ev.end_date!==ev.date?esc(fmtRange(ev.date,ev.end_date))+" · ":"")+(ev.time?esc(ev.time)+" · ":"")+esc(ev.venue)+'</span></div>'+(ev.artists?'<div class="meta">🎤 Performing: <b>'+esc(ev.artists)+'</b></div>':"")+(ev.description?'<div class="mut">'+esc(ev.description)+'</div>':"")+(ev.basis?'<div class="meta">'+esc(ev.basis)+'</div>':"")+'<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px"><button type="button" class="btn sm primary" data-save-city="'+esc(ev.id)+'">'+(saved?"✓ Saved":"＋ Add to calendar")+'</button><a class="btn sm" href="'+esc(ev.url)+'" target="_blank" rel="noopener">Source ↗</a><button type="button" class="btn sm" data-report-city="'+esc(ev.id)+'">✏️ Suggest edit</button></div></div></div>';
  }).join("");
- else h+='<div class="mut">— no listed city event on this day</div>';
+ else if(!ongoing.length)h+='<div class="mut">— no listed city event on this day</div>';
+ if(ongoing.length){
+  h+='<div class="secTitle" style="margin-top:12px">Also ongoing today</div>'+ongoing.map(ev=>{
+   const saved=isSavedInMyCal(ev.id),dayNum=diffDays(ev.date,s)+1,span=citySpanDays(ev);
+   return '<div class="ongoing-row"><span aria-hidden="true">'+(CITY_CAT_ICONS[ev.category]||"🎪")+'</span><div style="flex:1"><b>'+esc(ev.title)+'</b><div class="meta">Day '+dayNum+' of '+span+' · ends '+esc(fmtShort(ev.end_date))+' · '+esc(ev.venue)+'</div>'+(ev.artists?'<div class="meta">🎤 '+esc(ev.artists)+'</div>':"")+(ev.description?'<div class="meta">'+esc(ev.description)+'</div>':"")+'<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:5px"><button type="button" class="btn sm" data-save-city="'+esc(ev.id)+'">'+(saved?"✓ Saved":"＋ Add")+'</button><a class="btn sm" href="'+esc(ev.url)+'" target="_blank" rel="noopener">Source ↗</a><button type="button" class="btn sm" data-report-city="'+esc(ev.id)+'">✏️</button></div></div></div>';
+  }).join("");
+ }
 
  h+='<div class="secTitle" style="margin-top:16px">Your events</div>';
- if(e.length)h+=e.map(ev=>'<button type="button" class="rowline" data-edit="'+ev.id+'" aria-label="Edit '+esc(ev.title)+'"><span class="edot" style="background:'+evColor(ev)+';margin-top:6px"></span><span><b>'+esc(ev.title)+'</b><div class="meta">'+(ev.allDay?"All day":esc(ev.start||"")+(ev.end?"–"+esc(ev.end):""))+' · '+esc(ev.category)+(ev.repeat&&ev.repeat!=="none"?" · "+ev.repeat:"")+'</div>'+(ev.note?'<div class="mut">'+esc(ev.note)+'</div>':"")+'</span></button>').join("");
+ if(e.length)h+=e.map(ev=>'<button type="button" class="rowline" data-edit="'+esc(ev.id)+'" aria-label="Edit '+esc(ev.title)+'"><span class="edot" style="background:'+evColor(ev)+';margin-top:6px"></span><span><b>'+esc(ev.title)+'</b><div class="meta">'+(ev.allDay?"All day":esc(ev.start||"")+(ev.end?"–"+esc(ev.end):""))+' · '+esc(ev.category)+(ev.repeat&&ev.repeat!=="none"?" · "+ev.repeat:"")+'</div>'+(ev.note?'<div class="mut">'+esc(ev.note)+'</div>':"")+'</span></button>').join("");
  else h+='<div class="mut">Nothing planned.</div>';
  h+='<button class="btn primary" style="width:100%;margin-top:12px" data-add="'+s+'">+ Add reminder / event</button></div>';
  return h;
-}
-function renderCityExplorer(){
- const grid=$("#cityEventsGrid");if(!grid)return;
- document.querySelectorAll("#cityYearSeg button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.eyear===state.cityYear)));
- const stF=$("#cityStatusFilter").value,catF=$("#cityCatFilter").value,q=$("#citySearch").value.trim().toLowerCase();
- const list=CITY_EVENTS.filter(ev=>{
-  if(state.cityYear!=="all"&&String(ev.year)!==state.cityYear)return false;
-  if(stF!=="all"&&ev.status!==stF)return false;
-  if(catF!=="all"&&ev.category!==catF)return false;
-  if(q&&!(ev.title+" "+ev.venue+" "+ev.domain+" "+ev.basis).toLowerCase().includes(q))return false;
-  return true;
- }).sort((a,b)=>(a.date||"").localeCompare(b.date||""));
- if(!list.length){
-  grid.innerHTML='<div class="meta" style="grid-column:1/-1;padding:12px 0">No approved city events match this filter yet.</div>';
-  return;
- }
- grid.innerHTML=list.map(ev=>{
-  const ic=CITY_CAT_ICONS[ev.category]||"🎪";
-  const saved=isSavedInMyCal(ev.id);
-  const confLabel=ev.status==="expected"?"Pattern (2025–2026)":(ev.confidence==="high"?"High confidence · "+ev.source_count+" source(s)":"Verified · "+ev.source_count+" source");
-  return '<article class="ecard'+(ev.status==="expected"?" exp":"")+'">'+
-   '<div class="ecard-top">'+cityBadgeHTML(ev)+'<span class="tagpill" style="background:var(--surface2);color:var(--ink2)">'+ic+' '+esc(ev.category)+'</span><span class="meta">'+esc(confLabel)+'</span></div>'+
-   '<h3>'+esc(ev.title)+'</h3>'+
-   '<div class="mut">📅 <b>'+esc(fmtRange(ev.date,ev.end_date))+'</b>'+(ev.time?' · ⏰ '+esc(ev.time):'')+'</div>'+
-   '<div class="mut">📍 '+esc(ev.venue)+(ev.scope==="tripura-state"?" · Tripura-wide":"")+'</div>'+
-   (ev.basis?'<div class="meta">'+esc(ev.basis)+'</div>':'')+
-   (ev.notes?'<div class="meta">'+esc(ev.notes)+'</div>':'')+
-   '<div class="ecard-actions">'+
-    '<button type="button" class="btn sm primary" data-save-city="'+esc(ev.id)+'">'+(saved?"✓ In calendar":"＋ Add to calendar")+'</button>'+
-    '<button type="button" class="btn sm" data-jump-city="'+esc(ev.date)+'">View day</button>'+
-    '<a class="btn sm" href="'+esc(ev.url)+'" target="_blank" rel="noopener">Source ('+esc(ev.domain||"link")+') ↗</a>'+
-    '<button type="button" class="btn sm" data-report-city="'+esc(ev.id)+'">⚠️ Report</button>'+
-   '</div></article>';
- }).join("");
 }
 function missedHTML(){
  const now=Date.now(),out=[];
@@ -786,7 +738,7 @@ function renderSide(){
 function render(){
  renderHeader();
  $("#viewRoot").innerHTML=state.view==="month"?renderMonth():state.view==="week"?renderWeek():renderDay();
- renderSide();renderCityExplorer();$("#fab").classList.toggle("show",state.view==="day"&&!isMobile());savePrefs();
+ renderSide();$("#fab").classList.toggle("show",state.view==="day"&&!isMobile());savePrefs();
  if(state.view==="day"||state.view==="week")scrollToNow();
 }
 function scrollToNow(){const el=document.querySelector("[data-dayscroll]")||document.querySelector(".dayscroll")||document.querySelector(".wkscroll");if(!el)return;const now=new Date(),m=now.getHours()*60+now.getMinutes();el.scrollTop=Math.max(0,((m<480?480:m)-360)*44/60-40)}
@@ -836,14 +788,38 @@ function openReportDialog(cityId){
  const ev=CITY_EVENTS.find(x=>x.id===cityId);if(!ev)return;
  reportingCityId=cityId;
  $("#repEventLabel").textContent=ev.title+" ("+fmtRange(ev.date,ev.end_date)+")";
- $("#repErr").textContent="";$("#repSugg").value="";
+ $("#repErr").textContent="";
+ $("#repTitle").value=ev.title||"";
+ $("#repDesc").value=ev.description||"";
+ $("#repArtists").value=ev.artists||"";
+ $("#repVenue").value=ev.venue||"";
+ $("#repStart").value=ev.date||"";
+ $("#repEnd").value=ev.end_date||ev.date||"";
+ $("#repSugg").value="";
  $("#reportDialog").showModal();
 }
 $("#repCancel").onclick=()=>$("#reportDialog").close();
 $("#reportForm").addEventListener("submit",async e=>{
  e.preventDefault();
- const reason=$("#repReason").value,sugg=$("#repSugg").value.trim();
- const payload={event_id:reportingCityId,reason,suggested_correction:sugg};
+ const title=$("#repTitle").value.trim();
+ if(!title){$("#repErr").textContent="Festival / event name is required.";return}
+ const reason=$("#repReason").value,note=$("#repSugg").value.trim();
+ const suggested_fields={
+  title,
+  description:$("#repDesc").value.trim(),
+  artists:$("#repArtists").value.trim(),
+  venue:$("#repVenue").value.trim(),
+  date:$("#repStart").value,
+  end_date:$("#repEnd").value||$("#repStart").value
+ };
+ const parts=["Name: "+title];
+ if(suggested_fields.artists)parts.push("Artists: "+suggested_fields.artists);
+ if(suggested_fields.venue)parts.push("Place: "+suggested_fields.venue);
+ if(suggested_fields.date)parts.push("Dates: "+suggested_fields.date+(suggested_fields.end_date&&suggested_fields.end_date!==suggested_fields.date?" to "+suggested_fields.end_date:""));
+ if(suggested_fields.description)parts.push("Description: "+suggested_fields.description);
+ if(note)parts.push("Note/Source: "+note);
+ const sugg=parts.join(" | ");
+ const payload={event_id:reportingCityId,reason,suggested_correction:sugg,suggested_fields};
  let sent=false;
  if(location.protocol.startsWith("http")){
   try{
@@ -891,7 +867,7 @@ function checkReminders(){
 }
 
 /* ===== Navigation / clicks / keys ===== */
-function selectDate(s,openSheet){state.selected=s;if(state.view==="month"){$("#viewRoot").innerHTML=renderMonth();renderHeader()}else render();renderSide();if(openSheet&&isMobile())openSheetNow()}
+function selectDate(s,openSheet){state.selected=s;savePrefs();if(state.view==="month"){$("#viewRoot").innerHTML=renderMonth();renderHeader()}else render();renderSide();if(openSheet&&isMobile())openSheetNow()}
 function openSheetNow(){$("#sheetContent").innerHTML=dayPanelHTML(state.selected);$("#sheet").classList.add("open");$("#sheetContent").querySelector("[data-add]")?.focus()}
 function closeSheet(){$("#sheet").classList.remove("open")}
 $("#sheetBack").onclick=closeSheet;
@@ -900,10 +876,8 @@ function step(dir){const d=parseYmd(state.selected);state.selected=ymd(state.vie
 $("#prevBtn").onclick=()=>step(-1);$("#nextBtn").onclick=()=>step(1);$("#todayBtn").onclick=goToday;
 $("#brandHome").onclick=e=>{e.preventDefault();goToday()};
 document.querySelectorAll(".seg [data-view]").forEach(b=>b.onclick=()=>{state.view=b.dataset.view;render();announce(state.view+" view")});
-document.querySelectorAll("#cityYearSeg button").forEach(b=>b.onclick=()=>{state.cityYear=b.dataset.eyear;renderCityExplorer()});
-["#cityStatusFilter","#cityCatFilter","#citySearch"].forEach(s=>$(s).addEventListener("input",renderCityExplorer));
-$("#pickBtn").onclick=()=>{const p=$("#datePick");p.value=state.selected;if(p.showPicker){try{p.showPicker();return}catch(e){}}p.classList.remove("sr-only");p.focus()};
-$("#datePick").addEventListener("change",e=>{if(e.target.value){state.view="month";state.selected=e.target.value;render()}});
+$("#pickBtn").onclick=()=>{const p=$("#datePick");p.value=state.selected;if(p.showPicker){try{p.showPicker();return}catch(e){}}p.classList.remove("sr-only");p.classList.add("pick-open");p.focus()};
+$("#datePick").addEventListener("change",e=>{e.target.classList.remove("pick-open");e.target.classList.add("sr-only");if(e.target.value){state.view="month";state.selected=e.target.value;render()}});
 $("#bellBtn").onclick=()=>{if(("Notification" in window)&&Notification.permission==="default")enableNotifications();else{$("#sidePanel").scrollIntoView({behavior:"smooth"});toast("Reminders","See “Your upcoming reminders” in the side panel.")}};
 $("#aboutBtn").onclick=()=>$("#aboutDialog").showModal();
 $("#aboutClose").onclick=()=>$("#aboutDialog").close();
@@ -912,13 +886,17 @@ $("#fab").onclick=()=>openEvent(null,state.selected);
 document.addEventListener("click",e=>{
  const fb=e.target.closest("[data-filter]");
  if(fb){const k=fb.dataset.filter;
-  if(k==="city"){store.prefs.showCityEvents=store.prefs.showCityEvents===false?true:false}
-  else if(k==="all"){const all=Object.values(store.prefs.categories).every(v=>v!==false);Object.keys(store.prefs.categories).forEach(c=>store.prefs.categories[c]=!all)}
-  else store.prefs.categories[k]=store.prefs.categories[k]===false?true:false;
+  const tr=store.prefs.categories.tripura!==false,ce=store.prefs.showCityEvents!==false;
+  if(k==="city"){
+   if(!tr&&ce){store.prefs.categories.tripura=true;store.prefs.showCityEvents=true}
+   else{store.prefs.categories.tripura=false;store.prefs.showCityEvents=true}
+  }else{
+   if(tr&&!ce){store.prefs.categories.tripura=true;store.prefs.showCityEvents=true}
+   else{store.prefs.categories.tripura=true;store.prefs.showCityEvents=false}
+  }
   saveStore();renderFilters();render();return}
  const sv=e.target.closest("[data-save-city]");if(sv){addCityEventToPersonal(sv.dataset.saveCity);return}
  const rp=e.target.closest("[data-report-city]");if(rp){closeSheet();openReportDialog(rp.dataset.reportCity);return}
- const jp=e.target.closest("[data-jump-city]");if(jp){state.view="month";state.selected=jp.dataset.jumpCity;render();$("#calendarPane").scrollIntoView({behavior:"smooth"});return}
  const ed=e.target.closest("[data-edit]");if(ed){const ev=store.events.find(x=>x.id===ed.dataset.edit);if(ev)openEvent(ev);return}
  const ad=e.target.closest("[data-add]");if(ad){closeSheet();openEvent(null,ad.dataset.add);return}
  const col=e.target.closest("[data-daycol]");
@@ -928,6 +906,7 @@ document.addEventListener("click",e=>{
 document.addEventListener("keydown",e=>{
  const tag=(e.target.tagName||"").toLowerCase();
  if(["input","select","textarea"].includes(tag)||e.target.isContentEditable)return;
+ if(e.metaKey||e.ctrlKey||e.altKey)return;
  if($("#eventDialog").open||$("#reportDialog").open){return}
  if(e.key==="Escape"){closeSheet();return}
  const cell=e.target.closest&&e.target.closest(".cell");
@@ -937,7 +916,7 @@ document.addEventListener("keydown",e=>{
   else if(e.key==="ArrowDown")n=ymd(addDays(parseYmd(s),7));else if(e.key==="ArrowUp")n=ymd(addDays(parseYmd(s),-7));
   else if(e.key==="PageDown")n=ymd(addMonths(parseYmd(s),1));else if(e.key==="PageUp")n=ymd(addMonths(parseYmd(s),-1));
   else if(e.key==="Enter"||e.key===" "){e.preventDefault();selectDate(s,true);return}
-  if(n){e.preventDefault();state.selected=n;render();setTimeout(()=>{const el=document.querySelector('[data-date="'+n+'"]');if(el)el.focus()},20);return}
+  if(n){e.preventDefault();state.selected=n;render();setTimeout(()=>{const el=document.querySelector('.cell[data-date="'+n+'"]');if(el)el.focus()},20);return}
   return;
  }
  const k=e.key.toLowerCase();
