@@ -1,14 +1,10 @@
 {
-  "generated_at": "2026-12-18T23:11:42",
+  "generated_at": "2026-12-19T05:55:11",
   "health": {
     "news.google.com": {
-      "attempts": 100,
-      "ok": 97,
-      "errors": [
-        "HTTP 429 https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMkx6Q0dGQXZNWUtyV2pFYXM2MUhYLWY0SF8yW",
-        "HTTP 429 https://news.google.com/rss/articles/CBMijwJBVV95cUxQWGUtVi1PUVRBYmEtMm9fb1VXTVR6U0dMdDdod",
-        "HTTP 429 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHdWeFNudjRQelBRaTJDLUg5bnpCVDVwazFIM"
-      ],
+      "attempts": 189,
+      "ok": 189,
+      "errors": [],
       "statuses": [
         200,
         200,
@@ -50,33 +46,6 @@
         200,
         200,
         200,
-        429,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        429,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        429,
         200,
         200,
         200,
@@ -109,6 +78,150 @@
         200,
         200,
         200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "northeasttoday.in": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://northeasttoday.in/feed",
+        "HTTP 403 https://northeasttoday.in/northeast/tripura-minister-sushanta-chowdhury-defends-unity-prom"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "www.eastmojo.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "enewstime.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
         200
       ]
     },
@@ -120,28 +233,7 @@
         200
       ]
     },
-    "enewstime.in": {
-      "attempts": 5,
-      "ok": 5,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200
-      ]
-    },
-    "northeasttoday.in": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "www.eastmojo.com": {
+    "nenow.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -159,65 +251,15 @@
     },
     "www.aninews.in": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.aninews.in": {
-      "attempts": 9,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.aninews.in/news/national/general-news/agartala-to-become-clean-modern-and-city",
-        "HTTP 403 https://www.aninews.in/news/national/general-news/agartala-tea-auction-centre-to-boost-tri",
-        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-attends-32nd-tripe",
-        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-one-killed-in-suspected-gas-pipe",
-        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carniv",
-        "HTTP 403 https://www.aninews.in/news/national/general-news/albert-ekka-brigade-conducts-know-your-a",
-        "HTTP 403 https://www.aninews.in/news/national/general-news/agartala-spear-corps-assam-rifles-pay-tr",
-        "HTTP 403 https://www.aninews.in/news/national/politics/tripura-cm-manik-saha-flags-off-agartala-kar",
-        "HTTP 403 https://www.aninews.in/news/national/general-news/indian-army-celebrates-international-day"
-      ],
-      "statuses": [
-        403,
-        403,
-        403,
-        403,
-        403,
-        403,
-        403,
-        403,
-        403
-      ]
-    },
-    "www.scconline.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.indiagazette.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "URLError: <urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)> https://www.indiagazette.com/news/279510329/tripura-to-organise-kaushal-mahotsav"
+        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-inaugurates-5th-in"
       ],
       "statuses": [
         403
       ]
     },
-    "t.co": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "boroktimes.com": {
+    "tripurachronicle.in": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -226,25 +268,16 @@
         200
       ]
     },
-    "tripurachronicle.in": {
-      "attempts": 1,
-      "ok": 1,
+    "newsonair.gov.in": {
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
+        200,
         200
       ]
     },
     "www.tripurastarnews.com": {
-      "attempts": 3,
-      "ok": 3,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200
-      ]
-    },
-    "utkarsh.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -261,7 +294,7 @@
         200
       ]
     },
-    "theshillongtimes.com": {
+    "utkarsh.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -269,35 +302,15 @@
         200
       ]
     },
-    "www.newindianexpress.com": {
+    "www.lokmattimes.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
       "statuses": [
-        200
-      ]
-    },
-    "www.sentinelassam.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
         200
       ]
     },
     "www.indiatodayne.in": {
-      "attempts": 4,
-      "ok": 4,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200,
-        200
-      ]
-    },
-    "barakbulletin.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -305,25 +318,7 @@
         200
       ]
     },
-    "timesofindia.indiatimes.com": {
-      "attempts": 3,
-      "ok": 3,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200
-      ]
-    },
-    "safariindia.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "m.dailyhunt.in": {
+    "boroktimes.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -332,10 +327,14 @@
       ]
     },
     "allevents.in": {
-      "attempts": 32,
-      "ok": 32,
+      "attempts": 36,
+      "ok": 36,
       "errors": [],
       "statuses": [
+        200,
+        200,
+        200,
+        200,
         200,
         200,
         200,
@@ -380,16 +379,6 @@
         403
       ]
     },
-    "insider.in": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 502 https://insider.in/city/agartala"
-      ],
-      "statuses": [
-        502
-      ]
-    },
     "www.eventbrite.com": {
       "attempts": 1,
       "ok": 0,
@@ -400,7 +389,7 @@
         405
       ]
     },
-    "tripuratourism.gov.in": {
+    "insider.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -408,13 +397,13 @@
         200
       ]
     },
-    "www.eventbrite.com": {
+    "tripuratourism.gov.in": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error timed out> https://tripuratourism.gov.in/"
+      ],
+      "statuses": []
     },
     "www.bing.com": {
       "attempts": 16,
@@ -436,6 +425,115 @@
         200,
         200,
         200,
+        200
+      ]
+    },
+    "codes.findlaw.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://codes.findlaw.com/mn/civil-procedure-ch-540-552/mn-st-sect-550-10/"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.revisor.mn.gov": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "law.justia.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://law.justia.com/codes/minnesota/chapters-540-552/chapter-550/",
+        "HTTP 403 https://law.justia.com/codes/minnesota/chapters-540-552/chapter-550/section-550-10/"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "www.lawserver.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 307 https://www.lawserver.com/law/state/minnesota/mn-statutes/minnesota_statutes_550-10",
+        "HTTP 307 https://www.lawserver.com/law/state/minnesota/mn-statutes/minnesota_statutes_chapter_550"
+      ],
+      "statuses": [
+        307,
+        307
+      ]
+    },
+    "learn.microsoft.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "community.fabric.microsoft.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/upgrade-power-bi-dataflows-",
+        "HTTP 403 https://community.fabric.microsoft.com/discussions/power-bi-web-app/migration-dataflows-ge"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "pragmaticworks.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.hoptonanalytics.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.wickedsmartdata.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "hk.news.yahoo.com": {
+      "attempts": 5,
+      "ok": 5,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "www.phdata.io": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
         200
       ]
     }

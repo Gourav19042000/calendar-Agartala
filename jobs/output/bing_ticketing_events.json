@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-18T18:02:23",
+  "generated_at": "2026-12-19T05:55:11",
   "source": "bing_and_direct_ticketing",
-  "raw_count": 93,
-  "count": 25,
+  "raw_count": 112,
+  "count": 50,
   "events": [
-    {
-      "id": "cand_9310a101e195",
-      "title": "Kaushal Mahotsav",
-      "url": "https://allevents.in/agartala/kaushal-mahotsav/200031287966114",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "origin": "direct-jsonld",
-      "published": null,
-      "fetch_status": 200,
-      "date_hint": "2026-12-18",
-      "end_date_hint": "2026-12-18",
-      "time_hint": null,
-      "date_source": "json-ld",
-      "venue_hint": "Hapania International Fair Ground",
-      "locality_hint": "Agartala",
-      "has_jsonld": true,
-      "price_hint": null,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy82NDEyYjVmODc4YjZkMWViMWZjYzhmYWE5NjI0NTE0YTU1OTNkMWQ4ZDIwNzAwOGJhMzY3MjIxYzI0OWFjNzI3LXJpbWctdzEyMDAtaDY4My1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzIwOTU5Mw.avif",
-      "text_excerpt": "Kaushal Mahotsav , Hapania International Fair Ground, Agartala, 18 December 2026 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More Event Ended View Details Kaushal Mahotsav Fri, 18 Dec, 2026 at 09:00 am to 05:00 pm Hapania International Fair Ground, Ranir Bazar, Tripura, India, Agartala Discover more events Conferences Events In Agartala Entrepreneurship Events In Agartala Advertisement Agartala's favorite ✨ Don't miss out on what's hot and happening Fri, 18 Dec • 09:00 AM Kaushal Mahotsav Hapania International Fair Ground 18+ Interested Thu, 11 Feb • 07:30 AM Indian Youth Parliament : Tripura National Session-2027 Tripura Legislative Assembly Free Advertisement"
-    },
     {
       "id": "cand_66494cfd8261",
       "title": "FDFS-KING -SHAHRUKH KHAN MOVIE",
@@ -182,27 +162,7 @@
       "has_jsonld": true,
       "price_hint": null,
       "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zN2E1Y2Y0NDE3MmJkYzhiYzE2ZGJlZWNjN2MzMjQ0MGUzMzBhNWQxNjA1M2FkNDEzYzYwOTAwZDE5NTNjNTI5LXJpbWctdzExOTktaDEzMTItZGNmOGY4ZjgtZ21pcj92PTE3OTc0MjcxOTc.avif",
-      "text_excerpt": "physical meetup , Agartala, Udaipur, Tripura, India, 20 December 2026 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More physical meetup CJP Tripura Highlights Sun, 20 Dec • 1:30PM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Agartala, Udaipur, Tripura, India Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Sun, 20 Dec 2026 • 1:30 PM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Udaipur, Tripura Bank Of India, Udaipur, Matarbari 799114, India, Agartala View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event physical meetup � OFFICIAL DECLARATION | CJP TRIPURA Cockroach Janta Party (CJP) is officially announcing its Volunteers Meet-Up in two districts of Tripura. � 20th December 2026 � Sepahijala District � West Tripura District This meet-up aims to bring together dedicated volunteers, discuss grassroots organisational development, and strengthen our district-level teams. IMPORTANT NOTICE: Interested volunteers are requested to register their names by sending a Personal Message (PM) to the respective admins. � Meeting time and venue will be announced soon. Let's come together, work together, and build a stronger organisation. CJP TRIPURA Together for a New Tripura! � Also check out other Meetups in Agartala . Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About physical meetup When and where is physical meetup being held? physical meetup takes place on Sun, 20 Dec, 2026 at 01:30 pm to Sun, 20 Dec, 2026 at 01:30 pm at Agartala, Udaipur, Tripura, India . Who is organizing physical meetup ? physical meetup is organized by CJP Tripura . Who is this event for? Is it right for me? physical meetup is ideal for party-goers, social butterflies, and anyone looking for a great night out with music, drinks, and good vibes . Whether you're a first-time attendee or a longtime enthusiast in Agartala, this event is thoughtfully curated to deliver a standout experience worth every moment. If physical meetup sounds like your kind of event, don't wait - spots fill up fast. Advertisement Event Tags meetups Nearby Hotels Agartala, Udaipur, Tripura, India Add to Curated List Report event Get updates and reminders I'm Interested Ask AI if this event suits you ChatGPT Google AI Host Details CJP Tripura Follow Message Are you the host? Claim Event Explore more in Agartala Meetups Events In Agartala View all in Agartala Advertisement physical meetup Sun, 20 Dec • 1:30PM I'm Interested I'm Interested"
-    },
-    {
-      "id": "cand_ff81fa4a2bf0",
-      "title": "physical meetup",
-      "url": "https://allevents.in/agartala/physical-meetup/200031306447957",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "origin": "direct-jsonld",
-      "published": null,
-      "fetch_status": 200,
-      "date_hint": "2026-12-20",
-      "end_date_hint": null,
-      "time_hint": "13:30",
-      "date_source": "json-ld",
-      "venue_hint": "Agartala, Udaipur, Tripura, India",
-      "locality_hint": "Agartala",
-      "has_jsonld": true,
-      "price_hint": null,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zN2E1Y2Y0NDE3MmJkYzhiYzE2ZGJlZWNjN2MzMjQ0MGUzMzBhNWQxNjA1M2FkNDEzYzYwOTAwZDE5NTNjNTI5LXJpbWctdzExOTktaDEzMTItZGNmOGY4ZjgtZ21pcj92PTE3OTc0MjcxOTc.avif",
-      "text_excerpt": "physical meetup , Agartala, Udaipur, Tripura, India, 20 December 2026 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More physical meetup CJP Tripura Highlights Sun, 20 Dec • 1:30PM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Agartala, Udaipur, Tripura, India Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Sun, 20 Dec 2026 • 1:30 PM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Udaipur, Tripura Bank Of India, Udaipur, Matarbari 799114, India, Agartala View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event physical meetup � OFFICIAL DECLARATION | CJP TRIPURA Cockroach Janta Party (CJP) is officially announcing its Volunteers Meet-Up in two districts of Tripura. � 20th December 2026 � Sepahijala District � West Tripura District This meet-up aims to bring together dedicated volunteers, discuss grassroots organisational development, and strengthen our district-level teams. IMPORTANT NOTICE: Interested volunteers are requested to register their names by sending a Personal Message (PM) to the respective admins. � Meeting time and venue will be announced soon. Let's come together, work together, and build a stronger organisation. CJP TRIPURA Together for a New Tripura! � Also check out other Meetups in Agartala . Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About physical meetup When and where is physical meetup being held? physical meetup takes place on Sun, 20 Dec, 2026 at 01:30 pm to Sun, 20 Dec, 2026 at 01:30 pm at Agartala, Udaipur, Tripura, India . Who is organizing physical meetup ? physical meetup is organized by CJP Tripura . Who is this event for? Is it right for me? physical meetup is ideal for party-goers, social butterflies, and anyone looking for a great night out with music, drinks, and good vibes . Whether you're a "
+      "text_excerpt": "physical meetup , Agartala, Udaipur, Tripura, India, 20 December 2026 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More physical meetup CJP Tripura Highlights Sun, 20 Dec • 1:30PM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Agartala, Udaipur, Tripura, India Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Sun, 20 Dec 2026 • 1:30 PM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Udaipur, Tripura Bank Of India, Udaipur, Matarbari 799114, India, Agartala View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event physical meetup � OFFICIAL DECLARATION | CJP TRIPURA Cockroach Janta Party (CJP) is officially announcing its Volunteers Meet-Up in two districts of Tripura. � 20th December 2026 � Sepahijala District � West Tripura District This meet-up aims to bring together dedicated volunteers, discuss grassroots organisational development, and strengthen our district-level teams. IMPORTANT NOTICE: Interested volunteers are requested to register their names by sending a Personal Message (PM) to the respective admins. � Meeting time and venue will be announced soon. Let's come together, work together, and build a stronger organisation. CJP TRIPURA Together for a New Tripura! � Also check out other Meetups in Agartala , Parties in Agartala , Entertainment events in Agartala . Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About physical meetup When and where is physical meetup being held? physical meetup takes place on Sun, 20 Dec, 2026 at 01:30 pm to Sun, 20 Dec, 2026 at 01:30 pm at Agartala, Udaipur, Tripura, India . Who is organizing physical meetup ? physical meetup is organized by CJP Tripura . Who is this event for? Is it right for me? physical meetup is ideal for party-goers, social butterflies, and anyone looking for a great night out with music, drinks, and good vibes . Whether you're a first-time attendee or a longtime enthusiast in Agartala, this event is thoughtfully curated to deliver a standout experience worth every moment. If physical meetup sounds like your kind of event, don't wait - spots fill up fast. Advertisement Event Tags meetups Nearby Hotels Agartala, Udaipur, Tripura, India Add to Curated List Report event Get updates and reminders I'm Interested Ask AI if this event suits you ChatGPT Google AI Host Details CJP Tripura Follow Message Are you the host? Claim Event Explore more in Agartala Meetups Events In Agartala View all in Agartala Advertisement physical meetup Sun, 20 Dec • 1:30PM I'm Interested I'm Interested"
     },
     {
       "id": "cand_1c88537cf7f5",
@@ -485,26 +445,6 @@
       "text_excerpt": "BUY 1 GET 1 PROTEIN RUSH SPA, Durgabari Road., Agartala, India 799001, Tripura, 19 December 2026 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More BUY 1 GET 1 PROTEIN RUSH SPA Lakme Salon Agartala Highlights Sat, 19 Dec • 10:30AM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Durgabari Road., Agartala, India 799001, Tripura Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Sat, 19 Dec 2026 • 10:30 AM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Durgabari Road., India 799001, Tripura Agartala, India View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event BUY 1 GET 1 PROTEIN RUSH SPA **✨ ONE PROTEIN RUSH SPA TODAY. ANOTHER ONE ON US! ✨** Why enjoy relaxation just once when you can enjoy it twice? Pamper yourself with an indulgent Protein Rush spa experience at Lakmé Salon today and get your **NEXT SPA SESSION absolutely FREE!** Here's how it works: 💆 **Visit 1:** Book and enjoy one eligible Protein Rush spa service today. 🎁 **Visit 2:** Come back on your next visit and enjoy the same eligible spa service absolutely FREE! Because great self-care deserves a repeat! 📍 Visit Lakmé Salon Agartala. 📞 Book your appointment today and make relaxation a regular habit! Call-8415958729 **Your first spa is just the beginning. The next one is on us!** *Terms & Conditions Apply. Complimentary spa session must be redeemed on a subsequent visit. Offer applicable on protein rush spa services.* Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About BUY 1 GET 1 PROTEIN RUSH SPA When and where is BUY 1 GET 1 PROTEIN RUSH SPA being held? BUY 1 GET 1 PROTEIN RUSH SPA takes place on Sat, 19 Dec, 2026 at 10:30 am to Sat, 19 Dec, 2026 at 10:30 am at Durgabari Road., Agartala, India 799001, Tripura, India . Who is organizing BUY 1 GET 1 PROTEIN RUSH SPA? BUY 1 GET 1 PROTEIN RUSH SPA is organized by Lakme Salon Agartala . Advertisement Event Tags beauty skincare Nearby Hotels Durgabari Road., Agartala, India 799001, Tripura, India Add to Curated List Report event Get updates and reminders I'm Interested Ask AI if this event suits you ChatGPT Google AI Host Details Lakme Salon Agartala Follow Message Are you the host? Claim Event Explore more in Agartala Beauty Events In Agartala Skincare Events In Agartala View all in Agartala Advertisement BUY 1 GET 1 PROTEIN RUSH SPA Sat, 19 Dec • 10:30AM I'm Interested I'm Interested"
     },
     {
-      "id": "cand_8be1129bdfbb",
-      "title": "BUY 1 GET 1 PROTEIN RUSH SPA",
-      "url": "https://allevents.in/agartala/buy-1-get-1-protein-rush-spa/200031303946338?ref=faq",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "origin": "direct-listing-link",
-      "published": null,
-      "fetch_status": 200,
-      "date_hint": "2026-12-19",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://cdn-az.allevents.in/events9/banners/b772f37c459da074cc60821be436ca0b1251a93ed19d62961817df78b6295bfb-rimg-w960-h960-dce8e8f8-gmir?v=1797414578",
-      "text_excerpt": "BUY 1 GET 1 PROTEIN RUSH SPA, Durgabari Road., Agartala, India 799001, Tripura, 19 December 2026 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More BUY 1 GET 1 PROTEIN RUSH SPA Lakme Salon Agartala Highlights Sat, 19 Dec • 10:30AM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Durgabari Road., Agartala, India 799001, Tripura Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Sat, 19 Dec 2026 • 10:30 AM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Durgabari Road., India 799001, Tripura Agartala, India View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event BUY 1 GET 1 PROTEIN RUSH SPA **✨ ONE PROTEIN RUSH SPA TODAY. ANOTHER ONE ON US! ✨** Why enjoy relaxation just once when you can enjoy it twice? Pamper yourself with an indulgent Protein Rush spa experience at Lakmé Salon today and get your **NEXT SPA SESSION absolutely FREE!** Here's how it works: 💆 **Visit 1:** Book and enjoy one eligible Protein Rush spa service today. 🎁 **Visit 2:** Come back on your next visit and enjoy the same eligible spa service absolutely FREE! Because great self-care deserves a repeat! 📍 Visit Lakmé Salon Agartala. 📞 Book your appointment today and make relaxation a regular habit! Call-8415958729 **Your first spa is just the beginning. The next one is on us!** *Terms & Conditions Apply. Complimentary spa session must be redeemed on a subsequent visit. Offer applicable on protein rush spa services.* Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About BUY 1 GET 1 PROTEIN RUSH SPA When and where is BUY 1 GET 1 PROTEIN RUSH SPA being held? BUY 1 GET 1 PROTEIN RUSH SPA takes place on Sat, 19 Dec, 2026 at 10:30 am to Sat, 19 Dec, 2026 at 10:30 am at Durgabari Road., Agartala, India 799001, Tripura, India . Who is organizing BUY 1 GET 1 PROTEIN RUSH SPA? BUY 1"
-    },
-    {
       "id": "cand_0819d97dd409",
       "title": "Study in Europe-Seminar.",
       "url": "https://allevents.in/agartala/study-in-europe-seminar/200031090103914?ref=faq",
@@ -542,15 +482,539 @@
       "has_jsonld": true,
       "price_hint": null,
       "poster_image": "https://cdn-az.allevents.in/events9/banners/37a5cf44172bdc8bc16dbeecc7c32440e330a5d16053ad413c60900d1953c529-rimg-w1199-h1312-dcf8f8f8-gmir?v=1797427197",
-      "text_excerpt": "physical meetup , Agartala, Udaipur, Tripura, India, 20 December 2026 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More physical meetup CJP Tripura Highlights Sun, 20 Dec • 1:30PM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Agartala, Udaipur, Tripura, India Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Sun, 20 Dec 2026 • 1:30 PM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Udaipur, Tripura Bank Of India, Udaipur, Matarbari 799114, India, Agartala View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event physical meetup � OFFICIAL DECLARATION | CJP TRIPURA Cockroach Janta Party (CJP) is officially announcing its Volunteers Meet-Up in two districts of Tripura. � 20th December 2026 � Sepahijala District � West Tripura District This meet-up aims to bring together dedicated volunteers, discuss grassroots organisational development, and strengthen our district-level teams. IMPORTANT NOTICE: Interested volunteers are requested to register their names by sending a Personal Message (PM) to the respective admins. � Meeting time and venue will be announced soon. Let's come together, work together, and build a stronger organisation. CJP TRIPURA Together for a New Tripura! � Also check out other Meetups in Agartala . Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About physical meetup When and where is physical meetup being held? physical meetup takes place on Sun, 20 Dec, 2026 at 01:30 pm to Sun, 20 Dec, 2026 at 01:30 pm at Agartala, Udaipur, Tripura, India . Who is organizing physical meetup ? physical meetup is organized by CJP Tripura . Who is this event for? Is it right for me? physical meetup is ideal for party-goers, social butterflies, and anyone looking for a great night out with music, drinks, and good vibes . Whether you're a first-time attendee or a longtime enthusiast in Agartala, this event is thoughtfully curated to deliver a standout experience worth every moment. If physical meetup sounds like your kind of event, don't wait - spots fill up fast. Advertisement Event Tags meetups Nearby Hotels Agartala, Udaipur, Tripura, India Add to Curated List Report event Get updates and reminders I'm Interested Ask AI if this event suits you ChatGPT Google AI Host Details CJP Tripura Follow Message Are you the host? Claim Event Explore more in Agartala Meetups Events In Agartala View all in Agartala Advertisement physical meetup Sun, 20 Dec • 1:30PM I'm Interested I'm Interested"
+      "text_excerpt": "physical meetup , Agartala, Udaipur, Tripura, India, 20 December 2026 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More physical meetup CJP Tripura Highlights Sun, 20 Dec • 1:30PM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Agartala, Udaipur, Tripura, India Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Sun, 20 Dec 2026 • 1:30 PM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Udaipur, Tripura Bank Of India, Udaipur, Matarbari 799114, India, Agartala View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event physical meetup � OFFICIAL DECLARATION | CJP TRIPURA Cockroach Janta Party (CJP) is officially announcing its Volunteers Meet-Up in two districts of Tripura. � 20th December 2026 � Sepahijala District � West Tripura District This meet-up aims to bring together dedicated volunteers, discuss grassroots organisational development, and strengthen our district-level teams. IMPORTANT NOTICE: Interested volunteers are requested to register their names by sending a Personal Message (PM) to the respective admins. � Meeting time and venue will be announced soon. Let's come together, work together, and build a stronger organisation. CJP TRIPURA Together for a New Tripura! � Also check out other Meetups in Agartala , Parties in Agartala , Entertainment events in Agartala . Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About physical meetup When and where is physical meetup being held? physical meetup takes place on Sun, 20 Dec, 2026 at 01:30 pm to Sun, 20 Dec, 2026 at 01:30 pm at Agartala, Udaipur, Tripura, India . Who is organizing physical meetup ? physical meetup is organized by CJP Tripura . Who is this event for? Is it right for me? physical meetup is ideal for party-goers, social butterflies, and anyone looking for a great night out with music, drinks, and good vibes . Whether you're a first-time attendee or a longtime enthusiast in Agartala, this event is thoughtfully curated to deliver a standout experience worth every moment. If physical meetup sounds like your kind of event, don't wait - spots fill up fast. Advertisement Event Tags meetups Nearby Hotels Agartala, Udaipur, Tripura, India Add to Curated List Report event Get updates and reminders I'm Interested Ask AI if this event suits you ChatGPT Google AI Host Details CJP Tripura Follow Message Are you the host? Claim Event Explore more in Agartala Meetups Events In Agartala View all in Agartala Advertisement physical meetup Sun, 20 Dec • 1:30PM I'm Interested I'm Interested"
+    },
+    {
+      "id": "cand_430bba2a2b68",
+      "title": "FDFS-KING -SHAHRUKH KHAN MOVIE",
+      "url": "https://allevents.in/agartala/fdfs-king-shahrukh-khan-movie/200031315362531?ref=faq",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "origin": "direct-listing-link",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": "2026-12-24",
+      "end_date_hint": null,
+      "time_hint": "08:30",
+      "date_source": "json-ld",
+      "venue_hint": "SSR Cinemas Pvt. Ltd.",
+      "locality_hint": "Agartala",
+      "has_jsonld": true,
+      "price_hint": null,
+      "poster_image": "https://cdn-az.allevents.in/events6/banners/507e2f47052dcb6871b64ea3b28fce4e9af69e3d26b411c04d427c3a9ba917b7-rimg-w941-h1672-dc080808-gmir?v=1797545191",
+      "text_excerpt": "FDFS-KING -SHAHRUKH KHAN MOVIE , SSR Cinemas Pvt. Ltd., Agartala, 24 December 2026 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More FDFS-KING -SHAHRUKH KHAN MOVIE Shah Rukh Khan FanClub Tripura Highlights Thu, 24 Dec • 8:30AM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar SSR Cinemas Pvt. Ltd. Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Thu, 24 Dec 2026 • 8:30 AM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar SSR Cinemas Pvt. Ltd. Agartala, India View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event FDFS-KING -SHAHRUKH KHAN MOVIE 👑🔥 TRIPURA, ARE YOU READY FOR THE KING? 🔥👑 ❤️ SRK UNIVERSE – TRIPURA CHAPTER ❤️ Presents a Grand KING – FIRST DAY FIRST SHOW CELEBRATION! 🎬 The wait is almost over! Our one and only King, SHAH RUKH KHAN, is coming back to the big screen with his much-awaited upcoming movie KING! And we, the SRK fans of Tripura, are ready to make this day unforgettable! ❤️👑 📅 DATE: 24th ⏰ SHOW: MORNING – FIRST DAY FIRST SHOW This is not just about watching a movie. It's about celebrating our King together, showing our love, passion and unity as one big SRK family! ❤️ 🎉 WHAT'S WAITING FOR YOU? 🔥 Grand First Day First Show celebration 🎂 Special cake-cutting ceremony 📸 SRK posters and fan celebrations ❤️ A massive gathering of SRK fans 👑 An unforgettable KING experience with the entire SRK family! 🎁 SPECIAL FREE TICKET OFFER! We have something special for our fans! 👉 Bring 5 EXTRA FRIENDS along with you and get 2 MOVIE TICKETS ABSOLUTELY FREE from our side! Yes, you read that right! Bring your friends, gather your SRK squad and enjoy this special offer! The more fans, the bigger the celebration! 🔥 📢 A SPECIAL REQUEST TO ALL SRK FANS OF TRIPURA: Let's come together and make this First Day First Show one of the biggest SRK fan celebrations in Tripura! Whether you are from Agartala or any other part of Tripura, this is your chance to be a part of something special. Bring your friends, invite your family, spread the word and join us to celebrate our King on the big screen! WE ARE NOT JUST FANS, WE ARE A FAMILY! ❤️ 👑 ONE KING. ONE FAMILY. ONE CELEBRATION. 🔥 KING IS COMING. TRIPURA IS READY! 🔥 With Love, SRK FAN CLUB TRIPURA ❤️ SRK UNIVERSE – TRIPURA CHAPTER ❤️ #SRKFanClubTripura #SRKUniverse #KingMovie #ShahRukhKhan #KingFirstDayFirstShow #SRKFans #TripuraSRKians #WeAreSRKFamily Also check out other Entertainment events in Agartala . Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About FDFS-KING -SHAHRUKH KHAN MOVIE When and where is FDFS-KING -SHAHRUKH KHAN MOVIE being held? FDFS-KING -SHAHRUKH KHAN MOVIE takes place on Thu, 24 Dec, 2026 at 08:30 am to Thu, 24 Dec, 2026 at 08:30 am at SSR Cinemas Pvt. Ltd., Agartala, India . Who is organizing FDFS-KING -SHAHRUKH KHAN MOVIE ? FDFS-KING -SHAHRUKH KHAN MO"
+    },
+    {
+      "id": "cand_2d0ab5e4804d",
+      "title": "Prabashi Tripurabashi Summit 3.0",
+      "url": "https://allevents.in/agartala/prabashi-tripurabashi-summit-30/200031185355740?ref=faq",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "origin": "direct-listing-link",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": "2027-01-10",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://cdn-az.allevents.in/events3/banners/ca6c6bed384f1c407dc8ae771d39b9d8dd90bcf2b8e9a82754922e125f4ccc52-rimg-w1200-h628-dc181858-gmir?v=1796146359",
+      "text_excerpt": "Prabashi Tripurabashi Summit 3.0, Agartala, Tripura, India, 10 January 2027 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More Prabashi Tripurabashi Summit 3.0 Tripura Institution for Transformation - TIFT Highlights Sun, 10 Jan • 12:00PM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Agartala, Tripura, India I'm Interested Share Event Tickets I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Sun, 10 Jan 2027 • 12:00 PM (GMT+05:30) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Tripura Agartala, India View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event Prabashi Tripurabashi Summit 3.0 Prabashi Tripurabashi Summit 3.0 | Relive • Reconnect • Revive Reconnect with your roots. Share your ideas. Help shape Tripura’s future. Scheduled for 10 January 2027, Prabashi Tripurabashi Summit 3.0 will bring together Tripura’s diaspora, policymakers, entrepreneurs and professionals to celebrate shared roots and explore opportunities to contribute to the State’s development. Organised by the Tripura Institution for Transformation (TIFT), Government of Tripura, the Summit aims to turn connections into meaningful partnerships through knowledge sharing, mentorship, entrepreneurship, investment and promotion of Tripura’s potential. Join us in strengthening a global community united by its connection to Tripura. 🔗 Register here: https://forms.gle/7FTak5jvexATw6b79 Note: Please complete the official registration form to register for the Summit. Marking yourself as 'Going' or 'Interested' on Facebook does not constitute registration. #PrabashiTripurabashi #Tripura #TIFT #TripuraDiaspora Also check out other Business events in Agartala . Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info Tickets for Prabashi Tripurabashi Summit 3.0 can be booked here. Tickets Frequently Asked Questions About Prabashi Tripurabashi Summit 3.0 When and where is Prabashi Tripurabashi Summit 3.0 being held? Prabashi Tripurabashi Summit 3.0 takes place on Sun, 10 Jan, 2027 at 12:00 pm to Sun, 10 Jan, 2027 at 12:00 pm at Agartala, Tripura, India . Who is organizing Prabashi Tripurabashi Summit 3.0? Prabashi Tripurabashi Summit 3.0 is organized by Tripura Institution for Transformation - TIFT . Who is this event for? Is it right for me? Prabashi Tripurabashi Summit 3.0 is ideal for professionals, entrepreneurs, startup founders, and networking enthusiasts eager to grow their connections . Whether you're a first-time attendee or a longtime enthusiast in Agartala, this event is thoughtfully curated to deliver a standout experience worth every moment. If Prabashi Tripurabashi Summit 3.0 sounds like your kind of event, don't wait - spots fill up fast. Advertisement Event Tags entrepreneurship conferences meetups Nearby Hotels Agartala, Tripura, India Add to Curated List Report event Reserve your spot Tickets Ask AI if this event suits you ChatGPT Google AI Host Details Tripura Institution for Transformation - TIFT Follow Message Are yo"
+    },
+    {
+      "id": "cand_3d75e8003306",
+      "title": "fishing special",
+      "url": "https://allevents.in/agartala/fishing-special/200030802851946?ref=faq",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "origin": "direct-listing-link",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": "2027-01-01",
+      "end_date_hint": null,
+      "time_hint": "13:30",
+      "date_source": "json-ld",
+      "venue_hint": "Krishna Nagar",
+      "locality_hint": "Agartala",
+      "has_jsonld": true,
+      "price_hint": null,
+      "poster_image": "https://cdn-az.allevents.in/events3/banners/641aa5fbd75439b568fecd669a3d39046e0794ed891d245d48525c660c7423aa-rimg-w1200-h1600-dca8a898-gmir?v=1791436306",
+      "text_excerpt": "fishing special, Krishna Nagar, Agartala, 1 January 2027 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More fishing special pock pock Highlights Fri, 1 Jan • 1:30PM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Krishna Nagar Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Fri, 1 Jan 2027 • 1:30 PM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Krishna Nagar Agartala, India View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event fishing special Shout out to my newest followers! Excited to have you onboard! Jai Chand, Jagdish Aludaya Jagdish Saini, Bengia Adam Bengia, Galongso Pul, Sanim Tamang, Namsai Ko, Malkeet Singh, Dilamso Kora, Chello Ayush, Ekrulum Tamai, Anil Teli, Gida Kyogi, Adhemso Pul, Bake Tapas Bake Tapas, Sitem Krap, Roshni Giri, Kalparan Jan Chakma Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About fishing special When and where is fishing special being held? fishing special takes place on Fri, 01 Jan, 2027 at 01:30 pm to Fri, 01 Jan, 2027 at 01:30 pm at Krishna Nagar, Agartala, India . Who is organizing fishing special? fishing special is organized by pock pock . Event Tags social media Nearby Hotels Krishna Nagar, Agartala, India Add to Curated List Report event Get updates and reminders I'm Interested Ask AI if this event suits you ChatGPT Google AI Host Details pock pock Follow Message Are you the host? Claim Event Explore more in Agartala Social Media Events In Agartala View all in Agartala Advertisement fishing special Fri, 1 Jan • 1:30PM I'm Interested I'm Interested"
+    },
+    {
+      "id": "cand_47fcdd12e77c",
+      "title": "Sreemangal Half Marathon 2027",
+      "url": "https://allevents.in/agartala/sreemangal-half-marathon-2027/200030827743602?ref=faq",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "origin": "direct-listing-link",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": "2027-01-29",
+      "end_date_hint": "2027-01-29",
+      "time_hint": "06:00",
+      "date_source": "json-ld",
+      "venue_hint": "Sreemangal",
+      "locality_hint": "Agartala",
+      "has_jsonld": true,
+      "price_hint": null,
+      "poster_image": "https://cdn-az.allevents.in/events10/banners/2c6c1dd1040f325a7168cc4c554c0d6c68e7026662e2a2b2b86545cccd540945-rimg-w1200-h655-dc080808-gmir?v=1791852182",
+      "text_excerpt": "Sreemangal Half Marathon 2027 , Sreemangal, Agartala, 29 January 2027 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More Sreemangal Half Marathon 2027 Sreemangal Runners Community Highlights Fri, 29 Jan • 6:00AM to 10:00AM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar 4 hours Sreemangal Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Fri, 29 Jan 2027 • 6:00 AM to 10:00 AM (+06) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Sreemangal Maulvi Bazar, Agartala, India View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event Sreemangal Half Marathon 2027 Sreemangal Half Marathon 2027 Run Through the Tea Capital of Bangladesh Organized by: Sreemangal Runners Community Get ready to experience the scenic green trails, rolling tea estates, and fresh mountain air of Sreemangal! Sreemangal Runners Community warmly invites running enthusiasts from across the country to participate in the Sreemangal Half Marathon 2027. EVENT DETAILS Date: Friday, January 29, 2027 Location: Sreemangal, Moulvibazar Total Capacity: 1,000 Runners RACE CATEGORIES & SLOTS 21.1 KM (Half Marathon): 400 Slots (Cut-off Time: 3 hours 30 minutes) 10 KM Run: 400 Slots (Cut-off Time: 1 hour 45 minutes) 5 KM Run: 200 Slots (Cut-off Time: 50 minutes) RUNNER PACK INCLUDES Premium Quality Event Jersey Official BIB Number with Timing Chip Authentic Finisher Medal On-Route Hydration & Medical Support Post-Race Refreshments & E-Certificate Also check out other Sports events in Agartala . Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About Sreemangal Half Marathon 2027 When and where is Sreemangal Half Marathon 2027 being held? Sreemangal Half Marathon 2027 takes place on Fri, 29 Jan, 2027 at 06:00 am to Fri, 29 Jan, 2027 at 10:00 am at Sreemangal, Maulvi Bazar, Agartala, India . Who is organizing Sreemangal Half Marathon 2027 ? Sreemangal Half Marathon 2027 is organized by Sreemangal Runners Community . Who is this event for? Is it right for me? Sreemangal Half Marathon 2027 is ideal for sports fans, athletes, fitness enthusiasts, and anyone who loves the thrill of live competitive action and the energy of a crowd . Whether you're a first-time attendee or a longtime enthusiast in Agartala, this event is thoughtfully curated to deliver a standout experience worth every moment. If Sreemangal Half Marathon 2027 sounds like your kind of event, don't wait - spots fill up fast. Advertisement Event Tags running sports fitness exercise Nearby Hotels Sreemangal, Maulvi Bazar, Agartala, India Add to Curated List Report event Get updates and reminders I'm Interested Ask AI if this event suits you ChatGPT Google AI Host Details Sreemangal Runners Community Follow Message Are you the host? Claim Event Explore more in Agartala Running Events In Agartala Marathons Events In Agarta"
+    },
+    {
+      "id": "cand_fc3bd8d99cb9",
+      "title": "Independence day",
+      "url": "https://allevents.in/agartala/independence-day/200031180426353?ref=faq",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "origin": "direct-listing-link",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": "2027-07-04",
+      "end_date_hint": null,
+      "time_hint": "07:30",
+      "date_source": "json-ld",
+      "venue_hint": "Badharghat",
+      "locality_hint": "Agartala",
+      "has_jsonld": true,
+      "price_hint": null,
+      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Independence+day+&date=Sun%2C+04+Jul%2C+2027+at+07%3A30+am&bg=4",
+      "text_excerpt": "Independence day , Badharghat, Agartala, 4 July 2027 | AllEvents Open Menu Agartala Create Event Sign in Open App All Music Concerts Parties & Nightlife Performances Comedy Dance Entertainment Fine Arts Theatre Literary Arts Crafts Photography Cooking Art & Theatre Food & Drinks Business Festivals Today This Weekend Meetups Sports Exhibitions Fashion Wellness Yoga Kids Workshops Webinar More Independence day Pre School Little Millennium Agartala Badharghat Highlights Sun, 4 Jul • 7:30AM Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Badharghat Share Event I'm Interested Share Event Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Advertisement Date & Location Sun, 4 Jul 2027 • 7:30 AM (IST) Add to Calendar Google Calendar Outlook Calendar iCal Calendar Yahoo Calendar Badharghat Badharghat., Agartala, India View on map × Save location for easier access Only get lost while having fun, not on the road! Share Event Save for later About the event Independence day 🇮🇳 You’re Invited! 🇮🇳 The little stars of Little Millennium, Badharghat are all set to celebrate the spirit of freedom, unity and patriotism! ❤️🤍💚 Join us on 15th August and be a part of our special Independence Day Celebration filled with music, dance, smiles and proud little hearts. ✨ 🕢 Reporting Time: 7:30 AM Your presence will make our little performers even more confident and happy! ❤️ Come, let’s celebrate India together! 🇮🇳 Jai Hind! #IndependenceDay #15thAugust #LittleMillennium #LittleMillenniumBadharghat #IndependenceDayCelebration #LittlePatriots #ProudIndian #JaiHind #Agartala #Tripura Also check out other Performances in Agartala , Entertainment events in Agartala . Stay in the loop for updates and never miss a thing. Are you interested? Yes No Undo Interested Ticket Info To stay informed about ticket information or to know if tickets are not required, click the 'Notify me' button below. Notify me Frequently Asked Questions About Independence day When and where is Independence day being held? Independence day takes place on Sun, 04 Jul, 2027 at 07:30 am to Sun, 04 Jul, 2027 at 07:30 am at Badharghat, Badharghat.,Agartala, India . Who is organizing Independence day ? Independence day is organized by Pre School Little Millennium Agartala Badharghat . Who is this event for? Is it right for me? Independence day is ideal for music lovers, fans of all genres, and anyone who wants to celebrate the power of music - from intimate gigs and live sessions to festivals and cultural performances . Whether you're a first-time attendee or a longtime enthusiast in Agartala, this event is thoughtfully curated to deliver a standout experience worth every moment. If Independence day sounds like your kind of event, don't wait - spots fill up fast. Advertisement Event Tags dance music performances festivals parties Nearby Hotels Badharghat, Badharghat.,Agartala, India Add to Curated List Report event Get updates and reminders I'm Interested Ask AI if this event suits you ChatGPT Google AI Host Details Pre School Little Millennium Agartala Badharghat Follow Message Are you the host? Claim Event Explore more in Agartala Kids Events In Agartala Dance Events In Agartala Music Events In Agartala Performances Events In Agartala Festivals Events In Agartala View all in Agartala Advertisement Independence day Sun, 4 Jul • 7:30AM I'm Interested I'm Interested"
+    },
+    {
+      "id": "cand_764c40d9e006",
+      "title": "Sec. 550.10 MN Statutes",
+      "url": "https://www.revisor.mn.gov/statutes/cite/550.10",
+      "domain": "revisor.mn.gov",
+      "tier": "other-web",
+      "origin": "bing:events",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "Sec. 550.10 MN Statutes Minnesota Legislature Advanced Search Search Legislature Search Office of the Revisor of Statutes Office of the Revisor of Statutes 2026 Minnesota Statutes CIVIL PROCEDURE Chapter 550 Section 550.10 550.09 550.11 2026 Minnesota Statutes Authenticate PDF Resources Search Minnesota Statutes About Minnesota Statutes 2026 Statutes New, Amended or Repealed 2026 Table of Chapters 2026 Statutes Topics (Index) Chapter 550 Table of Sections Full Chapter Text Version List Section 550.10 Version List 550.10 PROPERTY LEVIED ON, LIEN. All property, real and personal, including rights and shares in the stock of corporations, money, book accounts, credits, negotiable instruments, and other evidences of indebtedness, may be levied upon and sold on execution. Until a levy, property not subject to the lien of the judgment is not affected by the execution. History: ( 9425 ) RL s 4296 Official Publication of the State of Minnesota Revisor of Statutes"
+    },
+    {
+      "id": "cand_00b9a6796ec3",
+      "title": "Ch. 550 MN Statutes",
+      "url": "https://www.revisor.mn.gov/statutes/cite/550",
+      "domain": "revisor.mn.gov",
+      "tier": "other-web",
+      "origin": "bing:events",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "Ch. 550 MN Statutes Minnesota Legislature Advanced Search Search Legislature Search Office of the Revisor of Statutes Office of the Revisor of Statutes 2026 Minnesota Statutes CIVIL PROCEDURE Chapter 550 2026 Minnesota Statutes Authenticate PDF Resources Search Minnesota Statutes About Minnesota Statutes 2026 Statutes New, Amended or Repealed 2026 Table of Chapters 2026 Statutes Topics (Index) Chapter 550 Table of Sections Full Chapter Text Version List CHAPTER 550. EXECUTIONS, REDEMPTION, EXEMPTIONS Table of Sections Section Headnote 550.01 ENFORCEMENT OF JUDGMENT. 550.011 JUDGMENT DEBTOR DISCLOSURE. 550.02 JUDGMENTS; METHODS OF ENFORCEMENT. 550.03 KINDS OF EXECUTION. 550.04 EXECUTION, HOW ISSUED; CONTENTS. 550.041 MS 1988 [Repealed, 1990 c 606 art 3 s 39 ] 550.05 MS 1988 [Repealed, 1990 c 606 art 3 s 39 ] 550.051 TERM OF WRIT OF EXECUTION; INVENTORY; SATISFACTION. 550.06 EXECUTION AFTER DEATH. 550.07 ISSUANCE OF EXECUTION. 550.08 EXECUTION AGAINST PROPERTY, HOW EXECUTED. 550.09 LEVY ON MONEY. 550.10 PROPERTY LEVIED ON, LIEN. 550.11 LEVY ON PROPERTY SUBJECT TO JUDGMENT LIEN; RELEASE. 550.12 LEVY ON PERSONALTY. 550.13 LEVY ON BULKY ARTICLES. 550.135 SHERIFF'S LEVY ON OTHER PERSONAL PROPERTY, MONEY, OR INDEBTEDNESS. 550.136 SHERIFF'S LEVY OF EARNINGS. 550.14 MS 1988 [Repealed, 1990 c 606 art 3 s 39 ] 550.141 MS 1988 [Repealed, 1990 c 606 art 3 s 39 ] 550.142 PUBLIC EMPLOYEES; WAGES, EXECUTION LEVY. 550.143 LEVY ON FUNDS AT A FINANCIAL INSTITUTION. 550.15 CERTIFICATE TO BE FURNISHED OFFICER. 550.16 LEVY ON PLEDGED OR MORTGAGED CHATTELS. 550.17 LEVY ON GROWING CROPS. 550.175 EXECUTION ON REAL PROPERTY THAT INCLUDES HOMESTEAD. 550.18 NOTICE OF SALE. 550.19 SERVICE ON JUDGMENT DEBTOR. 550.20 SALE, WHEN AND HOW. 550.205 MS 1986 [Repealed, 1986 c 398 art 2 s 4 ] 550.206 REPORT OF SALE OF HOMESTEAD ON EXECUTION; CONFIRMATION; RESALE. 550.21 SALE OF CORPORATE STOCK. 550.22 CERTIFICATE OF SALE OF REAL PROPERTY. 550.23 INTEREST OF PURCHASER SUBJECT TO ATTACHMENT OR JUDGMENT. 550.24 REDEMPTION OF REAL PROPERTY. 550.25 MS 1998 [Repealed, 2000 c 320 s 9 ] 550.26 REDEMPTION, HOW MADE. 550.27 CERTIFICATE OF REDEMPTION; EFFECT OF REDEMPTION. 550.28 SALE IRREGULAR OR JUDGMENT REVERSED. 550.29 REDEMPTION PENDING ACTION TO SET ASIDE EXECUTION SALE. 550.30 CREDITOR MAY REDEEM IN CERTAIN CASES. 550.31 CREDITOR TO RECORD ORDER WITH COUNTY RECORDER. 550.32 RECORDING TO DETERMINE PRIORITY. 550.33 CREDITOR MAY REDEEM WHEN. 550.34 DISTRICT COURT TO DETERMINE AMOUNT. 550.35 REDEMPTION. 550.36 STAY OF EXECUTION ON MONEY JUDGMENT. 550.365 MEDIATION NOTICE AND REQUIREMENTS FOR AGRICULTURAL PROPERTY. 550.366 JUDGMENTS ON DEBTS RELATED TO AGRICULTURAL PROPERTY. 550.37 PROPERTY EXEMPT. 550.371 EXEMPTIONS IN JOINT BANKRUPTCY. 550.38 VETERAN'S PENSION, BONUS, OR COMPENSATION. 550.39 EXEMPTION OF INSURANCE POLICIES. 550.40 [Renumbered 354.231 ] 550.41 LEVY ON PROPERTY IN EXCESS OF EXEMPTION. 550.42 WAIVER OF AGRICULTURAL DEBTOR'S RIGHTS. Official Publication of the State of Minnesota Revisor of Statutes"
+    },
+    {
+      "id": "cand_2b232fa40995",
+      "title": "Minnesota Statutes Section 550.10 (2025) - Justia Law",
+      "url": "https://law.justia.com/codes/minnesota/chapters-540-552/chapter-550/section-550-10/",
+      "domain": "law.justia.com",
+      "tier": "other-web",
+      "origin": "bing:events",
+      "published": null,
+      "fetch_status": 403,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "550.10 PROPERTY LEVIED ON, LIEN. All property, real and personal, including rights and shares in the stock of corporations, …"
+    },
+    {
+      "id": "cand_567ea52878b0",
+      "title": "Minnesota Statutes Civil Procedure (Ch. 540-552) § 550.10 | FindLaw",
+      "url": "https://codes.findlaw.com/mn/civil-procedure-ch-540-552/mn-st-sect-550-10/",
+      "domain": "codes.findlaw.com",
+      "tier": "other-web",
+      "origin": "bing:events",
+      "published": null,
+      "fetch_status": 403,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "Minnesota Statutes Civil Procedure (Ch. 540-552) Section 550.10. Read the code on FindLaw"
+    },
+    {
+      "id": "cand_be7fce2ae79c",
+      "title": "Minnesota Statutes Chapter 550 (2025) - Justia Law",
+      "url": "https://law.justia.com/codes/minnesota/chapters-540-552/chapter-550/",
+      "domain": "law.justia.com",
+      "tier": "other-web",
+      "origin": "bing:events",
+      "published": null,
+      "fetch_status": 403,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "Section 550.051 — Term Of Writ Of Execution; Inventory; Satisfaction. Section 550.06 — Execution After Death. Section 550.07 — …"
+    },
+    {
+      "id": "cand_4661f216cc6a",
+      "title": "Minnesota Statutes 550.10 – Property Levied On, Lien - LawServer",
+      "url": "https://www.lawserver.com/law/state/minnesota/mn-statutes/minnesota_statutes_550-10",
+      "domain": "lawserver.com",
+      "tier": "other-web",
+      "origin": "bing:events",
+      "published": null,
+      "fetch_status": 307,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "Terms Used In Minnesota Statutes 550.10 Lien: A claim against real or personal property in satisfaction of a debt."
+    },
+    {
+      "id": "cand_a5aed6f59143",
+      "title": "Minnesota Statutes > Chapter 550 – Executions, Redemption, …",
+      "url": "https://www.lawserver.com/law/state/minnesota/mn-statutes/minnesota_statutes_chapter_550",
+      "domain": "lawserver.com",
+      "tier": "other-web",
+      "origin": "bing:events",
+      "published": null,
+      "fetch_status": 307,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "Advice and consent: Under the Constitution, presidential nominations for executive and judicial posts take effect only when confirmed …"
+    },
+    {
+      "id": "cand_b6c0fca5ae69",
+      "title": "Minnesota Statutes 2026, Section 550 - MN Revisor's Office",
+      "url": "https://www.revisor.mn.gov/statutes/cite/550.10/pdf",
+      "domain": "revisor.mn.gov",
+      "tier": "other-web",
+      "origin": "bing:events",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "%PDF-1.4 % 10 0 obj < > stream xڽYYo E\u0010~_1\u000f\u0000zH8mzm\u0014\u0010\"r r#ntW{8\u0014!f7UU_]m٭~n O׳Yᢓ \u0016g{|);nj\u0006s\u0001\u0005VfH)o$S\u00136z/V?&Q P\"N\u00160PM\u001bp\u0001.> fHk4muK\u000f\u0016j}%\b3+P1T֍Kex\u0004\u0011mB-af\u0018\u0007g < \u0005t.Av)!$]\u000faBepN\u0007' ,>.\"}=H?E@ %T\u0014\u0005m16,kL,\u0015JE C\u0005Ǔ @= vr:9|8Eq\"[]p wt,to2a\u000e\u0005B; ９]uI-~U endstream endobj 11 0 obj 1681 endobj 4 0 obj < > endobj 18 0 obj < > endobj 39 0 obj < > stream x]j0\u0010z PH\u000fe/\u0001c\b)9}\u0000[ZZ6sW֘\u0014*C;v>`Q\u0013M* \u000eh vP\u0015ͼ팶7t $םWկu?v`EÓf{\u001bwv7_qu\u0019 \\Zey{^ *pҿH\\zA Vdks&V\bwJ^ > /FontDescriptor 41 0 R /W [ 0[777.83203125]3[250.0]15[250.0]17[250.0]19[500.0 500]24[500.0]29[333.0078125]39[722.16796875 666.992]43[777.83203125 389.16]47[666.9921875]49[722.16796875 777.832 610.84]53[722.16796875]55[666.9921875]57[722.16796875]60[722.16796875]76[277.83203125]82[500.0]85[443.84765625 389.16 333.008]92[500.0]3033[0.0] ] /CIDToGIDMap /Identity /BaseFont/GFEDCB+TimesNewRomanPS-BoldMT >> endobj 41 0 obj < > endobj 42 0 obj < > stream x\u0013`haY0 w\u0000\u0002 endstream endobj 44 0 obj 28 endobj 43 0 obj < > stream xܽ MU?.{Ϝ9srϜ3\u00170\u0018\u0019k4.IBe0. &[zU^!qI$ iH\"I$$IJBI7YƌOٷg=k\u0010J\bq\u0011 DqZNI\b\u0010. V\bN-zg>\u0000mnl\u000eB X6b\u0012NL\u0000 \u0003Si L,* 8\u0005ce\bQm\u001bπDHܚQ\u0003Y>\b\u0005\u000f\u001b4tDlc\b9\u001a mA\u0003?m ƔxJ\u0014l\u0011) 1b\u0012BhCߓ֛|KK8o\u0019\u0004\u0017\b֝`Ra}(\u0005%9`~Yݍ⅄Olө\u000f!I o7YB,\u0016 w؀]\u0005 M4h?hX\u0011m \b_p\u0004ʛz뱀\u0013p|a\u0003Jr_.\u0011DԽF\b\u001bĊ #!7P\u0018C8B~ \u0007l>bp%4; o؏\u0012ʝI8\u000f!߆ |> \u0013x\u0005!A\u001aMT\"\u0010.%\u0003q8Mz 3' ?S ''!?KC\\WnL$Ti|=;(C\u0002tW|O\u0004w)wA~r7*'L < GG!?ٲPs\b,\u0002ꍄOg\bUV+ \u0015lnpXP[M'fjA\u0001lC~ / Ͷ\u000ew%̶v\u0002_N\u0001-俳}\u000fss\u0006e\u0013]$\\#fB-6ȿ}\u0003o\b*t;Cw\u0013GA^\u0000^\u0006KQh@\u001ad7^| \u001ao\u0012nl3>\u0001q\u0018w\u0012j\u0005\u0013/ Wv\u0001\u0006 u? 0䈂|#\u001a\u0018G\u0011\u0007:\u0006B~1 &IKr3 aW%:qZ$@H+\u000fd\u0000)6ZAHmҀ4\"MHkҞ%Ed$ZA\\I44Ҕt nd\u0010\u0019Um?%\u000e\u0012C\u00124# I\u0017ҝ &s\u0012 \u000fcX~ RHڐ[HWr\u0007e`H I$4'7vғ %c2Gc;\u0011! A 8 \u0014qa+\u0010 G4\u0012y\u001bN=\u0007\u0010\u000f\u0002c'\u0011\"C ]K}8=\u0014\u0016RX6kͺM \u0012\u000fI < ]x^ 3bo{1^!IR$eI-.Ri^! O?+!J* \u0010e \u0013,- xuYV5Zh eha]d]elc=j68C!!͉ -ՠUXg\u0016\"ǆ8knTۆ\u0013C\u0019l նm}\u0015\u0002\u001b uX\u0007|I ,K虠tF)'r)O\u0004eX\u0012^rL7S՞%U|agmC\b?` mC}$lY?Κ\u0013ӯsq\bx/L! V\u0018 dPz',(}M (&TP& \u000fʔLre n4n,S={McMkEִZYWlg\\=5ӎb{nmC^p[o8خf Wn\u0007{\u0004I$)o2彦 N 7A bA\u0010%\u0013#d:)% RRF&&\u0007\u0011r%? UJa\u0012ؠgާެH7o _SPf˜j A Ӕ=L#(|ĔkMy,(\u001b>dJӂ } (o0w {Ѡ1G G65塚иf7.b+\u0017^6\\ɸlb@5Oݡv>\u0017\u00105Y]\u0007=yp!T2, K \u00186x F0f޶٠hzێ\u0007РŬ[VenPvLYl4̭fmZjJJn5w֦\\ ׻cm ʮLiZ{Wu]oϨYKwp\u000fX\u0004ȔAaJSnf黛6ԪGwMi f-4i\u0002\u000f\u0015,4A샽v\u0007eN5} \u000e\u001aj>{l> < \u0014}͚/4[WF\u0005e͔9qi!E%\u0011D\u0003j\u0005d\u0006F -\u0006zY ]5u\u001a^Wl_O\u0006=xh\u000fU < \u0017\u0003W^r+5WC!Wl1r1zSkR>iOW[r ґjt $\\\u0015H\\µX\\u6\u000fŕƖk qu-\u001b\u001aZ\u000e5\b[H e \u0015K4f\\ڜi\u000fZHb:N鴔.K 7B,1zVv G z\u0010%\u001b\u0010'C\u000er kY\u0017֓gC(6Md \u0012z\"6a$6dbaf(;ɾe?sUnx\u0006y n \"Xx&y;ޙw} ^ |\u0012g\u0005| _\u000e\u0006wX>/*on~ 'Y~WJdHR 4g ^n9`jASM\u000ez}buSS#^^GM>7:f/S^_^'L4:i)SӨ\u0019SMΚz}cwWf3GS~6\u0005SJSAT\u0012KAT\u0016KB/U AT%j ꥪATK ڂzZP/U\u000f\u001aATKu\u0004RCzΠ^jXP/5 < \u001a!R#z^;zjTP?5:\u001a#ZO jƙZƛZ&%cy=vv^S;]]WW-Sڦ^i^~ԫW]StSz^\u0019^QLS\u0006^Y^ MMn@\u001azzz56[/ԯ ^SSf~\u0001S\u001bJ\u0014h\u0016i:f>\u0018!ZCD\u0003\u0010O$Sਇ+Ed9/\u000e\u0017\u0013[s\"`` 4\u0002?G[N \u0018'ZH3\u000f\u0013^u\u0006C3\u000frf \u0000q 'UzI\u000eW]Ӫ gU; 6j 2sOh0 f h}?ﱪǫE}OT˪U=[uo.WD=\u001b8b@h\u000e\u001bA%KÌ'̸89,sv ZO ?ş\u0017%_M6? Og_K\u0015?Ϳȵ:rT\u000erk&A,w{ȽBH \"\u000fGcqxy g!a4̅1$g,^P|1_ro[v{\u0001~ ~k ˷ȷ\u0002 < @ ,\u000fGw/+PdQ,owȻ^a|\\>)?˕ S\u0014%D1 \u0012ɽJ2TVDO\u0019h+$M4͡kn-VhIZekZSZku:k] Z/P+҆\u001b\u000f\u00187 5\u0019yӈ/\u001a+ƫƻƇG'%e\u0015Um\u0010G#Q(r;\u0014g g3)ֆ\u0007Q˖,}_ͦ\u001aM\u0000\u0014։6yukdSL\u001b\u0007'] < 2'ڼ o| ?˟5\u0006;=\u0001?\u0017Po_}\u0007\u0016\u0006\u0016/wr V_khM\u001bVZ[vv]+j\u0003a\u0004!\u0011c1˘k,@\\f0V\u0019kNc8` ?ge+u: pG_\u0000g3љ;9\u001b8o\u0000́7.D\u00107oTw %$ip u\u0004 \u0006[-\u0006l|\u0014Ǒ0\u000fD& |\u0006Eĳ/\u0003,|\u0001 < \u0016\u0005%ײ*!EВI\bYm6?\u0001Ν\u0002gpd YNV\u0011 l\u0002&lS\"n\u0010϶ ^!0~\u00134T \u0003\u0017\u0011OR7 H f!\u0013#\u0017#0o\u0005l\u0003Q\u0017QN ~\u000e\u0011\u0019=>ރ Ͻ\u000f]&U#N@|\u0000q\"⃈\u000f!]-w\u0002'\u0010\u0014h>0Č?\u0006\u0010m'!f\u001a'/畄:/ {9\u0006b\u0017W\u0019 \u0003\u000f)o\u001a (fe) \\_\u0014 x\u0018S\u001a$\u0002n7E=e{Y?r\u0005;mqH A\bD$: Ƴ\u0015J\u001a5w\u0010 i \\\u0007i\u001a $!C!\u0015\"uH +˯?p \u0002\"!9r\u0002rgFm\u0005V\\'\u0007~GO\u001a\u0004O Ɇ&t0\u0012eH\u0012ƥ` Oo\u001bW# |'9\u0000\u0016\u001am`ɱj['xߠu C| Y\u0015kid4+\u0003`׽@\u0005k\u0007OT*Po{\u0007ps=UBvsücGs_\u0004b_'1+5J0\u0005]h\u0006GZEe\u0007V\u0011e)!\u00041_\u00170\u0016B>~Vψ5x#\u0018\u0019IFb\u001aF7\u0018uta72\u0006F6n0\u001a\u00199F3\u0018MfFhn0Z\u001aF\u001b&\u000eaݡG3r\u0013I/\u0018̰\u001baF\u0011aD\u001a.#pJA jpC2dC1,jX\u0010fhn\u0018\b5F\u0011#֝օ\u0000 \">FU[ MWO ߯O '\u000f\u000f'\u000fS4}>CBZ_??/Wl}@_??/ \u0012}J/gG 9\u001aTߢ\u0006uf}\u0003}_X? ?ՏS9}^Mߨoҷ7\u000e }[ߣ\u000f \u0007O#\u0017 K~Z?տֿ+u\u00111?@`7$)8P\u0017Z\u0014\u0014~`\u0015\u0003`\u0018\b k:y FΗ fX[d;y\u001b < ;i%{\u0007\u0001 Q5_/W0\u0006H~\" Q*TVj:P\u001aF#F\u0018\u001aG\u0013h\"dJkt\u0016-s|.b.rUt ]K OIߢow=>\u0007A ~F?X֦}Y\u001bZ\b"
+    },
+    {
+      "id": "cand_99c3144600ec",
+      "title": "How to migrate queries from Power Query in the desktop (Power BI …",
+      "url": "https://learn.microsoft.com/en-us/power-query/dataflows/how-to-migrate-queries-from-power-query-desktop-to-dataflows",
+      "domain": "learn.microsoft.com",
+      "tier": "other-web",
+      "origin": "bing:concert",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://learn.microsoft.com/en-us/media/open-graph-image.png",
+      "text_excerpt": "How to migrate queries from Power Query in the desktop (Power BI and Excel) to dataflows - Power Query | Microsoft Learn Skip to main content Skip to Ask Learn chat experience This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support. Download Microsoft Edge More info about Internet Explorer and Microsoft Edge Documentation index: https://learn.microsoft.com/llms.txt Table of contents Exit editor mode Ask Learn Ask Learn Reading mode Table of contents Read in English Add Add to Plans Edit Copy Markdown Print Note Access to this page requires authorization. You can try signing in or changing directories . Access to this page requires authorization. You can try changing directories . How to migrate queries from Power Query in the desktop (Power BI and Excel) to dataflows Feedback Summarize this article for me Tip Power BI Dataflow Gen1 is now in a legacy state and won't receive new feature investment. For Premium customers with Fabric access, Dataflow Gen2 is the recommended path, offering improvements in performance, scale, reliability, functionality, and built-in AI. Pro/PPU customers can continue to use Gen1 as Gen2 guidance for these scenarios is evolving. See Upgrade from Dataflow Gen1 to Dataflow Gen2 for upgrade guidance. If you already have queries in Power Query, either in Power BI Desktop or in Excel, you might want to migrate the queries into dataflows. The migration process is simple and straightforward. In this article, you'll learn the steps to do so. To learn how to create a dataflow in Microsoft Power Platform, go to Create and use dataflows in Power Platform . To learn how to create a dataflow in Power BI, go to Creating and using dataflows in Power BI . Migrating the queries from the desktop To migrate queries from Power Query in the desktop tools: Open Power Query Editor: In Power BI Desktop on the Home tab, select Transform data . In Excel on the Data tab, select Get Data > Launch Power Query Editor . Copy the queries: If you've organized your queries into folders (called groups in Power Query): In the Queries pane, select Ctrl as you select the folders you want to migrate to the dataflow. Select Ctrl +C. If you don't have folders: In the Queries pane, select Ctrl as you select the queries you want to migrate. Select Ctrl +C. Paste the copied queries into a dataflow: Create a dataflow, if you don't have one already. Open the dataflow in Power Query Editor, and in the Queries pane, select Ctrl +V to paste the copied folders or queries. The image below shows an example of successfully copied folders. Connect the on-premises data gateway. If your data source is an on-premises source, you need to perform an extra step. Examples of on-premises sources can be Excel files in a shared folder in a local domain, or a SQL Server database hosted in an on-premises server. A dataflow, as a cloud-based service, requires the on-premises data gateway to connect to the on-premises data source. You need to install and configure the gateway for that source system, and then add the data source for it . After you've completed these steps, you can select the on-premises data gateway when you create the table in the dataflow. The gateway isn't needed for data sources residing in the cloud, such as an Azure SQL database. Configure the connection to the data source by selecting Configure connection and entering credentials or anything else you need to connect"
+    },
+    {
+      "id": "cand_72f1bd5f5f4b",
+      "title": "Migrate from Dataflow Gen1 to Dataflow Gen2 - Microsoft Fabric",
+      "url": "https://learn.microsoft.com/en-us/fabric/data-factory/dataflow-gen2-migrate-from-dataflow-gen1",
+      "domain": "learn.microsoft.com",
+      "tier": "other-web",
+      "origin": "bing:concert",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://learn.microsoft.com/en-us/media/open-graph-image.png",
+      "text_excerpt": "Migrate from Dataflow Gen1 to Dataflow Gen2 - Microsoft Fabric | Microsoft Learn Skip to main content Skip to Ask Learn chat experience This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support. Download Microsoft Edge More info about Internet Explorer and Microsoft Edge Documentation index: https://learn.microsoft.com/llms.txt Table of contents Exit editor mode Ask Learn Ask Learn Reading mode Table of contents Read in English Add Add to Plans Edit Copy Markdown Print Note Access to this page requires authorization. You can try signing in or changing directories . Access to this page requires authorization. You can try changing directories . Migrate from Dataflow Gen1 to Dataflow Gen2 Feedback Summarize this article for me This article targets Power BI dataflow creators. It provides them with guidance and rationale to help migrate their dataflows to Dataflow Gen2 in Data Factory for Microsoft Fabric. Note Power BI Dataflow Gen1 is now in a legacy state and doesn't receive new feature investment. For Premium customers with Fabric access, Dataflow Gen2 is the recommended path, offering improvements in performance, scale, reliability, functionality, and built-in AI. Pro and PPU customers can continue to use Gen1 as Gen2 guidance for these scenarios is evolving. Background Microsoft Fabric has evolved into an integrated platform for both self-service and IT-managed enterprise data. With exponential growth in data volumes and complexity, Fabric customers demand that their enterprise solutions scale, are secure, easy to manage, and accessible to all users across the largest of organizations. In recent years, Microsoft has taken great strides to deliver scalable cloud capabilities to Fabric capacity . To that end, Data Factory in Fabric instantly empowers a large ecosystem of data integration developers and data integration solutions that have been built up over decades. It applies the full set of features and capabilities that go far beyond comparable functionality available in previous generations. Naturally, customers are now asking whether there's an opportunity to consolidate their data integration solutions by hosting them within Fabric. They often ask questions like: Do the dataflow functionalities we depend on work in Dataflow Gen2? What capabilities are available only in Dataflow Gen2? How do we migrate existing dataflows to Dataflow Gen2? What's Microsoft's roadmap for enterprise data ingestion? Answers to many of these questions are described in this article. Convergence of self-service and enterprise data integration The consolidation of items in Fabric simplifies discovery, collaboration, and management by colocating resources. It allows central IT teams to more easily adopt and integrate popular self-service items. At the same time, it allows operationalizing mission-critical data movement and transformation services aligned with corporate standards, including data lineage and monitoring. To support the collaborative and scalable needs of creators, Dataflow Gen2 in Fabric introduces fast copy , which enables efficient ingestion of large data volumes by using Fabric's backend infrastructure to store and process intermediate data during transformation. It can handle terabytes of data seamlessly. Dataflow creators can specify data destinations for their transformed data, such as a Fabric lakehouse, warehouse, eventhouse, or Azure SQL Database, fa"
+    },
+    {
+      "id": "cand_fbe7a23097ff",
+      "title": "Upgrade Power BI Dataflows Gen1 to Fabric Dataflows Gen2 with the ...",
+      "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/upgrade-power-bi-dataflows-gen1-to-fabric-dataflows-gen2-with-the-upgrade-wizard/5360422",
+      "domain": "community.fabric.microsoft.com",
+      "tier": "other-web",
+      "origin": "bing:concert",
+      "published": null,
+      "fetch_status": 403,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "24 Aug, 2026 · Review the prerequisites, assessment guidance, and complete workflow in Upgrade Dataflow Gen1 to Dataflow Gen2 … Read more"
+    },
+    {
+      "id": "cand_ccbff7fc654a",
+      "title": "Migrating Queries From Power BI Desktop to Dataflows | phData",
+      "url": "https://www.phdata.io/blog/migrating-queries-from-power-bi-desktop-to-dataflows/",
+      "domain": "phdata.io",
+      "tier": "other-web",
+      "origin": "bing:concert",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://i0.wp.com/www.phdata.io/wp-content/uploads/2024/06/article-featured-image-4.jpg",
+      "text_excerpt": "Migrating Queries From Power BI Desktop to Dataflows | phData Skip to content phData Forge Talk to us Last updated: June 11, 2024 Migrating Queries From Power BI Desktop to Dataflows By Vivek Reddy Kariveda As everyone knows, Power BI is one of the best tools in the data analytics market for creating and sharing reports using the Power BI service. In this blog, we will explore all the easy ways to migrate queries to dataflows, which allows you to remove queries from the Power BI report and make them available to consume multiple times into multiple semantic models from the same source. We will also explain the backend process of establishing gateway connections and its advantages, which help in reporting effectively through Power BI. But before that, we need to know about Dataflows. What are Power BI dataflows? To learn about dataflows, first, we need to know what transformation engine is used in Power BI. Power Query is a transformation engine in Power BI. Dataflows use Power Query to transform data online and store it independently. Generally, the data in a dataflow is stored in Azure Data Lake Storage Gen2 and Dataverse. Dataflows can only be created in Power BI Service (Cloud only). They cannot be created in Power BI Desktop, but they can be used by Power BI Desktop to query data. Dataflows aren’t just for Power BI; they can also be created in Power Apps and many other tools. An Overview of Data Flows: Why is Power BI Query Migration Important? Users can edit single Power BI files one at a time, but what if the same user needs to work on multiple Power BI semantic models/ Power BI Reports at the same time? To resolve this, we will use dataflows to remove the power query code from the Power BI report and make it available in multiple other Power BI reports from the same source. How to Migrate Queries to Dataflows Open/Create a Power BI file in Power BI Desktop: Users must open/create a Power BI file in Power BI Desktop. After importing the required data to migrate into the file, select Home in the ribbon & click on Transform Data. Copy the queries from the Power BI file: The user should open the Power BI file and go to Power Query. Then, the user should select and right-click on the required table/query and click on the Copy option. To copy multiple tables/queries, we must create folders and group the queries, which is a best practice. Users can group the required tables/queries and Parameters in Power Query on the Power BI Desktop and then bulk copy them at a time, which can help tables stay organized and save the report. Creating a dataflow in a Workspace in Power BI service. Users need to open the Power BI service and create a dataflow in the required workspace, Which can be done by selecting the New option in the top left corner. Dataflows use Power Query to perform data transformations, which run online and store data independently. Dataflows are not just for Power BI; it can also be created in Power Apps and many other tools. Prerequisite: Dataflows and Workspace should be created in the Power BI service. Adding queries in dataflows: There are two approaches to adding the queries in dataflows in the Power BI service. Approach number 1: Open the Power BI file and go to Power Query (click on Transform data ). Create a folder with multiple tables, just like the above step. Then, Go to a dataflow in the Power BI service and select Add new Tables to define them. Then select Blank query on the following screen, click Next, and then d"
+    },
+    {
+      "id": "cand_4ac5412d1218",
+      "title": "Migrate From Power BI Desktop to Fabric Dataflows Gen2 in Seconds!",
+      "url": "https://pragmaticworks.com/blog/migrate-from-power-bi-desktop-to-fabric-dataflows-gen2-in-seconds",
+      "domain": "pragmaticworks.com",
+      "tier": "other-web",
+      "origin": "bing:concert",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://pragmaticworks.com/hubfs/maxresdefault-Jul-15-2025-12-23-50-9804-PM.webp",
+      "text_excerpt": "Migrate From Power BI Desktop to Fabric Dataflows Gen2 in Seconds! Skip to content Start with the FREE community plan and get your lifetime access to 50+ courses. Get Instant Access Now! Need help? Talk to an expert: (904) 638-5743 Power BI, Power BI User Groups, Power BI Quick Tips, Power BI Updates Migrate From Power BI Desktop to Fabric Dataflows Gen2 in Seconds! Austin Libal Apr 18, 2026 In this video, Austin Libal from Pragmatic Works demonstrates how to seamlessly migrate Power BI Desktop queries into Microsoft Fabric Dataflows Gen2. This process is designed to simplify the transition for users and teams moving toward Microsoft Fabric, an all-in-one analytics platform that supports data engineering, data science, and business intelligence workflows. What is Microsoft Fabric? Microsoft Fabric is a comprehensive analytics solution that integrates data ingestion, transformation, and orchestration. It allows users to connect to various data sources, perform transformations, and load data into destinations like Fabric Lakehouses or Warehouses—all within the Power BI service. Why Migrate to Dataflows Gen2? Organizations are increasingly adopting Fabric, but many users are hesitant due to perceived complexity. Austin reassures viewers that the migration process is straightforward, especially for those already familiar with Power BI’s Power Query Editor. Step-by-Step Migration Process Open your Power BI Desktop report and navigate to the Power Query Editor. Identify the queries you want to migrate. These may include multiple applied steps and transformations. Right-click on a query and select Copy . In the Power BI Service, switch to the Data Factory persona and create a new Dataflow Gen2 . Paste the copied query directly into the Dataflow Gen2 interface using Ctrl + V . Authenticate your data source when prompted to ensure proper connectivity. Repeat the process for additional queries, or multi-select and copy all queries at once for batch migration. Benefits of This Approach Time-saving: No need to manually recreate transformations. Familiar interface: Dataflow Gen2 uses the same Power Query language and UI as Power BI Desktop. Scalability: Easily load transformed data into Fabric Lakehouses for broader organizational use. Minimal learning curve: Users can leverage existing Power BI skills to work within Fabric. Final Thoughts Austin emphasizes that this migration method is ideal for teams looking to modernize their analytics stack without starting from scratch. As long as users can copy and paste and authenticate their data sources, they can quickly transition to Fabric’s powerful dataflows. For those interested in diving deeper, Pragmatic Works offers additional learning content and a 4-day Fabric Bootcamp to help users go from zero to hero in Microsoft Fabric. Don't forget to check out the Pragmatic Works' on-demand learning platform for more insightful content and training sessions on Powert BI and other Microsoft applications. Be sure to subscribe to the Pragmatic Works YouTube channel to stay up-to-date on the latest tips and tricks. Sign-up now and get instant access Get Free Community Plan ABOUT THE AUTHOR Austin Libal Austin is a Jacksonville native who graduated from The Baptist College of Florida in 2012. He previously worked as a manager in the retail service industry. He enjoys spending time with his wife and two kids. His primary focus at Pragmatic Works is on Azure Synapse Analytics and teaching the best practices for dat"
+    },
+    {
+      "id": "cand_f8192190fe02",
+      "title": "How to move from Dataflow Gen1 to Dataflow Gen2 | Hopton Analytics",
+      "url": "https://www.hoptonanalytics.com/blog/how-do-you-move-from-dataflow-gen1-to-dataflow-gen2",
+      "domain": "hoptonanalytics.com",
+      "tier": "other-web",
+      "origin": "bing:concert",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://cdn.sanity.io/images/pfheg7pv/production/f33d94e493ddc6865472b7fc08a154334c6e8629-1400x866.jpg?rect=367,260,667,350&w=1200&h=630",
+      "text_excerpt": "How to move from Dataflow Gen1 to Dataflow Gen2 | Hopton Ask Lens Home / Insights Microsoft Fabric Power BI How do you move from Dataflow Gen1 to Dataflow Gen2? The two upgrade routes, what does not come across, and what to check first Kiran Sahiba Analytics Solutions Consultant November 2026 · 7 min read Microsoft has marked Power BI dataflows (Gen1) as legacy and says no new features are planned. Moving to Dataflow Gen2 is now a few clicks, but what does not come across, and what it does to your capacity, still needs planning. Here is how we approach it. If your Power BI estate is more than a couple of years old, it probably has Power BI dataflows doing quiet, important work: cleaning customer lists, shaping Business Central extracts, feeding several semantic models from one place. Those are now called Dataflow Gen1, and Microsoft has made its direction clear. Gen1 is marked as legacy in the product and no new features are planned for it. Dataflow Gen2, the Fabric version, is where everything new is going. There is no need to panic. Microsoft has not published a retirement date for Gen1, and your existing dataflows keep running. But the upgrade tools are now mature, and it is far cheaper to move on your own timetable than on Microsoft's. What does Dataflow Gen2 give you? The authoring is the same Power Query you already know. The differences are around it: Data destinations. Gen2 can write its output to a lakehouse, warehouse, Fabric SQL database and other destinations, including SharePoint files and PostgreSQL, rather than only to dataflow storage. Better monitoring. Refreshes appear in the Monitoring hub with a much improved refresh history. Source control. Gen2 dataflows support CI/CD and Git integration. Since April 2026, new Gen2 dataflows are always created with that support. Performance options such as fast copy and the newer evaluation engine, which can cut refresh times on larger loads. Pipelines. Gen2 dataflows plug into Fabric pipelines, so a dataflow can be one step in a wider load. What are the two ways to upgrade? 1 Save as Dataflow Gen2. This is generally available. Open a Gen1 dataflow and save it as a new Dataflow Gen2 (CI/CD). You get a copy to review and test, and the original stays in place. The catch is that it is a new item, so anything consuming the old dataflow must be repointed. 2 The upgrade wizard. Microsoft has added a guided upgrade that assesses each Gen1 dataflow first, marking it as ready, needing attention or unavailable, and then upgrades it in place. The upgraded item keeps its ID, schedule, queries and connections, and replaces the original. That makes it the better route where many reports depend on a dataflow. Check its current status in your tenant before relying on it, as it started in preview. What does not come across? Some Gen1 capabilities have no equivalent in Gen2 and are not copied, including CDM folders, bring-your-own-lake storage, the enhanced compute engine and DirectQuery to the dataflow. If any of your dataflows rely on those, they need redesigning rather than upgrading. A common example is a dataflow written to your own Azure Data Lake storage for other tools to read. In Gen2, the natural replacement is writing to a lakehouse in OneLake. Do you need Fabric capacity? Yes. Dataflow Gen2 runs on Fabric capacity. Microsoft has said it will share guidance as new Gen2 paths for Pro and Premium Per User scenarios become available, but today a Pro-only workspace cannot host a Gen2 dataflow"
+    },
+    {
+      "id": "cand_c19ca7768601",
+      "title": "Connecting to a REST API in Dataflow Gen2: Paginating Responses ...",
+      "url": "https://www.wickedsmartdata.com/articles/connecting-to-a-rest-api-in-dataflow-gen2-paginating-responses-applying-power-query-transformations-and-writing-results-to-a-fabric-lakehouse-delta-table",
+      "domain": "ickedsmartdata.com",
+      "tier": "other-web",
+      "origin": "bing:concert",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://pmrrohjtojbxbaksight.supabase.co/storage/v1/object/public/og-images/connecting-to-a-rest-api-in-dataflow-gen2-paginating-responses-applying-power-query-transformations-and-writing-results-to-a-fabric-lakehouse-delta-table.png?v=1797480170",
+      "text_excerpt": "Connecting to a REST API in Dataflow Gen2: Paginating Responses, Applying Power Query Transformations, and Writing Results to a Fabric Lakehouse Delta Table | Wicked Smart Data Learn Insights About Contact Sign In Let's Build All Insights Microsoft Fabric Connecting to a REST API in Dataflow Gen2: Paginating Responses, Applying Power Query Transformations, and Writing Results to a Fabric Lakehouse Delta Table REST APIs hand data back in pages — and your Lakehouse needs all of them. Learn how to write a pagination loop in Power Query M, clean nested JSON, and land the results in a Fabric Lakehouse Delta table using Dataflow Gen2, with no custom code infrastructure required. 🌱 Foundation 17 min read Dec 17, 2026 Updated Dec 17, 2026 On this page Connecting to a REST API in Dataflow Gen2: Paginating Responses, Applying Power Query Transformations, and Writing Results to a Fabric Lakehouse Delta Table Introduction Here's a situation that comes up constantly in real data engineering work: your company uses a SaaS tool — a CRM, a support ticketing system, a marketing platform — and all the data you need lives behind a REST API. The API hands data back in pages of 100 records at a time, your analysts need it in a queryable Delta table by 7 AM, and you've been told you can't spin up custom Python infrastructure to do it. This is exactly the problem Dataflow Gen2 was built to solve. It brings the full power of Power Query — the same transformation engine that runs in Excel and Power BI Desktop — into Microsoft Fabric, with the added ability to write results directly into a Lakehouse as managed Delta tables. No code servers, no orchestration overhead for simple jobs, no data movement through intermediate staging areas you have to maintain. You connect, transform, and land in one place. By the end of this lesson, you'll know how to connect Dataflow Gen2 to a paginated REST API, write Power Query M code that follows the pagination pattern and collects all pages into a single result set, apply realistic data cleaning transformations, and configure the dataflow to write directly to a Lakehouse Delta table. We'll use the Open Library API as our working example — it's public, requires no authentication, and returns paginated JSON that mirrors what you'd see from a production CRM or ecommerce API. What you'll learn: How to connect Dataflow Gen2 to a REST API using the Web connector How pagination works in REST APIs and how to implement a recursive page-fetching pattern in Power Query M How to unpack nested JSON into flat, typed columns How to apply cleaning transformations: renaming, filtering, changing types, and dropping nulls How to configure a Lakehouse Delta table as the dataflow's output destination Prerequisites Before starting this lesson, you should have: A Microsoft Fabric workspace with at least Contributor access. If you haven't set one up yet, see Fabric Capacities and Workspaces: F SKUs, Trials, and Setting Up Your First Workspace . A Lakehouse already created in that workspace. If you need to create one, Building Your First Lakehouse in Microsoft Fabric: Files, Tables, and the SQL Analytics Endpoint walks you through it step by step. Familiarity with the basics of Dataflow Gen2 and Power Query. Ingesting Data with Dataflow Gen2: Power Query Skills in Microsoft Fabric covers the fundamentals if you need a refresher. Understanding Pagination Before You Write a Line of M Before we touch the Dataflow editor, let's talk about why pagination ex"
+    },
+    {
+      "id": "cand_9759a17a8ded",
+      "title": "Migration: Dataflows Gen1 to Gen2 | Microsoft Fabric Community",
+      "url": "https://community.fabric.microsoft.com/discussions/power-bi-web-app/migration-dataflows-gen1-to-gen2/4708215",
+      "domain": "community.fabric.microsoft.com",
+      "tier": "other-web",
+      "origin": "bing:concert",
+      "published": null,
+      "fetch_status": 403,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "I can easily export the power query template from gen1 and import it to gen2. But this is a manual step, is there an API that can … Read more"
+    },
+    {
+      "id": "cand_12025ddf99f6",
+      "title": "Yahoo新聞",
+      "url": "https://hk.news.yahoo.com/",
+      "domain": "hk.news.yahoo.com",
+      "tier": "other-web",
+      "origin": "bing:festival",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://s.yimg.com/cv/apiv2/social/images/yahoo_default_logo.png",
+      "text_excerpt": "Yahoo新聞 Yahoo新聞 搜尋 登入 焦點新聞 平安夜及除夕港鐵大部分路綫通宵行駛 即日起加密東鐵及港島綫班次 劉德華演唱會晒婚照向太太示愛 Sammi做嘉賓：收乜鬼埋啫 天氣｜天文台料本港晚上市區氣溫降至13度 旺角串咀情侶掉垃圾爆罵戰敗走 正義金毛哥：「你X咗喇！」 民調領先范斯仍猶豫！《彭博》：盧比歐傾向不選2028美國總統 53歲陳慧琳「逆齡瘦身法」曝光：少量多餐＋1招神凍齡 【🔍牙周病治療】不要忽視牙齒毛病，即找專業治療 全港31.6萬戶養貓狗 55%養狗人士月入逾5萬 買狗比例遠高於領養 曼聯鬥車仔減票價 答謝魔迷不離不棄 美國國債勢將六年內第五次跑輸現金 創逾40年來最差相對表現 各家新聞 編輯推薦 最新新聞 東方日報 am730 now.com 香港動物報 天氣｜天文台料本港晚上市區氣溫降至13度 天文台預計，本港晚上市區氣溫降至最低約13度，新界再低兩、三度，明日市區氣溫會進一步下降至最低約10度。 天氣即將再轉冷，不過早上天氣仍然和暖，市區仍有約18度。東岸板道不少市民依舊穿著短袖衣物晨跑。 李先生：「今日天氣不錯，跑步穿短袖，比較方便。」 記者：「明天開始轉涼，有沒有禦寒的措施準備了？」 李先生：「屋企隨時都有厚一點的衣服，如果天氣一變的時候，都會預備拿出來穿著。」 蔣小姐：「有的。我們也會看天氣預報，那禦寒的話，家裏的衣服都是隨時等候 ，期待穿更厚的衣服。」 有市民表示，目前天氣轉變不太大，未需要出動厚衣物。 甘先生：「衣著未需要穿厚的，羽絨那些未穿，你看我也是穿得比較輕鬆。」 天文台指，一道冷鋒正橫過廣東沿岸，本港北風增強及有雨，預料晚上市區氣溫降至最低約13度，多處地區較市區再低兩三度。 天文台科學主任陳玉葆：「現在冷風橫過廣東沿岸，受到相關的強烈季候風影響，預料本港今日天氣會轉冷，北風增強及有雨，我們已在上午11時45分發出寒冷天氣警告。根據現時的預測，預料周日及周一會早晚寒冷，市區氣溫最低可去到10至到11度左右 ，而高地及新界部分地區會嚴寒，即是七度或以下，高地 now.com 新聞 ・53 分鐘前 旺角串咀情侶掉垃圾爆罵戰敗走 正義金毛哥：「你X咗喇！」 旺角鬧市上演一場「公德大戰」，一對情侶疑隨街丟垃圾，竟反鬧好心提醒的拖狗男，最終被「正義金毛哥」當街「教做人」，敗走收場，影片昨晚(18日)在網上瘋傳，網民一面倒撐「師兄」，稱讚他們「做咗全香港人想做的事」。 on.cc 東網 ・4 小時前 輝達揭黃仁勳復職內幕！董事會曾與「這幾位」川普政府高層磋商、「未談」川普介入引質疑 輝達董事會向美國國會說明黃仁勳復職執行長決策，首度揭露11月曾與貝森特、克萊頓等川普政府官員接觸 信函稱討論涉及公司在國家安全與經濟安全角色，並收到Cliff Sims意見，認為黃仁勳不構成國家安全風險 布克批評信件省略與川普溝通等關鍵細節，要求董事會再說明，輝達則稱願持續與政策制定者溝通 鉅亨網 ・4 小時前 劉德華演唱會晒婚照向太太示愛 Sammi做嘉賓：收乜鬼埋啫 劉德華一連20場《About Life 劉德華巡迴演唱會》跨年巡唱，昨晚（18日）在紅館揭開序幕。劉德華以超華麗舞台效果震撼觀眾，更晒出油畫風婚照向太太朱麗蒨示愛，連嘉賓鄭秀文Sammi都鼓勵華仔大方公開！ Enter Enter ・2 小時前 食環署十一人涉集體蛇王展開紀律處分程序 食環署就早前13名小販管理主任職系人員涉嫌騙取離崗批准及擅離職守事件，對其中11人展開紀律處分程序。 署方指，經審視相關證據及人員的申述後，周五根據《公務人員（管理）命令》對涉事的11人開展紀律處分程序，若指控確立，最嚴重可導致革職的處分。至於餘下兩名人員個案仍在跟進，署方指會因應調查結果決定適當行動。 #要聞 now.com 新聞 ・13 小時前 【熱門】點為BB揀營養至好？免費試用即可比較！即搜尋營養奶粉 為您搜羅最新熱門搜尋資訊，立即查看！睇更多 雅虎搜尋 ・1 天前 友邦嘉年華下周二舉行 部分機動遊戲組件因船期遲抵港 政府指未完成審批前機動遊戲不予使用 中環友邦嘉年華下周二舉行，政府指部分機動遊戲組件因船期遲抵港，機電署無法及時批出安全許可證，開幕時未能開放。立法會議員鄭泳舜建議主辦方設退款機制。 位於中環海濱活動空間的友邦嘉年華下周二開幕，外圍及機動遊戲已大致搭建好，門票11月上旬起發售，網站宣傳以合家歡及刺激機動遊戲作招徠，但入場後是否真的能玩呢？ 政府發言人指，部分機動遊戲組件較原定時間延遲抵港，部分周四才運抵現場，因船期延誤，距離開幕日剩數天，機電工程署已向主辦單位表明，無法在開幕前完成安全許可證審批，相關遊戲開幕時無法提供予市民使用。 發言人重申，公眾安全是首要考慮，須有合理時間審批，促主辦方及早向訪客及持份者說明情況，並做好票務安排。 立法會議員鄭泳舜指，主辦方有多年辦嘉年華經驗，對事件感到可惜及失望，建議設立退款機制。 立法會議員(九龍西)鄭泳舜：「當然如果有些朋友知道有哪些機動遊戲不開放，他們也願意入場，這是購票者的選擇，但如果有些朋友知道有哪些機動遊戲不開放，他需要退回票價，如果了解到有些機動遊戲不開放需要退票，我覺得需要安排這個機制。」 主辦方回覆查詢指，嘉年華會如期開幕，但部分機動遊戲未能開放，會繼續跟進政府部門 now.com 新聞 ・15 小時前 Twins演唱會唱side track歌 古天樂復古飛圖look現身 Twins一連六場的《Twins Side by Side Concert》，昨晚（18日）在灣仔會展舉行頭場演出，前來支持捧場有好友容祖兒及關智斌。 Enter Enter ・2 小時前 民調領先范斯仍猶豫！《彭博》：盧比歐傾向不選2028美國總統 《彭博》引述知情人士報導，盧比歐傾向不參加 2028 年總統大選，但尚未做出最終決定。 川普政府聲望低迷、與范斯的友誼及 2032 年可能更有利，都是盧比歐的考量因素。 艾默生學院 11 月民調顯示，在共和黨提名人選上，盧比歐支持度 36%，領先范斯的 20%。 鉅亨網 ・13 小時前 【推介】比較去眼袋療程，改善眼神，煥然一新！即搜尋去眼袋 ◪立即繼續閱讀，獲得最新熱門搜尋資訊！睇更多 雅虎搜尋 ・1 天前 全港31.6萬戶養貓狗 55%養狗人士月入逾5萬 買狗比例遠高於領養 【動物專訊】很多愛護動物人士視貓狗是最好同伴，甚至是家人，動物福利已是必須正視的社會議題。根據政府統計處最新報告，推2025年全港有約31.6萬戶家庭有養貓狗，較2018年同類調查的24.1萬戶明顯增加，其中養狗住戶維持約6%，而養貓住戶則4%增至5.7%。動保界一直鼓勵市民以領養代替購買，惟調查顯示2025年受訪養狗住戶中，從寵物店買狗的比例高達42.1%，遠高於領養的18.7%。 政府統計處昨日公布「主題性住戶統計調查第88號報告書- 住戶飼養貓狗的情況」，統計期於2025年7月至10月，通過抽樣調查再推算全港養貓狗住戶數字。 根據統計結果，全港有養貓狗的住戶推算為31.6萬戶，佔全港住戶比例11.3%，其中養狗住戶估算為16.5萬，養貓住戶則估算為15.9萬。比較2018年同類調查數字，養貓狗住戶比例由9.4%增至11.3%，其中養貓住戶比例升幅明顯，由4%增至5.7%。調查又估算，現時全港有23.9萬隻狗及26.8萬隻貓被人飼養。 狗狗多購自寵物店 報告顯示，2025年購買狗隻的比例較2018年明顯上升，由34.8%升至42.1%，反觀從動物福利組織領養的比例，雖然由17.8% 香港動物報 ・1 天前 貼錢返工｜名創優品被爆基層員工無社保 未達標須自費補業績 包尾更要請飲奶茶 內地連鎖零售品牌名創優品（9896）近日有離職店長爆料，指部分門店存在「分層社保」問題，不少基層員工未獲社保保... BossMind ・20 小時前 醫衞局研究基金系統遭入侵 逾七千人個人資料外洩 醫衞局研究基金秘書處電腦系統遭入侵，約五千個帳戶的個人資料及二千六百名非本地評審員收款資料外洩，當中一千人涉及銀行帳戶號碼。 醫衞局公布，轄下研究基金秘書處由外判商維護的研究項目管理電腦系統被未經授權取用，該系統用戶主要是大學研究人員。經調查後確認約五千個帳戶個人資料受影響，包括姓名、辦公室地址以及部分個人手提電話，但不包括身份證號碼。另外，有二千六百名非本地評審員收款資料遭查閱，當中約一千項紀錄載有銀行帳戶號碼。 醫衞局指已通知受影響人士，強調會配合警方及私隱公署"
+    },
+    {
+      "id": "cand_1209c520bc13",
+      "title": "港聞 - Yahoo新聞",
+      "url": "https://hk.news.yahoo.com/hong-kong/",
+      "domain": "hk.news.yahoo.com",
+      "tier": "other-web",
+      "origin": "bing:festival",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://s.yimg.com/cv/apiv2/social/images/yahoo_default_logo.png",
+      "text_excerpt": "港聞 - Yahoo新聞 Yahoo新聞 搜尋 登入 焦點新聞 天氣報告｜日間風勢增強雨勢漸轉頻密 晚上市區降至最低約13度 旺角串咀情侶掉垃圾爆罵戰敗走 正義金毛哥：「你X咗喇！」 食環署十一人涉集體蛇王展開紀律處分程序 醫衞局研究基金系統遭入侵 逾七千人個人資料外洩 友邦嘉年華下周二舉行 部分機動遊戲組件因船期遲抵港 政府指未完成審批前機動遊戲不予使用 羅湖口岸除夕延長服務至凌晨三時 深圳灣口岸通宵服務 考評局宣布明年文憑試作弊考生會取消全部成績 警方瓦解洗黑錢集團 拘廿人包括四名中學生 房協資助房屋「翱然」及「灝然」即日起接受申請 有市民指節衣縮食供樓仍冀選「樓王」 男子跑步暈倒 熱心途人接力CPR逾40分鐘救一命 妻發文尋恩人 更多港聞 平安夜及除夕港鐵大部分路綫通宵行駛 即日起加密東鐵及港島綫班次 港鐵宣布平安夜及除夕大部分路綫通宵載客。 港鐵表示，東鐵綫即日起，會於三個周末及公眾假期早上及傍晚加密班次，港島綫亦會於部分日子傍晚加密班次。 於冬至、平安夜及除夕，8條本地鐵路綫會於下午三時起逐步加強服務，提早行駛晚上繁忙時段班次。 平安夜及除夕晚，除機場快綫、迪士尼綫，及東鐵綫來往羅湖及落馬洲站的車程外，本地鐵路綫及輕鐵路綫都會通宵行駛。 #要聞 now.com 新聞 ・48 分鐘前 天氣｜天文台料本港晚上市區氣溫降至13度 天文台預計，本港晚上市區氣溫降至最低約13度，新界再低兩、三度，明日市區氣溫會進一步下降至最低約10度。 天氣即將再轉冷，不過早上天氣仍然和暖，市區仍有約18度。東岸板道不少市民依舊穿著短袖衣物晨跑。 李先生：「今日天氣不錯，跑步穿短袖，比較方便。」 記者：「明天開始轉涼，有沒有禦寒的措施準備了？」 李先生：「屋企隨時都有厚一點的衣服，如果天氣一變的時候，都會預備拿出來穿著。」 蔣小姐：「有的。我們也會看天氣預報，那禦寒的話，家裏的衣服都是隨時等候 ，期待穿更厚的衣服。」 有市民表示，目前天氣轉變不太大，未需要出動厚衣物。 甘先生：「衣著未需要穿厚的，羽絨那些未穿，你看我也是穿得比較輕鬆。」 天文台指，一道冷鋒正橫過廣東沿岸，本港北風增強及有雨，預料晚上市區氣溫降至最低約13度，多處地區較市區再低兩三度。 天文台科學主任陳玉葆：「現在冷風橫過廣東沿岸，受到相關的強烈季候風影響，預料本港今日天氣會轉冷，北風增強及有雨，我們已在上午11時45分發出寒冷天氣警告。根據現時的預測，預料周日及周一會早晚寒冷，市區氣溫最低可去到10至到11度左右 ，而高地及新界部分地區會嚴寒，即是七度或以下，高地 now.com 新聞 ・53 分鐘前 寒風中瑟縮求救 短短一日內三宗患皮膚病狗狗疑被遺棄 【動物專訊】冬天寒風凜冽，被遺棄動物身心所受折磨難以形容，昨日短短一日內，竟發生三宗患皮膚病狗狗疑被遺棄個案，其中屯門藍地綠怡居外，兩隻患嚴重皮膚病狗狗分別在凌晨及早上被人發現，先後由毛守救援及浪浪協進會救走，毛守Kent懷疑棄養者為同一人。一隻患皮膚病的法國老虎狗則瑟縮於屯門安定邨停車場，幸好有熱心市民發現及向外求救，一班熱心市民一呼百應前往支援，讓狗狗平安送到阿棍屋場地。遺棄患病動物，不但是對毛孩的殘忍背叛，更是等同謀殺的嚴重罪行。 本報昨日報道一隻患皮膚病狗狗在綠怡居徘徊，承受刺骨寒風，管理員及好心人為狗狗提供了毛巾保暖，又聯絡了浪浪協進會前來救援。浪浪協進會潘潘表示，狗狗患有嚴重皮膚病，要化驗了解病因，狗狗沒有晶片，未絕育，獸醫評估年齡大約只有1歲多。 原以為這只是單一事件，但毛守救援Kent其後聯絡本報，原來早在昨日凌晨3時，已經在綠怡居的後巷救起另一隻同樣有皮膚病的狗狗，當時狗狗在後巷的狗車中，卻一直沒人理會，發現人懷疑狗狗被遺棄，於是向毛守求助。Kent表示，該狗狗雖然有晶片，但卻是沒有登記人資料的太空晶片，未絕育，估計只有1至2歲，但十分溫馴，懂得聽指令，估計曾有人飼養 香港動物報 ・1 小時前 【🔍旅遊保險】全面比較單次及全年旅遊保險細節 ◪立即繼續閱讀，獲得最新熱門搜尋資訊！睇更多 即日熱搜 ・1 小時前 李慧琼：愛國者治港議會告別對抗式政治 審議議案成效不可只計算日數長短 本屆立法會上任將滿一年，主席李慧琼指，議會告別了過去對抗式政治，對於被指有議案審議時間短，她就指最重要是合理及充分，不可只計算日數。 今屆立法會通過了18項政府法案，包括醫生註冊修訂條例草案、北部都會區發展條例草案等，當中皇崗口岸條例草案，由刊憲至三讀通過只用了四天。被問到如何確保審議時間較短的法案經過充分討論，立法會主席李慧琼說，政府在審議期間提出的修訂，有四成吸納了議員意見。 立法會主席李慧琼：「愛國者治港的議會跟以前不同，我們告別了過去對抗式政治，比起以前確實火花少了。我們用了四小時的特別會議，議員亦提出了120項意見，當日大家也記得，特別的內委會讓大家提問，而全體議員也參與，所以不只計日數，最重要有相對合理和充足時間，讓官員可以接受議員提問，亦可考慮議員的修正案，最後通過經審議的法例。」 醫務衞生局曾在公立醫院加價及禁另類煙議題上，不點名反駁議員。李慧琼說，希望下屆政府更好完善行政主導下的行政立法關係。 李慧琼：「行政立法關係，普遍是溝通良好的，但可能有個別政策，當時有不同考慮時有火花出現。過去有議員提，希望在政策蘊釀早期階段也有參與，這能否做得到呢？這不只是議員可以做到，一定 now.com 新聞 ・1 小時前 香港科學園舉辦光纖發明60周年暨感謝高錕啟動禮 香港科學園舉辦光纖發明60周年暨感謝高錕教授啟動禮。 典禮於科學園高錕會議中心舉行，先有中文大學工程系學院院長曾漢奇教授分享他曾與高錕共事的回憶，指在攻讀博士期間獲高錕資助，其後因高錕率團招募，對加入中大產生興趣。 典禮上亦有說述包括最新的光纖科研成果於人工智能技術、互聯網等不同方面的運作及發展影響。 #要聞 now.com 新聞 ・1 小時前 李慧琼承認修訂巴士安全帶法例有不足 強調不能讓同類事件再發生 今年初，修訂巴士上強制佩戴安全帶法例有不足之處而撤回，相關條例當時以「先訂立、後審議」的方式修訂。立法會主席李慧琼出席港台節目時，承認當時有不足，坦言這對行政和立法機關都是一個警示，又提及事後已召開內部會議，建立機制防範，絕不能讓同類事件再次發生。李慧琼解釋，行政機關為免法案因立法會任期屆滿，而需重新提交，往往會集中提交大量法案在會期結束前，導致審議時間受壓。她直言，當時真的很多法案，作為主席、過去作為內會主席，每次一個重要議題，希望行政機關比較均勻地提交予立法會，避免因時間倉促而出現疏漏。 am730 ・2 小時前 【🔍里數信用卡】睇睇點賺最多回贈同里數 邊簽邊賺！ 為您搜羅最新熱門搜尋資訊，立即查看！睇更多 即日熱搜 ・2 小時前 黎堅明：破邊洲收費定價將諮詢公眾 下周一連三天聖誕假期，西貢破邊洲推行第二階段預約制。漁護署署長黎堅明稱，正研究高峰期收費定價，會諮詢公眾。 中秋、國慶黃金周期間，漁護署於西貢東壩破邊洲試行首階段預約制，署方形容效果理想，人流減少了一半，有利遊客觀賞風景，但超過一半人預約後「甩底」。署方正研究引入「甩底」後六個月內不能預約的懲罰機制及收費制度。 對於有意見認為統一收費對納稅人不公，漁護署署長黎堅明稱會就價格諮詢公眾。 漁護署署長黎堅明：「如果我們有一個制度，本身一定要對所有人都有同等效力才行到制度。有朋友跟我說長者、學生是否可以收少一些，或者本地市民可以收少一些，這個很視乎接下來我們會做諮詢。如果我收得太少，未必處理到問題。」 漁護署早前又建議修例加強打擊殘酷虐待動物，包括賦權裁判官在合理懷疑下，授權漁護署人員進入特定處所調查。 黎堅明：「我們透過觀察聽到一些聲音，或者聞到一些味道，或者街坊周圍的人跟我們說情況，但如果我們要求拍門，他不開門又是困難，希望透過這個(修例)可以取得權限，亦都平衡到私隱問題，我們可以進入處理虐待個案。」 修例亦都包括禁止對貓狗剪尾、剪耳仔等，政府計劃明年上半年向立法會提交修例草案，爭取同年通 now.com 新聞 ・2 小時前 有議員被指與傳媒做「筆友」 李慧琼稱或因工作繁忙未必即時回應 有個別議員被指甚少接受傳媒訪問，以書面回覆傳媒訪問，甚至被形容為「筆友」。立法會主席李慧琼出席港台節目時解釋，議員有多方面工作，有時或因工作繁忙而以書面回覆，並非個別議員的做法。李慧琼指，接受傳媒訪問是一個重要部份，但有很多原因，可能是時間衝突或其他原因，未必即時回應"
+    },
+    {
+      "id": "cand_b075f7218a88",
+      "title": "兩岸國際 - Yahoo新聞",
+      "url": "https://hk.news.yahoo.com/world/",
+      "domain": "hk.news.yahoo.com",
+      "tier": "other-web",
+      "origin": "bing:festival",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://s.yimg.com/cv/apiv2/social/images/yahoo_default_logo.png",
+      "text_excerpt": "兩岸國際 - Yahoo新聞 Yahoo新聞 搜尋 登入 焦點新聞 民調領先范斯仍猶豫！《彭博》：盧比歐傾向不選2028美國總統 波士頓地鐵遭非裔男辱罵 韓裔國民警衛軍護未婚妻迴旋踢反擊 習近平與特朗普晚宴兩個半小時 美同意向華出口更多晶片 國際｜澤連斯基表明若棄位可終戰 願不競逐連任 習近平與巴西總統盧拉會晤 兩國尋求深化關鍵礦產和人工智能合作 大國僵局難破 聯合國恐首次面臨秘書長無人接任 甘肅5.8級地震增至39死 國家地震災害應急響應級別升至二級 梁傑財紐約被毆斃｜紐約市長曼達尼：暫無證據顯示屬仇恨犯罪 塞爾維亞軍工廠爆炸事故增至14死 逾6000居民仍撤離 國際｜紐約地鐵命案 法官暫拒釋放15歲少女 須證明康州住所有宵禁監管 更多兩岸國際新聞 輝達揭黃仁勳復職內幕！董事會曾與「這幾位」川普政府高層磋商、「未談」川普介入引質疑 輝達董事會向美國國會說明黃仁勳復職執行長決策，首度揭露11月曾與貝森特、克萊頓等川普政府官員接觸 信函稱討論涉及公司在國家安全與經濟安全角色，並收到Cliff Sims意見，認為黃仁勳不構成國家安全風險 布克批評信件省略與川普溝通等關鍵細節，要求董事會再說明，輝達則稱願持續與政策制定者溝通 鉅亨網 ・4 小時前 川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」 川普稱中國是全球半導體製造中心，並稱美國因過去政策幾乎不生產晶片。 他發言時一度說晶片在台灣製造，隨後改口稱是在中國製造。 《彭博》指其言論在美中晶片管制爭論升溫下，恐削弱台灣半導體重鎮地位。 鉅亨網 ・5 小時前 軍事監督主席敏感時機賣光SpaceX持股！持有期間公司拿16億美元太空軍訂單 共和黨眾議員William Timmons 11月17日全數賣出SpaceX持股，金額介於50,001至100,000美元。 他6月15日買入、11月17日賣出；申報符合STOCK Act 45天期限，賣股原因不明。 賣股前後SpaceX涉烏克蘭星鏈紀錄、聯邦合約與軍方合作受關注，外界質疑利益衝突。 鉅亨網 ・5 小時前 川普政府同意擴大關稅退款！小型進口商終於入列 可望追回最高300億美元 川普政府同意處理被排除在外的小型進口商關稅退款，金額可能達數十億美元，最高可追回300億美元。 政府將讓小型進口商使用電子退款系統，並考慮是否上訴允許未個別提告者申請退款的裁決。 Eaton已認證2025年2月1日至2026年2月19日未提告進口商集體；截至11月24日已退1380億美元。 鉅亨網 ・5 小時前 數據中心惹民怨！舒默喊阻止擴建 AI監管列最高優先 硬槓川普自願協議 舒默稱為AI設護欄是民主黨明年1月掌控新國會後的最高優先事項，將在前六個月推動立法。 民主黨擬限制數據中心擴建、降低電費；眾院領袖傑弗里斯已公布十點《AI權利法案》框架。 川普反對新AI監管，與Anthropic、Google、OpenAI簽自願協議；新規仍可能需其批准。 鉅亨網 ・6 小時前 川普力挺盧特尼克！聽證會後明年3月前下台機率驟降至41% 盧特尼克赴參院作證後，預測市場押注其明年3月前離職機率自逾六成降至41%。 Kalshi顯示，他明年7月前去職機率仍高達62%，2027年4月前離職為五五波。 川普稱盧特尼克自辯得很好，但部分共和黨參議員仍質疑其是否適合續留川普政府。 鉅亨網 ・6 小時前 比特幣今年慘跌46%！路透：2027年仍承壓 目標價遭腰斬至10萬美元 比特幣今年跌約46%，約4.6萬美元，分析師與業者估2027年前仍承壓 TD Cowen、渣打下修目標價；量子運算恐威脅錢包密碼學，加劇市場疑慮 聯準會升息與伊朗戰爭推升油價壓抑復甦；ETF近兩日回流6.32億美元 鉅亨網 ・7 小時前 輝達披露黃仁勳復職前美國財長曾與董事會討論安全問題 More stories like this are available on bloomberg. Bloomberg ・7 小時前 美國擴大晶片出口管制黑名單 新增大陸和台灣實體及Megaspeed印尼公司 【彭博】-- 川普政府將Megaspeed International Pte在印度尼西亞的關聯公司及其他數十家企業列入禁止購買先進人工智能(AI)晶片的黑名單，擴大了美國對可能違反出口管制規定的企業的打擊範圍。根據周五在《聯邦公報》上發布的公告，此舉針對Pt Megaspeed International Indonesia以及位於約12個外國司法管轄區的企業，其中包括中國、新加坡、馬來西亞和巴西。中國企業共有三家，分別是阿普洛科技有限公司、芯通科技有限公司、Wild Bidder Limited。此外，長穎國際貿易、瑞仕通科技、華運國際物流等多家台灣實體也被列入名單。總部位於新加坡的數據中心運營商Megaspeed上月被美國列入黑名單。原文標題US Blacklists Megaspeed’s Indonesia Affiliate to Widen CrackdownMore stories like this are available on bloomberg. Bloomberg ・11 小時前 川普會開除Fed理事庫克嗎？白宮調查報告將送交總統 白宮調查委員會將向川普提交報告，建議是否免職Fed理事庫克，川普再定奪。 庫克遭指房貸申請文件填報不實；她否認不法，稱僅是無心之失。 爭議始於2025年8月；最高法院稱總統不得因政策歧見免職Fed理事。 鉅亨網 ・11 小時前 民調領先范斯仍猶豫！《彭博》：盧比歐傾向不選2028美國總統 《彭博》引述知情人士報導，盧比歐傾向不參加 2028 年總統大選，但尚未做出最終決定。 川普政府聲望低迷、與范斯的友誼及 2032 年可能更有利，都是盧比歐的考量因素。 艾默生學院 11 月民調顯示，在共和黨提名人選上，盧比歐支持度 36%，領先范斯的 20%。 鉅亨網 ・13 小時前 國常會:加強財政資源及預算統籌 做好地震災區抗震救災工作 <匯港通訊> 國務院總理李強主持召開國務院常務會議，進一步健全預算管理體制機制，加強財政資源及預算統籌，嚴格預算編制管理，硬化預算約束，強化預算公開及監督，加快形成現代預算制度。會議指出，要加強國家重大戰略任務及基本民生財力保障，健全政府債務管理機制，不斷增強財政可持續性。對於近期內地部分地方出現大範圍雨雪冰凍天氣，會議指出，要高度重視防災減災救災工作，加強動態監測及預警，保障交通暢通、電力穩定運行、重要物資供應，做好地震災區抗震救災各項工作。會議亦強調，堅持醫療、醫保、醫藥協同發展及治理，優化藥品耗材集採、醫保支付及資金使用政策，健全藥品供應保障及使用管理機制。 (BC)#國常會 #李強 infocast ・14 小時前 日本北海道東部近海發生7.2級地震 <匯港通訊> 日本北海道東部近海，當地時間晚上約9時55分發生7.2級地震，震源深度40公里。氣象廳說，地震沒有引發海嘯風險。中國駐札幌總領館提醒領區內中國公民，特別是北海道和岩手縣的中國公民，高度警惕餘震及次生災害，密切關注防災信息，遵循當地政府發布的預防和避難指令，做好日常防災備災，適當儲備飲用水、應急食品、藥物等應急物資。 （BC)#日本地震 infocast ・14 小時前 矽盛世再出招！美擬砸3000萬美元建AI供應鏈預警平台 川普政府擬建 Ledger AI 供應鏈預警平台，整合盟友、企業與公開資料，預警貨運延誤、瓶頸及經濟脅迫風險。 美國國務院將於 2027 年初徵求建置提案，預算 3,000 萬美元；日本、印度、卡達與阿聯等 9 國可望參與。 Ledger 隸屬「矽盛世」倡議，目標降低對中國依賴。 鉅亨網 ・14 小時前 美國將打造人工智能供應鏈中斷預警平台 【彭博】-- Bloomberg ・15 小時前 輝達晶片走私案延燒！《路透》：美司法部曾想約談盧特尼克副手 《路透》首度披露，凱斯勒曾要求調閱輝達晶片走私案資訊，司法部其後試圖約談他，凱斯勒當時拒答。 政府官員稱雙方事後已透過正式管道會面，前官員則指 BIS 次長調閱個案資訊極不尋常。 消息曝光前一天盧特尼克才遭國會質詢，民主黨下月掌控國會後料將再度要求凱斯勒作證。 鉅亨網 ・15 小時前 盧特尼克聽證後輝達飆近12% 黃仁勳過關了嗎？ AI 股周四全面反彈，輝達收漲 11.75%，創黃仁勳 11 月回任以來最大單日漲幅。 艾夫斯認為，盧特尼克的證"
+    },
+    {
+      "id": "cand_83f8ec813b40",
+      "title": "自煮食譜 - Yahoo新聞",
+      "url": "https://hk.news.yahoo.com/food-recipes",
+      "domain": "hk.news.yahoo.com",
+      "tier": "other-web",
+      "origin": "bing:festival",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://s.yimg.com/cv/apiv2/social/images/yahoo_default_logo.png",
+      "text_excerpt": "自煮食譜 - Yahoo新聞 Yahoo新聞 搜尋 登入 自煮食譜 正宗泰式青檸指天椒火山排骨 泰式火山排骨以視覺震撼的堆疊造型及開胃酸辣風味風靡香港。這道家常版選用肉質鮮嫩的豬脊骨，先以香茅、南薑及芫荽頭慢火熬煮至軟腍脫骨，湯底清甜帶淡淡草本香氣。最後淋上由新鮮青檸汁、魚露、蒜蓉及青指天椒調成的靈魂醬汁，酸香醒胃又帶澎湃辣勁，在家亦能輕鬆還原曼谷夜市的人氣滋味，特別適合佐飯或配搭冰凍飲品享用。 Cook1Cook煮一煮 ・11 小時前 濃香鮮奶野菌滑雞煲 以港式煲仔菜為靈感的創新家常食譜，將嫩滑的鮮雞件與多種新鮮野菌一同爆香，再注入全脂鮮奶與清雞湯慢火炆煮。鮮奶在烹煮過程中吸收了雞肉與菌菇的精華，化作濃稠芳香的乳白湯汁，令雞肉保持多汁嫩滑之餘更添一份奶香。這道菜味道溫和醇厚，帶有淡淡的牛油與百里香芬芳，非常適合用來拌飯或配意粉享用，是平日晚餐極受歡迎的暖心家庭料理。 Cook1Cook煮一煮 ・11 小時前 快手家常茄汁肉碎炒蘑菇 這道快手家常茄汁肉碎炒蘑菇，絕對是香港家庭餐桌上的開胃下飯神器。嚴選新鮮白蘑菇與半肥瘦豬肉碎，先將肉碎簡單醃製鎖住肉汁，再以酸甜醒胃的茄汁大火快炒。蘑菇吸滿濃郁茄汁與肉香，口感爽滑多汁，配搭白飯或拌麵同樣出色。整道菜只需約三十分鐘便能輕鬆上桌，材料簡單易買，零失敗又深受大人和小朋友歡迎，是平日放工後快速準備晚餐的理想之選。 Cook1Cook煮一煮 ・11 小時前 日式壽喜燒肥牛雜錦鍋 天氣轉涼最適合在家享用熱騰騰的日式火鍋。這道日式壽喜燒肥牛雜錦鍋做法簡單，只需利用日本醬油、味醂與清酒調配出甜鹹適中的壽喜燒醬汁，先將京蔥與牛油爆香，再鋪入津白、鮮冬菇、板豆腐、金針菇及蒟蒻絲等豐富配料慢慢燜煮，讓蔬菜吸收牛肉油脂與醬汁精華。最後放入油花均勻的肥牛片輕輕燙熟，蘸上新鮮生雞蛋液同吃，口感滑嫩無比，最後更可加入烏冬吸盡鍋底湯汁，是極具滿足感的家常日式鍋物。 Cook1Cook煮一煮 ・1 天前 惹味豉汁排骨炆苦瓜 「豉汁排骨炆苦瓜」是極具代表性的港式家常菜，特別適合天氣悶熱時佐飯。選用肉厚少籽的青苦瓜，經汆水去除多餘苦澀味，再與預先醃製入味的豬肉排骨一同以豆豉、蒜蓉及柱侯醬慢火炆煮。排骨吸收了苦瓜的清香而不膩，苦瓜則充分滲透濃郁豉汁與肉汁，入口甘涼回甘、軟滑入味。這道菜式步驟簡單，只需掌握苦瓜處理及火候控制，就能輕鬆煮出餐廳水準的下飯好菜。 Cook1Cook煮一煮 ・1 天前 芝士白汁焗海鮮米製通心粉 芝士白汁焗海鮮米製通心粉是深受港人喜愛的經典西式家常焗菜，外層金黃香脆，內裡滿載幼滑濃郁的忌廉白汁與鮮甜海鮮。以牛油炒香麵粉與鮮奶煮成自家製白汁，味道比現成醬料更香滑自然，絕不膩口。米製通心粉吸收了海鮮鮮味與芝士鹹香，口感依然保持煙韌不糊爛。無論作為家庭聚餐主菜或節日派對料理，都能令大人與小朋友吃得津津有味。 Cook1Cook煮一煮 ・1 天前 雙重仙人掌果粉忌廉夾餡Jellycat聖誕樹海綿蛋糕 🎄聖誕節🎄系列之 🎄雙重仙人掌果粉忌廉夾餡Jellycat聖誕樹海綿蛋糕🎄 記得前年整左1個立體粉紅色的聖誕樹蛋糕，今次加少少新的主題元素，就係其實hit左好耐的Jellycat，我終於整喇🤣🤣 蛋糕造型主要抄考網上圖，用朱古力筆畫上眼睛同微笑的嘴巴，係Jellycat 最具辨識度的靈魂表情；粉紅色忌廉刻意做出蓬鬆絨毛皺紋的效果，模仿毛公仔的絨毛質感；蛋糕底部插上一對圓潤小靴子 Cook1Cook煮一煮 ・2 天前 四季靚湯｜清甜滋潤｜提高免疫力｜ 哈密瓜姬松茸螺頭湯 今日同大家分享一款清甜滋潤、一年四季都好適合一家大細飲用嘅靚湯——哈密瓜姬松茸螺頭湯。呢款湯結合哈密瓜、姬松茸、乾螺頭、漳州雪耳、腰果、乾淮山同海玉竹等材料，圍繞滋潤、潤肺、潤燥、滋陰同提高免疫力嘅食療功效。一入口就感受到特別甜，有哈密瓜嘅清甜、螺頭嘅鮮甜、姬松茸嘅鮮味，加上漳州雪耳嘅少許膠質同白鑊炒香腰果嘅脂香，層次非常豐富！ Cook1Cook煮一煮 ・2 天前 【影片】聖誕曲奇 聖誕節即將來臨，讓我們一起動手製作充滿節日氣氛的聖誕曲奇！今次食譜設計了五款可愛又精緻的聖誕曲奇，包括聖誕老人、聖誕花圈、聖誕樹、士的及聖誕帽，每款造型都充滿聖誕特色，令人愛不釋手！曲奇提供三款美味口味：香濃牛油原味、甜蜜朱古力味及清新抹茶味，滿足不同喜好。 Cook1Cook煮一煮 ・2 天前 椰香忌廉唧花斑蘭海綿蛋糕 🎄聖誕節🎄系列之 🥥椰香忌廉唧花斑蘭海綿蛋糕🥥 由於呢個配搭好好味，所以再整，今次換下個造型，又有另一番的美感😍😍 順便微調一下材料比例同做法，令成品更加好食，同埋係操作上會更容易掌握，成功率更高，質素同效果都會更穩定✌🏻✌🏻 我試左2個牌子的椰漿粉（Emma同Kara），利用前者做的忌廉雖然好好食，椰香味好夠，但忌廉偏軟身少少，打發時間亦需要長少少 Cook1Cook煮一煮 ・1 週前 椰汁布丁忌廉夾餡斑蘭海綿蛋糕 🎄聖誕節🎄系列之 🥥椰汁布丁忌廉夾餡斑蘭海綿蛋糕🥥 又係嘗試新口味的時候喇✌🏻✌🏻 今次係非常經典的口味組合，香濃的椰汁配斑蘭的清香，真係無得輸呀🤣🤣 呢個蛋糕我加左少少新元素，夾餡用左自製的椰汁布丁，搭配以椰漿粉打發的椰香忌廉，口感非常香濃軟滑，再加上用斑蘭粉做的鬆軟海綿蛋糕，層次豐富，真係好好味😋😋 因為今次好想整1個白色聖誕做主題的蛋糕，所以我將成個蛋糕都舖滿椰絲 Cook1Cook煮一煮 ・1 週前 惹味豆角肉碎煲仔菜 呢款豆角肉碎煲仔菜係進階版做法，用砂鍋原煲上桌，保暖又夠風味。先將豆角走油，再同肉碎、蝦米、冬菇一齊燜煮，加入柱侯醬同蠔油調味，鹹香濃郁，送飯一流。砂鍋保溫力強，食到最後一口都係熱辣辣。豆角吸收晒肉碎同醬汁精華，腍身入味，同平時清炒口感截然不同，適合冬天或者想食濃味菜式嘅時候。 Cook1Cook煮一煮 ・1 週前 進階版：惹味青瓜炒肉片 呢個進階版加入咗豆豉同辣椒，令青瓜炒肉片更加惹味，適合鍾意濃郁口味嘅香港人。豬肉用五花肉切片，煎出油分後再炒，香氣更突出。青瓜用滾刀切塊，口感更有層次。先將五花肉煎至微焦，再加入豆豉、蒜蓉同辣椒爆香， Cook1Cook煮一煮 ・1 週前 冬日靚湯｜養胃健脾｜增強免疫力｜ 南瓜栗子雞腳金湯 今日同大家分享一款色澤金黃誘人、飲落濃厚暖胃嘅冬日家常靚湯——南瓜栗子雞腳金湯。呢款湯結合日本貝貝南瓜、栗子、白蓮子、雞腳同豬展等材料，中醫認為有養胃健脾、補腎強筋、養心安神同增強免疫力嘅作用。將部分南瓜去皮一齊煲，去皮嘅南瓜幾乎溶晒喺湯入面，令成煲湯呈現靚靚金黃色，湯水濃厚帶甜味，飲完感覺好溫暖，特別適合冬天煲俾一家大細飲用！ Cook1Cook煮一煮 ・1 週前 簡易韭菜炒蛋食譜：10分鐘家常快手菜 韭菜炒蛋係香港家庭常見嘅快手菜，做法簡單，味道鮮香。先將韭菜洗淨切段，雞蛋打散調味。熱鑊落油，先炒蛋至半熟盛起，再炒韭菜至軟身，最後混合蛋碎兜勻即可。關鍵在於韭菜唔好炒過龍，保持翠綠爽口。呢個食譜用最基本嘅調味，突出韭菜同蛋嘅原味，適合忙碌嘅放工後快速煮。 Cook1Cook煮一煮 ・1 週前 簡易版：青瓜炒肉片 呢個係最家常嘅青瓜炒肉片做法，適合放工快手煮。青瓜切薄片，用少少鹽醃一陣去除多餘水分，炒起上嚟更爽脆。豬肉片用生抽、糖、生粉醃十分鐘，先炒肉片至變色，再加入青瓜快炒，最後埋芡即成。調味簡單，主要用生抽 Cook1Cook煮一煮 ・1 週前 鹹薄罉 材料簡單容易，快手做個下午茶小食，自己做可以加多些餡料，想加什麼都可以 Cook1Cook煮一煮 ・1 週前 簡易菜心蠔油炒肉片 放工返屋企想快靚正，呢碟菜心蠔油炒肉片就最啱。菜心先灼後炒保持翠綠，肉片用生抽、糖、生粉醃一醃，落鑊快炒至變色，再加蠔油兜勻，最後回鑊菜心，全程十五分鐘內搞掂。蠔油鮮味滲入肉片同菜心，送飯一流，適合兩至三人家庭。 Cook1Cook煮一煮 ・1 週前 家常豆角肉碎炒飯 豆角肉碎炒飯係香港家庭常見嘅碟頭飯，將豆角切粒同免治豬肉一齊炒香，再加入白飯快炒，鑊氣十足。呢個食譜用簡單調味帶出豆角嘅爽脆同肉碎嘅鮮味，適合忙碌嘅平日晚上，20分鐘內搞掂。炒飯秘訣在於用隔夜飯，粒粒分明，唔會黏鑊。豆角要炒至翠綠爽口，肉碎要炒散，最後加少許生抽提鮮，成碟飯香噴噴，大人細路都鍾意。 Cook1Cook煮一煮 ・1 週前 一口肉鬆酥餅 「一口肉鬆酥餅」 再接再厲，繼續都係肉鬆口味的一口酥餅✌🏻✌🏻 今次我嘗試改良配方，同樣整20粒，肉鬆維持30 g，但調整左低筋麵粉同"
+    },
+    {
+      "id": "cand_2341fdd9fd0c",
+      "title": "城市花園6億大維修︱業主憂變肥羊「被劏」聯署促煞停 管理公司經理 …",
+      "url": "https://hk.news.yahoo.com/%E5%9F%8E%E5%B8%82%E8%8A%B1%E5%9C%926%E5%84%84%E5%A4%A7%E7%B6%AD%E4%BF%AE%EF%B8%B1%E6%A5%AD%E4%B8%BB%E6%86%82%E8%AE%8A%E8%82%A5%E7%BE%8A%E3%80%8C%E8%A2%AB%E5%8A%8F%E3%80%8D%E8%81%AF%E7%BD%B2%E4%BF%83%E7%85%9E%E5%81%9C-%E7%AE%A1%E7%90%86%E5%85%AC%E5%8F%B8%E7%B6%93%E7%90%86%E4%BA%BA%E9%85%AC%E9%87%91%E5%AE%98%E5%8F%B8%E6%95%97%E8%A8%B4%EF%B8%B1yahoo-230055451.html",
+      "domain": "hk.news.yahoo.com",
+      "tier": "other-web",
+      "origin": "bing:festival",
+      "published": null,
+      "fetch_status": 200,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://s.yimg.com/lo/mysterio/api/b647dfeb0c7de4a70e1fa6e809a4ec359f9f29220257eda484c7c6b44ffcc457/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-03%2F827900c1-2aa3-11f1-9fff-f9707f3853b4",
+      "text_excerpt": "城市花園6億大維修︱業主憂變肥羊「被劏」聯署促煞停 管理公司經理人酬金官司敗訴︱Yahoo Yahoo新聞 搜尋 登入 城市花園6億大維修︱業主憂變肥羊「被劏」聯署促煞停 管理公司經理人酬金官司敗訴︱Yahoo Yahoo新聞 2026年3月29日週日 下午6:00 城市花園在1982年底起分階段入伙，樓齡38至44年，近期籌備大維修工程。 【Yahoo新聞報道】北角城市花園近年籌備6億元大維修工程，部分業主關注中標的工程顧問「郭駿建築師有限公司」背景，該公司曾負責富澤花園大維修項目，爆出棚網證書疑造假等爭議；現任董事何偉強亦被指曾任宏福苑大維修顧問「鴻毅建築師有限公司」首任董事。有小業主憂慮倉促推展大維修招標或成肥羊「被劏」，發起聯署希望煞停與顧問公司簽約。有關大維修曾爆經理人酬金爭議，法庭去年裁定屋苑管理公司不得按大維修工程費比例收取經理人酬金，估計涉款逾千萬元。 大維修每戶夾15.6至25.9萬 立法會議員李鎮強任法團主席 近年屋苑大維修造價不菲，例如宏福苑涉款3.3億元，錦綉花園則涉5億元。2022年9月，城市花園的業委會及管理公司發通告，估計大維修費用可達6億元，當中5.43億涉及六項基本工程，其餘5640萬元是工程顧問、工料測量師、額外人手及經理人酬金等費用，每戶須夾15.6萬至25.9萬元。 廣告 廣告 隨後屋苑在2024年成立法團，取代原有業委會，自由黨選委會界別立法會議員李鎮強出任主席。去年5月召開業主大會，議決分三期進行大維修，同年10月業主大會投票揀選「郭駿建築師有限公司」擔任大維修工程顧問。 2022年時任業委會和管理公司發通告，估算大維修造價達6億元。 郭駿任顧問富澤花園工程爆爭議 去年11月宏福苑發生大火慘劇，引發城市花園小業主重新審視大維修工程，「郭駿」的背景也引起小業主疑慮。有小業主指出，「郭駿」曾擔任北角富澤花園大維修工程顧問，該工程爆出多項爭議，包括棚網檢測報告涉造假。保安局局長鄧炳強當時表示，懷疑有人使用虛假文書，交由港島總區重案組調查；屋宇署亦巡查發現工程以塑膠板遮封窗戶，下令停工及拆除；「郭駿」在2015年曾捲荃威花園大維修爭議，當時工程估價高達1.7億元，較房協獨立估價高出兩成，最終小業主在特別業主大會推翻大維修決定；資料顯示，「郭駿」董事是何偉強和伍秉厚，其中何偉強擔任公司董事總經理。《明報》早前報道，何偉強亦是宏福苑大維修顧問公司「鴻毅建築師有限公司」的首任董事。 根據「郭駿」的公司簡介資料，何偉強擔任公司董事總經理。 「郭駿」擔任北角富澤花園大維修工程顧問，項目棚網檢測報告疑造假，正由重案組跟進。 小業主聯署促煞停簽約 小業主李先生向《Yahoo新聞》表示，收集了163個業權單位聯署發聲明，指宏福苑大火後，無論公眾和政府都意識到目前的大維修規則、不少工程顧問與承建商都存在重大問題，要求法團煞停與郭駿簽約，給予時間政府改革，「宏福苑3億幾都話天價，咁我哋（6億）算係咩......當然無人想畀人當做肥羊嚟劏㗎嘛。」 今年1月底，5位城市花園法團管委亦聯署去信法團主席李鎮強及全體委員，提出要求討論申請大維修延期。有份聯署的管委李小姐向《Yahoo新聞》表示，政府未來會加強監管，個人希望延後推展大維修工程，「政府出晒好清楚指引，嚟緊審視顧問資格，點解我哋唔等呢？」 宏福苑大火後，多個屋苑更謹慎處理大維修工程，有城市花園小業主聯署呼籲煞停簽約。 李鎮強：業主大會決定是否終止顧問招標 法團主席李鎮強回覆《Yahoo新聞》稱，屋苑計劃今年5月將舉行第４次業主大會，大維修的籌備工作會按大會的議決結果，包括表決是否終止第二階段工程顧問的招標工作，待市建局的「招標妥」加強版服務推出後，才重新招標第二階段工程顧問。他形容，法團以前瞻性角度處理各項大廈管理及維修，讓業主透過業主大會作出決定。《Yahoo新聞》透過電郵向「郭駿」查詢是否同意暫緩簽約、何偉強與鴻毅的關係，截稿前未獲回覆。 邀鄭若驊任顧問 江玉歡師傅提供法律意見 城市花園大維修工程的另一爭議是分攤比例，有住宅業主不滿要承擔逾9成維修開支，而酒店和商場分攤較少。為解決爭議，李鎮強在2024年12月表示，法團已聯絡時任立法會議員江玉歡，邀請其師傅麥偉彪提供法律意見，又稱已邀請前律政司司長鄭若驊為顧問，如有法律訴訟可委托鄭若驊負責。 法團曾聯絡時任立法會議員江玉歡，邀請其師傅麥偉彪提供大維修費用的法律意見，又指已邀請前律政司司長鄭若驊為顧問。 不過，事隔一年，法律意見仍未公開。李鎮強在2月初的法團會議表示，尚未收到大律師的建議文件，重申他沒有看過，已敦促律師行盡快跟進相關事宜。到3月19日的法團會議，屋苑聘請法律顧問承認已有大律師意見初稿，早前建議讓法團委員會閱讀及討論後，再了解酒店或商場的回應，然後再公開。李鎮強向《Yahoo新聞》覆稱，負責轉介大律師的業務律師行尚未有進一步消息，暫時無回應。《Yahoo新聞》向持有城市花園酒店的信和集團查詢攤分維修費爭議，截稿前未獲回覆。 屋苑早年曾成立維修基金，佔7成業權的住宅用戶，要分攤92.45%維修費。 小業主拒交小工程費用 管理公司入稟法院敗訴 城市花園籌備大維修工程前，已因應消防和屋宇署要求做3項規模較小的維修工程，管理公司「家利物業管理有限公司」在徵收相關維修費時，預收一筆「工程儲備金」作日後大維修用，並表明收取工程費3%作經理人酬金，其後入稟小額錢債審裁處追討拒交費用的小業主。 法官去年裁定管理公司敗訴，指大維修費用並非恆常開支，不接受公契經理透過屋苑財政預算案，要求業主支付數以千萬計的工程儲備金，恰當做法應按《建築物管理條例》設立特別基金應付維修費用。如果屋苑有法團，應透過業主決議釐定業主需對特別基金繳付的費用。至於管理公司在大維修能否徵收工程費3%經理人酬金，法官表示，額外員工處理標書或聘請人員處理工程費用，可向業主實報實銷，但管理公司無權單純以某個百分比收取報酬。 法官裁定，管理公司聘請額外員工處理標書或處理工程項目，有關費用可實報實銷，但沒有權利以大維修工程費用某個百分比徵收經理人酬金。 裁決或令家利失逾千萬經理人酬金 法庭的裁決意味家利或無法從大維修項目收取特定比例的經理人酬金，以城市花園估算大維修基本工程費5.43億元計算，3%經理人酬金已高達1,629萬元。雖然法庭頒下裁決，但家利在去年10月法團會議指出，「工程儲備金」退款問題要交由業主大會決定，又提醒退款可能會牽涉終止現時三項維修工程，需考慮潛在風險。 家利屬於長實集團旗下的管理公司，和記物業管理有限公司回覆《Yahoo新聞》指，城市花園已經成立了法團。 家利作為城市花園的公契經理人，不便評論法團事務。 城市花園管理公司預先徵收「工程儲備金」作大維修用，更入稟小額錢債審裁處追討小業主，去年被裁定敗訴。 李鎮強覆稱，今屆法團嚴格把關，實際將經理人酬金控制於3%之下，遠低於公契15%上限，大幅減輕全體業主經濟負擔。他又稱，據了解小額錢債判決沒有約束力，法團實難依據判決行事，現正考慮尋求較高級法庭的意見。 業主可入稟申請強制執行裁決 法律評論員黃啟暘接受《Yahoo新聞》訪問時，不同意李鎮強的說法，他強調小額錢債審裁處的裁決對訴訟雙方有約束力，均須根據裁決行事，否則就構成藐視法庭。若法團或管理公司不依從判決，小業主可以去區域法院或者土地審裁處，申請強制執行小額錢債審裁處的判決。 不過，他提醒小額錢債審裁處並非高級法院，判決不具「普遍」約束力，即未必適用其他案例，其他屋苑小業主面對經理人酬金爭議「要逐單案打」。 民政事務總署回覆《Yahoo新聞》稱，小額錢債審裁處涉及《建管條例》及大廈公契條文詮釋的判詞，是針對城市花園的情況，如法團或業主對詮釋有疑問，可徵詢獨立法律意見或使用署方「大廈管理免費法律諮詢服務」。 法律評論員黃啟暘指，小業主可向區域法院或者土地審裁處申請強制執行小額錢債審裁處裁決。 其他人也在看 Twins演唱會唱side track歌 古天樂復古飛圖look現身 Twins一連六場的《Twins Side by Side Concert》，昨晚（18日）在灣仔會展舉行頭場演出，前來支持捧場有好友容祖兒及關智斌。 Enter Enter ・ 2 小時前 月老牽紅線廿載緣修正果 準道長黃大仙祠許終身 一段跨越廿載的緣分，終在月老牽紅線下修成正果。嗇色園準道長黃子林與太太昨早於黃大仙祠舉行傳統道教婚禮，在眾親友及道友見證下共諧連理。婚禮由該園監院親自擔任主禮人，亦是嗇"
     }
   ],
   "health": {
     "allevents.in": {
-      "attempts": 32,
-      "ok": 32,
+      "attempts": 36,
+      "ok": 36,
       "errors": [],
       "statuses": [
+        200,
+        200,
+        200,
+        200,
         200,
         200,
         200,
@@ -595,16 +1059,6 @@
         403
       ]
     },
-    "insider.in": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 502 https://insider.in/city/agartala"
-      ],
-      "statuses": [
-        502
-      ]
-    },
     "www.eventbrite.com": {
       "attempts": 1,
       "ok": 0,
@@ -615,7 +1069,7 @@
         405
       ]
     },
-    "tripuratourism.gov.in": {
+    "insider.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -623,13 +1077,13 @@
         200
       ]
     },
-    "www.eventbrite.com": {
+    "tripuratourism.gov.in": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error timed out> https://tripuratourism.gov.in/"
+      ],
+      "statuses": []
     },
     "www.bing.com": {
       "attempts": 16,
@@ -651,6 +1105,115 @@
         200,
         200,
         200,
+        200
+      ]
+    },
+    "codes.findlaw.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://codes.findlaw.com/mn/civil-procedure-ch-540-552/mn-st-sect-550-10/"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.revisor.mn.gov": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "law.justia.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://law.justia.com/codes/minnesota/chapters-540-552/chapter-550/",
+        "HTTP 403 https://law.justia.com/codes/minnesota/chapters-540-552/chapter-550/section-550-10/"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "www.lawserver.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 307 https://www.lawserver.com/law/state/minnesota/mn-statutes/minnesota_statutes_550-10",
+        "HTTP 307 https://www.lawserver.com/law/state/minnesota/mn-statutes/minnesota_statutes_chapter_550"
+      ],
+      "statuses": [
+        307,
+        307
+      ]
+    },
+    "learn.microsoft.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "community.fabric.microsoft.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/upgrade-power-bi-dataflows-",
+        "HTTP 403 https://community.fabric.microsoft.com/discussions/power-bi-web-app/migration-dataflows-ge"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "pragmaticworks.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.hoptonanalytics.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.wickedsmartdata.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "hk.news.yahoo.com": {
+      "attempts": 5,
+      "ok": 5,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "www.phdata.io": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
         200
       ]
     }

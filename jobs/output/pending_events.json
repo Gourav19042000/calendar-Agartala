@@ -1,101 +1,18 @@
 {
-  "generated_at": "2026-12-18T23:12:10",
-  "curated_by": "gemini:gemini-3.1-flash-lite+gemini:gemini-3.5-flash-lite",
-  "count": 6,
+  "generated_at": "2026-12-19T05:55:21",
+  "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+  "count": 4,
   "events": [
     {
-      "title": "Kaushal Mahotsav Recruitment Drive",
-      "description": "A mega job fair featuring over 50 companies offering 9,000+ vacancies for candidates with diverse educational backgrounds.",
-      "artists": "",
-      "date": "2026-12-18",
-      "end_date": null,
-      "time": null,
-      "venue": "Hapania International Exhibition Centre, Agartala",
-      "scope": "agartala",
-      "category": "youth",
-      "url": "https://www.indiagazette.com/news/279510329/tripura-to-organise-kaushal-mahotsav-in-agartala-on-december-18-over-5000-job-offers-expected",
-      "domain": "indiagazette.com",
-      "tier": "other-web",
-      "sources": [
-        "enewstime.in|https://enewstime.in/tripura-news/agartala-kaushal-mahotsav-9000-jobs-class-10-graduates-111930.html",
-        "indiagazette.com|https://www.indiagazette.com/news/279510329/tripura-to-organise-kaushal-mahotsav-in-agartala-on-december-18-over-5000-job-offers-expected"
-      ],
-      "source_count": 2,
-      "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/Tripura-Minister-Santana-Chakma.jpg",
-      "origin": "gnews:events",
-      "suggested_status": "confirmed",
-      "priority": "normal",
-      "reasons": [],
-      "curated_by": "gemini:gemini-3.1-flash-lite+gemini:gemini-3.5-flash-lite",
-      "score": 80,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Kaushal Mahotsav",
-      "description": "Skill development and employment festival bringing together youth and employers.",
-      "artists": "",
-      "date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "time": "09:00",
-      "venue": "Hapania International Fair Ground, Agartala",
-      "scope": "agartala",
-      "category": "youth",
-      "url": "https://allevents.in/agartala/kaushal-mahotsav/200031287966114",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/kaushal-mahotsav/200031287966114"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy82NDEyYjVmODc4YjZkMWViMWZjYzhmYWE5NjI0NTE0YTU1OTNkMWQ4ZDIwNzAwOGJhMzY3MjIxYzI0OWFjNzI3LXJpbWctdzEyMDAtaDY4My1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NzIwOTU5Mw.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "priority": "normal",
-      "reasons": [
-        "Structured event listing with exact date and venue at Hapania Fair Ground."
-      ],
-      "curated_by": "gemini:gemini-3.1-flash-lite+gemini:gemini-3.5-flash-lite",
-      "score": 80,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "CJP Tripura Volunteers Meet-Up",
-      "description": "Cockroach Janta Party volunteers meet-up to discuss grassroots organizational development.",
-      "artists": "",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "time": "13:30",
-      "venue": "Udaipur, Tripura",
-      "scope": "tripura-state",
-      "category": "community",
-      "url": "https://allevents.in/agartala/physical-meetup/200031306447957",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/physical-meetup/200031306447957"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zN2E1Y2Y0NDE3MmJkYzhiYzE2ZGJlZWNjN2MzMjQ0MGUzMzBhNWQxNjA1M2FkNDEzYzYwOTAwZDE5NTNjNTI5LXJpbWctdzExOTktaDEzMTItZGNmOGY4ZjgtZ21pcj92PTE3OTc0MjcxOTc.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "priority": "normal",
-      "reasons": [
-        "Official party volunteers meet-up announced for Dec 20 across districts including Sepahijala and West Tripura."
-      ],
-      "curated_by": "gemini:gemini-3.1-flash-lite+gemini:gemini-3.5-flash-lite",
-      "score": 80,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "FDFS KING - Shah Rukh Khan Movie Celebration",
-      "description": "Grand First Day First Show celebration organized by SRK Universe Tripura Chapter featuring cake-cutting and fan gatherings.",
+      "title": "King Movie First Day First Show Celebration",
+      "description": "Grand fan club celebration for the release of Shah Rukh Khan's movie King, featuring cake cutting and poster displays.",
       "artists": "Shah Rukh Khan",
       "date": "2026-12-24",
-      "end_date": "2026-12-24",
+      "end_date": null,
       "time": "08:30",
       "venue": "SSR Cinemas Pvt. Ltd., Agartala",
       "scope": "agartala",
-      "category": "cultural",
+      "category": "concert",
       "url": "https://allevents.in/agartala/fdfs-king-shahrukh-khan-movie/200031315362531",
       "domain": "allevents.in",
       "tier": "aggregator",
@@ -108,63 +25,93 @@
       "suggested_status": "confirmed",
       "priority": "normal",
       "reasons": [
-        "Fan club screening event with confirmed morning show time and venue."
+        "Verified ticketing/fan aggregator listing with exact date, time, and Agartala venue."
       ],
-      "curated_by": "gemini:gemini-3.1-flash-lite+gemini:gemini-3.5-flash-lite",
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
       "status": "pending_human_approval"
     },
     {
-      "title": "5th International Youth Festival-Heritage Fest 2026",
-      "description": "Chief Minister Manik Saha inaugurated the 7-day festival bringing together youth participants and cultural groups from various states and countries for cultural exchange.",
+      "title": "Khelo Tripura Para Games",
+      "description": "State-level para-sports competition featuring athletes from eight districts competing across seven disciplines.",
       "artists": "",
-      "date": "2026-12-18",
-      "end_date": "2026-12-23",
-      "time": null,
-      "venue": "Swami Vivekananda Maidan, Agartala",
-      "scope": "agartala",
-      "category": "youth",
-      "url": "https://m.dailyhunt.in/news/india/english/ani+english-epaper-anieng/tripura+cm+manik+saha+inaugurates+5th+international+youth+festivalheritage+fest+2026+in+agartala-newsid-n737077383",
-      "domain": "m.dailyhunt.in",
-      "tier": "other-web",
-      "sources": [
-        "m.dailyhunt.in|https://m.dailyhunt.in/news/india/english/ani+english-epaper-anieng/tripura+cm+manik+saha+inaugurates+5th+international+youth+festivalheritage+fest+2026+in+agartala-newsid-n737077383"
-      ],
-      "source_count": 1,
-      "poster_image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/c0/d2/81/c0d2814dc40529b6c19a81abfc9adcfe3b1573ef21bfb7d4ff301747e48ba6cf.webp",
-      "origin": "gnews:events",
-      "suggested_status": "confirmed",
-      "priority": "high",
-      "reasons": [
-        "Official event inaugurated by CM Manik Saha on Dec 18, running through Dec 23 at Swami Vivekananda Maidan."
-      ],
-      "curated_by": "gemini:gemini-3.1-flash-lite+gemini:gemini-3.5-flash-lite",
-      "score": 70,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Forest Carnival and Tring Festival",
-      "description": "A two-day cultural event celebrating the state's forest heritage and traditional Tring festival.",
-      "artists": "",
-      "date": "2026-12-21",
-      "end_date": "2026-12-22",
+      "date": "2026-12-16",
+      "end_date": null,
       "time": null,
       "venue": "Agartala",
-      "scope": "tripura-state",
-      "category": "festival",
-      "url": "https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-2182112220261214034741/",
-      "domain": "aninews.in",
-      "tier": "local-news",
+      "scope": "agartala",
+      "category": "sports",
+      "url": "https://newsonair.gov.in/khelo-tripura-para-games-begin-in-agartala-with-seven-disciplines/",
+      "domain": "newsonair.gov.in",
+      "tier": "official-venue/govt",
       "sources": [
-        "aninews.in|https://www.aninews.in/news/national/general-news/tripura-to-host-first-ever-forest-carnival-and-tring-festival-on-december-2182112220261214034741/"
+        "newsonair.gov.in|https://newsonair.gov.in/khelo-tripura-para-games-begin-in-agartala-with-seven-disciplines/"
       ],
       "source_count": 1,
       "poster_image": "",
-      "origin": "gnews:events",
+      "origin": "gnews:newsonair",
       "suggested_status": "confirmed",
       "priority": "normal",
-      "reasons": [],
-      "curated_by": "gemini:gemini-3.1-flash-lite+gemini:gemini-3.5-flash-lite",
+      "reasons": [
+        "Official state-level sports event inaugurated by the Chief Minister."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 65,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Tripura Kaushal Mahotsav 2026",
+      "description": "Skill development initiative and job fair connecting youth with employment opportunities and industry training.",
+      "artists": "",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Hapania International Exhibition Centre, Agartala",
+      "scope": "agartala",
+      "category": "youth",
+      "url": "https://www.lokmattimes.com/national/tripura-to-organise-kaushal-mahotsav-in-agartala-on-december-18-over-5000-job-offers-expected-a001-w01/",
+      "domain": "lokmattimes.com",
+      "tier": "other-web",
+      "sources": [
+        "lokmattimes.com|https://www.lokmattimes.com/national/tripura-to-organise-kaushal-mahotsav-in-agartala-on-december-18-over-5000-job-offers-expected-a001-w01/"
+      ],
+      "source_count": 1,
+      "poster_image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261217191149_202612.jpg",
+      "origin": "gnews:to-host",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Official employment and skill development initiative supported by Central and State governments."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 55,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "CJP Tripura Volunteers Meet-Up",
+      "description": "District-level volunteers meet-up for grassroots organizational development.",
+      "artists": "",
+      "date": "2026-12-20",
+      "end_date": null,
+      "time": "13:30",
+      "venue": "Agartala, Udaipur",
+      "scope": "tripura-state",
+      "category": "community",
+      "url": "https://allevents.in/agartala/physical-meetup/200031306447957",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "sources": [
+        "allevents.in|https://allevents.in/agartala/physical-meetup/200031306447957"
+      ],
+      "source_count": 1,
+      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zN2E1Y2Y0NDE3MmJkYzhiYzE2ZGJlZWNjN2MzMjQ0MGUzMzBhNWQxNjA1M2FkNDEzYzYwOTAwZDE5NTNjNTI5LXJpbWctdzExOTktaDEzMTItZGNmOGY4ZjgtZ21pcj92PTE3OTc0MjcxOTc.avif",
+      "origin": "direct-jsonld",
+      "suggested_status": "confirmed",
+      "priority": "low",
+      "reasons": [
+        "Local community gathering with specified date and regional districts."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 55,
       "status": "pending_human_approval"
     }
