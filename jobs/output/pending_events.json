@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T05:55:21",
+  "generated_at": "2026-12-20T05:54:26",
   "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-  "count": 4,
+  "count": 3,
   "events": [
     {
-      "title": "King Movie First Day First Show Celebration",
-      "description": "Grand fan club celebration for the release of Shah Rukh Khan's movie King, featuring cake cutting and poster displays.",
-      "artists": "Shah Rukh Khan",
+      "title": "King - First Day First Show Fan Celebration",
+      "description": "Grand First Day First Show celebration organized by the SRK Universe Tripura Chapter featuring cake cutting, fan gatherings, and special movie ticketing offers.",
+      "artists": "Shah Rukh Khan (Film Screening)",
       "date": "2026-12-24",
       "end_date": null,
       "time": "08:30",
@@ -25,27 +25,27 @@
       "suggested_status": "confirmed",
       "priority": "normal",
       "reasons": [
-        "Verified ticketing/fan aggregator listing with exact date, time, and Agartala venue."
+        "Verified fan club movie screening event with explicit date, time, and Agartala venue."
       ],
       "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
       "status": "pending_human_approval"
     },
     {
-      "title": "Khelo Tripura Para Games",
-      "description": "State-level para-sports competition featuring athletes from eight districts competing across seven disciplines.",
+      "title": "Northeast Bharat Expo – Unnati Ka Sankalp 2026",
+      "description": "Concluding ceremony of the three-day mega exhibition showcasing industrial, cultural, traditional, and economic potential of Northeast India.",
       "artists": "",
-      "date": "2026-12-16",
+      "date": "2026-12-20",
       "end_date": null,
       "time": null,
-      "venue": "Agartala",
+      "venue": "Swami Vivekananda Maidan, Agartala",
       "scope": "agartala",
-      "category": "sports",
-      "url": "https://newsonair.gov.in/khelo-tripura-para-games-begin-in-agartala-with-seven-disciplines/",
+      "category": "fair",
+      "url": "https://newsonair.gov.in/tripura-northeast-bharat-expo-2026-concludes-in-agartala/",
       "domain": "newsonair.gov.in",
       "tier": "official-venue/govt",
       "sources": [
-        "newsonair.gov.in|https://newsonair.gov.in/khelo-tripura-para-games-begin-in-agartala-with-seven-disciplines/"
+        "newsonair.gov.in|https://newsonair.gov.in/tripura-northeast-bharat-expo-2026-concludes-in-agartala/"
       ],
       "source_count": 1,
       "poster_image": "",
@@ -53,22 +53,22 @@
       "suggested_status": "confirmed",
       "priority": "normal",
       "reasons": [
-        "Official state-level sports event inaugurated by the Chief Minister."
+        "Official expo closing ceremony with government and public participation."
       ],
       "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 65,
+      "score": 75,
       "status": "pending_human_approval"
     },
     {
-      "title": "Tripura Kaushal Mahotsav 2026",
-      "description": "Skill development initiative and job fair connecting youth with employment opportunities and industry training.",
+      "title": "Kaushal Mahotsav 2026",
+      "description": "A major employment, skill development, and recruitment drive connecting youth with major companies and offering job opportunities.",
       "artists": "",
       "date": "2026-12-18",
       "end_date": null,
       "time": null,
       "venue": "Hapania International Exhibition Centre, Agartala",
       "scope": "agartala",
-      "category": "youth",
+      "category": "community",
       "url": "https://www.lokmattimes.com/national/tripura-to-organise-kaushal-mahotsav-in-agartala-on-december-18-over-5000-job-offers-expected-a001-w01/",
       "domain": "lokmattimes.com",
       "tier": "other-web",
@@ -81,35 +81,7 @@
       "suggested_status": "confirmed",
       "priority": "normal",
       "reasons": [
-        "Official employment and skill development initiative supported by Central and State governments."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 55,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "CJP Tripura Volunteers Meet-Up",
-      "description": "District-level volunteers meet-up for grassroots organizational development.",
-      "artists": "",
-      "date": "2026-12-20",
-      "end_date": null,
-      "time": "13:30",
-      "venue": "Agartala, Udaipur",
-      "scope": "tripura-state",
-      "category": "community",
-      "url": "https://allevents.in/agartala/physical-meetup/200031306447957",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/physical-meetup/200031306447957"
-      ],
-      "source_count": 1,
-      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy8zN2E1Y2Y0NDE3MmJkYzhiYzE2ZGJlZWNjN2MzMjQ0MGUzMzBhNWQxNjA1M2FkNDEzYzYwOTAwZDE5NTNjNTI5LXJpbWctdzExOTktaDEzMTItZGNmOGY4ZjgtZ21pcj92PTE3OTc0MjcxOTc.avif",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "priority": "low",
-      "reasons": [
-        "Local community gathering with specified date and regional districts."
+        "State-supported employment festival and job fair in Agartala."
       ],
       "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 55,

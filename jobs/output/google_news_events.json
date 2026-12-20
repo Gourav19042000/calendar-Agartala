@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T05:54:53",
+  "generated_at": "2026-12-20T05:53:55",
   "source": "google_news_and_local_rss",
   "year": null,
   "days_back": 3,
-  "raw_count": 105,
+  "raw_count": 102,
   "count": 50,
   "events": [
     {
@@ -27,6 +27,46 @@
       "text_excerpt": ""
     },
     {
+      "id": "cand_384bbdf0b966",
+      "title": "Jampui Hills hosts second edition of Unity Promo Fest 2026 to boost Tripura tourism",
+      "url": "https://firstdespatch.com/fdn/jampui-hills-hosts-second-edition-of-unity-promo-fest-2026-to-boost-tripura-tourism-31223.html",
+      "domain": "firstdespatch.com",
+      "tier": "local-news",
+      "origin": "gnews:concert",
+      "published": "2026-12-17",
+      "fetch_status": 200,
+      "date_hint": "2026-12-18",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://firstdespatch.com/Media/NewsImages/31223.jpg",
+      "text_excerpt": "Jampui Hills hosts second edition of Unity Promo Fest 2026 to boost Tripura tourism | First Despatch FIRST DESPATCH • DIGITAL NEWS MEDIA TRIPURA • NORTHEAST • NATIONAL • INTERNATIONAL The Most Trusted Digital Voice of Tripura & Northeast India Trending now PM Modi Uses Avengers Reference to Highlight India's Progress on Key Challenges NCPCR prepares draft Guidelines for Safe and Age-Appropriate Use of Social Media by Children IRCTC Partners with QCI for Pan-India Customer Satisfaction Survey BJP's National Executive meeting begins in New Delhi India's Pharma Industry Projected to Reach $130 Billion by 2030: Jitendra Singh Government Calls All-Party Meeting Ahead of Winter Session of Parliament India, US Sign 10-Year Pact for Mutual Submarine Rescue Support Coal Minister G Kishan Reddy Takes Stock of Ongoing Rescue Operations at Chinakuri Mine Education Minister Pralhad Joshi Reviews Roadmap for School Education Sector Israel Supports India's Stand on Combating Cross-Border Terrorism: Yaniv Revach Entertainment Jampui Hills hosts second edition of Unity Promo Fest 2026 to boost Tripura tourism By Firstdespatch Desk December 18, 2026 • Guwahati • 2 min read • 94 views Share: First Despatch Visual Archive Agartala, Dec 18 (FD) The second edition of ‘Unity Promo Fest-2026’ was inaugurated at Vanghmun ground in the picturesque Jampui Hills of North Tripura district, with Tourism Minister Sushanta Chowdhury highlighting the festival's role in promoting the state's tourism potential and showcasing its rich cultural diversity to national and international visitors. The festival, organised by the Tripura Tourism Department, was inaugurated by Chowdhury in the presence of Tribal Welfare Minister Bikash Debbarma and other dignitaries. Addressing the gathering, Chowdhury said Unity Promo Fest was not merely a musical concert but an important initiative to promote Tripura's tourism industry on a wider platform. He observed that tourist arrivals in the state had increased since the introduction of the promotional festival, while livelihood opportunities and earnings of people living near tourist destinations had also improved. He added that the state government was undertaking various initiatives to develop tourism infrastructure and make Tripura a more attractive destination. Bikash Debbarma said the government's vision of building a ‘Shrestha Tripura’ included the development of tourism destinations and promotion of the state's diverse cultural heritage. He stressed that such festivals helped strengthen unity, harmony and brotherhood among different communities. Artists from Mizoram, along with local performers, presented colourful cultural programmes, adding to the festive atmosphere. The event was attended by MDC Shailendra Nath, former MDC Bhumika Nanda Reang, Tourism Department Secretary U.K. Chakma, Director Nirmal Kumar and Kanchanpur Sub-Divisional Magistrate Shubham Bhagwan, among others. The festival also provided an opportunity for informal interaction among political representatives, organisers and party workers around a bonfire amid the chilly winter atmosphere of Jampui Hills. FD SB Enjoyed this story? Share it with your friends and network. Related Stories 31st International Film Festival of Keralam concludes; Afghan filmmaker Shahrbanoo Sadat receives Spirit of Cinema Award 19 Dec 2026 51 views Shreya Ghoshal's Guwahati Concert Crosses 35,000 Ticket Sales Ahead of December 19 Show 18 Dec 2026 117 views 32nd Kolkata International Film"
+    },
+    {
+      "id": "cand_5a9854252c9f",
+      "title": "Minister Animesh Debbarma Unveils Bust of Nobel Laureate Dr. C. V. Raman at Science City, Agartala",
+      "url": "https://boroktimes.com/minister-animesh-debbarma-unveils-bust-of-nobel-laureate-dr-c-v-raman-at-science-city-agartala/",
+      "domain": "boroktimes.com",
+      "tier": "other-web",
+      "origin": "gnews:concert",
+      "published": "2026-12-19",
+      "fetch_status": null,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
+    },
+    {
       "id": "cand_82a66d709748",
       "title": "Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala",
       "url": "https://newsonair.gov.in/tripura-cm-dr-manik-saha-inaugurates-5th-international-youth-festival-and-heritage-fest-in-agartala/",
@@ -35,7 +75,7 @@
       "origin": "gnews:festival",
       "published": "2026-12-18",
       "fetch_status": 200,
-      "date_hint": "2026-12-19",
+      "date_hint": "2026-12-20",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -44,7 +84,7 @@
       "has_jsonld": false,
       "price_hint": null,
       "poster_image": "",
-      "text_excerpt": "Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala | Akashvani News Social Media Links Facebook Twitter Instagram YouTube Rss Podcast whatsapp Search Close Start Date to End Date Select Type Select Type News Listen News Regional Bulletins Bulletins Detail News Programmes Special Programs Mann ki Baat From Archives Circulars RTI Replies Vacancies Regional Units Detail Download Mobile App Language Selection English हिन्दी मराठी ગુજરાતી Urdu Dogri Assamese Rajasthani বাংলা Menu Listen News Morning News Mann Ki Baat Screen Reader Access Transcript summary Play Audio Morning News News On AIR | December 18, 2026 9:08 AM Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala Tripura Chief Minister Dr Manik Saha inaugurated the 5th International Youth Festival and Heritage Fest at Swami Vivekananda Maidan in Agartala last evening. Addressing the gathering, CM said that youth must maintain positive thoughts, ideas and goals and dedicate themselves to protecting national integrity and serving society. He emphasised that young people have a vital role in the development of the country, state and society. The Chief Minister highlighted the importance of technology in youth development and urged young people to remain alert against social challenges, including drug abuse and HIV. He also highlighted Tripura’s progress in healthcare, medical education, agriculture, sports and other sectors. He stated that NITI Aayog had recognised Tripura as a Front Runner State. He welcomed over 500 youth delegates from seven countries and 23 Indian states and invited them to explore Tripura’s tourist destinations and natural beauty. Youth Affairs and Sports Minister Tinku Roy and Debashish Majumder, Founder President of the State Youth Development Centre, also addressed the gathering. Among those present were Agartala Mayor Tushar Kanti Bhattacharya, West Tripura DM Dr. Vishal Kumar, Subrata Chakraborty and Bajaj Foundation CEO Uday Shankar Singh. The festival is jointly organised by the Youth Affairs and Sports Department, Youth Development Centre and Bajaj Foundation. Most Read View All 3 hours ago 140 UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals to maintain accu... 4 hours ago 91 PM Modi expresses grief over demise of senior journalist Prashant Mishra 3 hours ago 82 21st December to be observed as Siddha Day annually to promote Siddha system of medicine 4 hours ago 76 IMD forecasts dense fog over several states 5 hours ago 71 Govt approves Strategic Investment Plan worth ₹200 crore for Bharuch-Ankleshwar ITI clu... Privacy Policy | Copyright © 2026 News On Air. All rights reserved Last Updated: 19th Dec 2026 Back to top"
+      "text_excerpt": "Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala | Akashvani News Social Media Links Facebook Twitter Instagram YouTube Rss Podcast whatsapp Search Close Start Date to End Date Select Type Select Type News Listen News Regional Bulletins Bulletins Detail News Programmes Special Programs Mann ki Baat From Archives Circulars RTI Replies Vacancies Regional Units Detail Download Mobile App Language Selection English हिन्दी मराठी ગુજરાતી Urdu Dogri Assamese Rajasthani বাংলা Menu Listen News Morning News Mann Ki Baat Screen Reader Access Transcript summary Play Audio Morning News News On AIR | December 18, 2026 9:08 AM Tripura CM Dr Manik Saha inaugurates 5th International Youth Festival and Heritage Fest in Agartala Tripura Chief Minister Dr Manik Saha inaugurated the 5th International Youth Festival and Heritage Fest at Swami Vivekananda Maidan in Agartala last evening. Addressing the gathering, CM said that youth must maintain positive thoughts, ideas and goals and dedicate themselves to protecting national integrity and serving society. He emphasised that young people have a vital role in the development of the country, state and society. The Chief Minister highlighted the importance of technology in youth development and urged young people to remain alert against social challenges, including drug abuse and HIV. He also highlighted Tripura’s progress in healthcare, medical education, agriculture, sports and other sectors. He stated that NITI Aayog had recognised Tripura as a Front Runner State. He welcomed over 500 youth delegates from seven countries and 23 Indian states and invited them to explore Tripura’s tourist destinations and natural beauty. Youth Affairs and Sports Minister Tinku Roy and Debashish Majumder, Founder President of the State Youth Development Centre, also addressed the gathering. Among those present were Agartala Mayor Tushar Kanti Bhattacharya, West Tripura DM Dr. Vishal Kumar, Subrata Chakraborty and Bajaj Foundation CEO Uday Shankar Singh. The festival is jointly organised by the Youth Affairs and Sports Department, Youth Development Centre and Bajaj Foundation. Most Read View All 3 hours ago 153 7 people killed and over 80 injured in clashes between Awami League supporters and poli... 4 mins ago 120 All-Party meeting ahead of Winter Session of Parliament underway at Parliament Annexe B... 2 hours ago 113 US blacklists 51 companies and individuals over national security and foreign policy in... 3 hours ago 98 PM Modi to address concluding session of BJP’s National Executive meeting in New ... 3 hours ago 76 BSF rejects Pakistan’s claims over border firing in Punjab Privacy Policy | Copyright © 2026 News On Air. All rights reserved Last Updated: 20th Dec 2026 Back to top"
     },
     {
       "id": "cand_7b8207b04832",
@@ -74,31 +114,11 @@
       "tier": "local-news",
       "origin": "gnews:festival",
       "published": "2026-12-18",
-      "fetch_status": 200,
-      "date_hint": "2026-12-23",
+      "fetch_status": null,
+      "date_hint": null,
       "end_date_hint": null,
       "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://tripurachronicle.in/media/2026/12/22-3.png",
-      "text_excerpt": "Assam Rifles Pipe Band participates in 5th International Youth Festival 2026 - Tripura Chronicle Sign in Join Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Create an account Privacy Policy Sign up Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email Search Menu Tripura Chronicle Subscribe Now Menu Home Contact us Terms & Conditions Privacy Policy Search Search 18 C Agartala Friday, December 18, 2026 My account Get into your account. Login Register Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Get help Create an account Privacy Policy Create an account Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Local News Assam Rifles Pipe Band participates in 5th International Youth Festival 2026 By: Abhishek Dey Date: December 18, 2026 Agartala, 18 th December 2026 : The Assam Rifles Pipe Band participated in the inaugural rally of the 5th International Youth Festival 2026 at Agartala, Tripura, on 17 Dec 26. The Pipe Band contingent led the rally through the city, adding ceremonial splendour to the occasion. The inaugural event was graced by the Hon’ble Chief Minister of Tripura as the Chief Guest and witnessed the participation of international representatives from countries including Nepal, Zambia and Guinea. Organised by Yuva Vikash Kendra (YVK), in association with Bajaj Foundation and Vishwa Yuvak Kendra, the festival is being held from 17 to 23 Dec 26 at Swami Vivekananda Ground, Agartala. The festival provides a platform for youth leadership, cultural performances, exhibitions and cross-cultural exchange, with around 100 stalls showcasing local crafts and enterprises through Self-Help Groups. The participation of Assam Rifles reflected its continued commitment towards youth engagement, cultural promotion and strengthening its bond with the people of Tripura. Tags TRIPURA Previous article Kishor launches ‘People’s Plan Campaign’ 2026-27; Participatory planning key to building developed Tripura: Minister Next article Gomati dairy targets 10,000 farmers, expands product range Abhishek Dey http://tripurachronicle.in LEAVE A REPLY Cancel reply Log in to leave a comment Share post: Facebook X Pinterest WhatsApp Subscribe I want in I've read and accept the Privacy Policy . Ad Popular Gomati dairy targets 10,000 farmers, expands product range Kishor launches ‘People’s Plan Campaign’ 2026-27; Participatory planning key to building developed Tripura: Minister Two girls from South Tripura flown to Chennai for life-saving heart surgery 35,000 cannabis plants destroyed in Madhupur police operation KMC Chairperson inspects beautification project of pond More like this Related Gomati dairy targets 10,000 farmers, expands product range Abhishek Dey - December 18, 2026 Agartala, 18th December 2026 : The 26th Annual General... Kishor launches ‘Peo"
-    },
-    {
-      "id": "cand_72d2ef3bc218",
-      "title": "Mega skill festival and mega job fair in Agartala on 18th December, Santana Chakma",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSVFweFBFX0draV9mblJ4OFlobUFtOTd2MlF6eVVtYmozM2l5Um4zMFFRakFMdWRJUWNNamxTTDJYMzU4YXpNeTNaZkpTQWwtVll4dHRjdlFlSWhBdE1rTHhKZVJYeldWRVN1M1ZuSDNIRFZrSXNSYWVVbFlLTTZKOTA0RWpTOVpQN3JMbHhUUXprZDBOVDZnSmR1RjNSeXhkd0x1cWt3UWQwc25WMUdObUR0TDRwd2xTUWl2YjVPWmxNQ2JyeG4tWTItMFZsUnhjUzBfamRYVQ?oc=5",
-      "domain": "news.google.com",
-      "tier": "other-web",
-      "origin": "gnews:festival",
-      "published": "2026-12-16",
-      "fetch_status": "gnews_unresolved",
-      "date_hint": "2026-12-18",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
+      "date_source": null,
       "venue_hint": "",
       "locality_hint": "",
       "has_jsonld": false,
@@ -114,17 +134,17 @@
       "tier": "local-news",
       "origin": "gnews:festival",
       "published": "2026-12-17",
-      "fetch_status": 200,
-      "date_hint": "2026-12-19",
+      "fetch_status": null,
+      "date_hint": null,
       "end_date_hint": null,
       "time_hint": null,
-      "date_source": "explicit",
+      "date_source": null,
       "venue_hint": "",
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-3.00.48-AM.jpeg",
-      "text_excerpt": "CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. - TRIPURA STAR NEWS Skip to content December 19, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news State Government’s Aim Is To Ensure That Skills Acquired By Youth Are Converted Into Employment Opportunities : Chief Minister Of Tripura Dr. Manik Saha At Skill Festival. Scheduled Caste Welfare Minister At Press Conference Constitution Quiz And Speech Competition To Be Held Among Students. Tripura Kaushal Mahotsav 2026 Records Over 20,000 Youth Registrations, Employers Shortlist More Than 5,000 Candidates. State Government Is Working To Make The State’s Health System Modern And Bring Health Services To The People : Chief Minister At Celebration Of Dental College Foundation Day. Tripura Secures First Place Nationwide In National Energy Conservation Awards 2026; Minister Ratan Lal Nath Congratulates TSECL Team. Search for: Watch Online Home Tripura News CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. Agartala Tripura News CM Of Tripura Dr. Manik Saha Inaugurates The 5th International Youth Festival-Heritage Fest 2026. tripurastarnews30 December 17, 2026 Spread the love Agartala, Tripura, 17th of December, 2026 : In the presence of many distinguished dignitaries Hon’ble Chief Minister Dr. Manik Saha inaugurated the 5th International Youth Festival-Heritage Fest 2026 by lighting the ceremonial Lamp at Swami Vivekananda Ground, Agartala, Tripura on Thursday (17th December, 2026). Addressing at the inauguration ceremony of 5th International Youth Festival-Heritage Fest 2026 Hon’ble Chief Minister Dr. Manik Saha said that the youth of today must develop positive thoughts, ideas and goals to dedicate themselves to protecting the country’s integrity and serving society. They must always keep their positive mindset alive to safeguard the nation. The role of youth is of utmost importance in ensuring the progress of the country, the state and society. The Chief Minister said that Prime Minister Narendra Modi has described the youth as the greatest strength of the nation, as 62 percent of the country’s population belongs to the youth category. There is no alternative to youth power. Therefore, priority is being given to young people in every sector of the country. He emphasised that the goal of Sabka Saath, Sabka Vikas can be achieved by guiding the youth in the right direction. He further stated that the development of states is equally essential for the overall development of the country. Dr. Saha said that technology is now playing an important role in the overall development and progress of individuals. He emphasised that young people must make proper use of technology to advance themselves and achieve their goals, something that was not possible in the past. He further stated that attempts are being made to weaken the youth of the country by spreading drug addiction, HIV and various anti-social activities through certain sections of young men and women. He urged the youth to remain alert and aware of such conspiracies and take up the challenge of strengthening both themselves and the nation. The Chief Minister expressed confidence that if the youth accept this challenge, society, the state and the country will become stronger. The Chief Minister said that organising such festivals helps foster cultural exchange and promotes the rich tradition"
+      "poster_image": "",
+      "text_excerpt": ""
     },
     {
       "id": "cand_bdff65450bbc",
@@ -187,15 +207,15 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_ed054c7347b8",
-      "title": "Watch Video: Woman Allegedly Possessed By A Ghost Seen Laughing And Behaving Unusually Inside Agartala-Guwahati Train's Sleeper Coach - What Really Happened?",
-      "url": "https://sundayguardianlive.com/trending/watch-video-woman-allegedly-possessed-by-a-ghost-seen-laughing-and-behaving-unusually-inside-agartala-guwahati-trains-sleeper-coach-what-really-happened-337784/",
-      "domain": "sundayguardianlive.com",
-      "tier": "other-web",
+      "id": "cand_2fdf7ec60b58",
+      "title": "Esther Hnamte Steals the Show at Unity Promo Fest in Vanghmun",
+      "url": "https://enewstime.in/tripura-news/esther-hnamte-tripura-debut-unity-promo-fest-vanghmun-112040.html",
+      "domain": "enewstime.in",
+      "tier": "local-news",
       "origin": "gnews:show",
-      "published": "2026-12-18",
+      "published": "2026-12-19",
       "fetch_status": 200,
-      "date_hint": "2026-12-18",
+      "date_hint": "2026-12-20",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -203,8 +223,28 @@
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://sundayguardianlive.com/wp-content/uploads/2026/12/agartala-guwahati-train.jpg",
-      "text_excerpt": "Watch Video: Woman Allegedly Possessed By A Ghost Seen Laughing And Behaving Unusually Inside Agartala-Guwahati Train's Sleeper Coach - What Really Happened? Search Search Read ePaper Read ePaper Search Copyright 2025 - All Right Reserved. Sunday Guardian Live Watch Video: Woman Allegedly Possessed By A Ghost Seen Laughing And Behaving Unusually Inside Agartala-Guwahati Train’s Sleeper Coach – What Really Happened? A viral video allegedly showing a woman behaving strangely aboard an Agartala-Guwahati train has triggered claims of ghost possession on social media. However, the footage remains unverified, and no official railway statement has confirmed the claims. Published by Zainab Khanam Last updated December 18, 2026 12:52 PM IST Agartala-Guwahati Train ‘Ghost Possession’ Video Goes Viral: What Really Happened? 5 A series of videos circulating on social media around December 17–18 has sparked speculation about an alleged ghost possession aboard an Agartala-Guwahati train. The clips reportedly show a young woman behaving unusually inside a sleeper coach, prompting some users to describe the incident as supernatural. However, there is no verified evidence that the woman was possessed, and the claims accompanying the footage have not been confirmed by railway authorities. The circulated clips appear to show a woman inside a sleeper coach during the night, reportedly around 2 am. She can be seen laughing, appearing disoriented and moving around the berths while holding a water bottle. Other passengers are seen gathering around her and recording the incident on their phones. Videos and discussions have since spread across platforms including X, Facebook and Reddit, with several posts using captions suggesting that a ghost had taken control of the woman. However, the footage alone does not establish what happened or why she was behaving that way. Have Indian Railways Authorities Confirmed The Incident? No official confirmation has emerged from Indian Railways or Northeast Frontier Railway regarding the alleged possession claim. The supernatural angle appears to have originated from social media captions and speculation rather than an official investigation or verified account of the incident. The precise circumstances surrounding the video, including the woman’s identity and what happened before or after the recording, remain unclear. Watch Video: अगरतला से गुवाहाटी जा रही ट्रेन में अचानक रात 2 बजे के करीब तब हंगामा मच गया, जब उस ट्रेन में यात्रा कर रही एक लड़की को भूत पकड़ लिया 👹 देर रात को सभी यात्री सो रहे थे, तभी वो लड़की अचानक जोर जोर से हंसने और चीखने चिलाने लगी, और अजीबोगरीब हरकते करने लगी। कभी किसी यात्री के सीट पर जाकर बैठ जाती तो कभी किसी, और एकदम से नीचे लेट कर डरावना हसी हंसने लगती। — Shivansh🔱 (@cuteshivi77) December 18, 2026 Was It A Prank Or A Medical Episode? Several possible explanations have been discussed online, although none has been established. Some viewers have suggested that the incident could have been staged or exaggerated for social media. They have pointed to the woman’s apparent reactions to people recording her and the attention surrounding the episode. However, there is no conclusive evidence that the footage was scripted. Another possibility is that the woman was experiencing a medical or psychological episode. Disorientation, agitation and unusual behaviour can have several causes, including exhaustion, neurological or psychiatric conditions, or substance use. It is not possible to determine the cause from "
+      "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/Esther-Hnamte.jpg",
+      "text_excerpt": "Esther Hnamte Steals the Show at Unity Promo Fest in Vanghmun - ENewsTime Skip to content Sunday, December 20, 2026 13°C Agartala Open menu Menu Close menu Search Open menu Menu Close menu Search Search ENewsTime Just in Esther Hnamte Steals the Show at Unity Promo Fest in Vanghmun Digital Governance & Livestock: Tripura Wins Three SKOCH Awards 2026 West Bengal Mine Disaster: ECL Takes Over Three Collieries After Private Firm Officials Flee 21st Tripura SARAS Mela 2026 Showcases 343 Women-Led SHG Stalls Across 8 Districts Kaushal Mahotsav Recruitment Drive Shortlists 3,000 Youth in Tripura Esther Hnamte Steals the Show at Unity Promo Fest in Vanghmun Digital Governance & Livestock: Tripura Wins Three SKOCH Awards 2026 West Bengal Mine Disaster: ECL Takes Over Three Collieries After Private Firm Officials Flee 21st Tripura SARAS Mela 2026 Showcases 343 Women-Led SHG Stalls Across 8 Districts Kaushal Mahotsav Recruitment Drive Shortlists 3,000 Youth in Tripura Esther Hnamte Steals the Show at Unity Promo Fest in Vanghmun By Enewstime Desk · Dec 20, 2026, 1:04 AM Dec 20, 1:04 AM · Updated: Upd. Dec 20, 2026, 1:15 AM Dec 20 Esther Lalduhawmi Hnamte Makes Tripura Debut in Vanghmun Unity Promo Fest on December 18 Child singer Esther Lalduhawmi Hnamte made her maiden appearance in Tripura at the Unity Promo Fest in Vanghmun, Jampui Hills, on December 20, captivating audiences with her energetic stage presence and adding a memorable highlight to the cultural event organised to promote the state’s tourism potential. A tiny hand holding a microphone, an electrifying stage presence, and an audience captivated by her performance. Child prodigy Esther Lalduhawmi Hnamte emerged as one of the biggest attractions at the Unity Promo Fest in Vanghmun, Jampui Hills. Her maiden performance in Tripura brought a special dimension to the cultural celebration. She also became a memorable highlight of an event designed to showcase the state’s cultural diversity and tourism potential. Esther Lalduhawmi Hnamte Makes Tripura Debut Esther Lalduhawmi Hnamte’s performance set an energetic tone at the Unity Promo Fest. The young performer commanded attention with her spirited presence on stage. Despite her small stature, she displayed remarkable confidence with a microphone in her hand. Her performance captivated the audience and added a special attraction to the evening’s programme. The appearance also marked her first-ever performance in Tripura, making the occasion significant for the young artist and her admirers. The festival brought together performers from different cultural backgrounds. However, Esther’s presence stood out as a major highlight of the celebration. Jampui Hills Celebrates Cultural Diversity Vanghmun ground in the picturesque Jampui Hills turned into a lively cultural venue during the Unity Promo Fest on Friday evening, December 20. Professional models presented a colourful display of traditions and cultural diversity of the State. Artists from neighbouring Mizoram joined local performers to create a vibrant cultural programme. Their presentations included music, traditional dances and colourful performances. Eminent medical professional and Vanghmun resident Zairemthiama Pachuau highlighted the festival’s message in a social media post. He described unity as the state’s strength and diversity as its beauty. A dazzling display of colours by professional models at Unity Promo Fest in Vanghmun showcasing tradition, culture and diversity. (Pix Court"
+    },
+    {
+      "id": "cand_fe4486269f03",
+      "title": "High Court issues show-cause notice to Education Secretary, Director over teacher recruitment",
+      "url": "https://tripurachronicle.in/local-news/high-court-issues-show-cause-notice-to-education-secretary-director-over-teacher-recruitment/",
+      "domain": "tripurachronicle.in",
+      "tier": "local-news",
+      "origin": "gnews:show",
+      "published": "2026-12-19",
+      "fetch_status": null,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
     },
     {
       "id": "cand_8d6ba3e9f275",
@@ -227,26 +267,6 @@
       "text_excerpt": "Tripura to Organise Kaushal Mahotsav in Agartala on December 18, Over 5,000 Job Offers Expected - www.lokmattimes.com Marathi | Hindi Download App Epaper Home City Latest News Cricket LT Premium National International Maharashtra Opinions Chhatrapati Sambhajinagar Nagpur Entertainment Photos Business Technology Sports Lifestyle Social Viral Lokmat Games Health City Trending Topics : Delimitation Bill Nipah Virus IPL 2027 Auction Maharashtra News Mumbai Local Bigg Boss 20 Home National Tripura to Organise Kaushal Mahotsav in Agartala on December 18, Over 5,000 Job Offers Expected Tripura to Organise Kaushal Mahotsav in Agartala on December 18, Over 5,000 Job Offers Expected By ANI | Updated: December 18, 2026 00:50 IST 2026-12-18T00:42:12+5:30 2026-12-18T00:50:11+5:30 Preferred on Preferred on Next Agartala: A major employment and skill development initiative, Kaushal Mahotsav, will be organised at the Hapania International Exhibition Centre ... Tripura to Organise Kaushal Mahotsav in Agartala on December 18, Over 5,000 Job Offers Expected Agartala: A major employment and skill development initiative, Kaushal Mahotsav, will be organised at the Hapania International Exhibition Centre in Agartala on December 18, with more than 5,000 job offers expected to be made available to eligible candidates. The programme is being organised with the support of the Government of India and the Tripura Government, with participation from more than 50 major companies. It aims to connect young people across the state with employment opportunities and industry-oriented skill training. Chief Minister Manik Saha has appealed to young people and job seekers across Tripura to participate in the programme in large numbers through his social media handle. He has expressed hope that between 20,000 and 50,000 people from different parts of the state will attend the event. Apart from recruitment opportunities, the initiative will focus on skill development and industry-based training to help candidates improve their capabilities and find employment according to their qualifications and skills. West Tripura District Magistrate Vishal Kumar said the initiative was being organised jointly with the support of the Central and state governments, with more than 5,000 job offers expected. Speaking to ANI, Kumar said that the Government of India and the Tripura Government have taken a major initiative under which more than 5,000 youths are expected to receive job offers. Around 50 major companies will participate in the programme, and the administration expects between 20,000 and 50,000 people, particularly young job seekers from across Tripura, to take part. He stated that arrangements had also been made for skill-based training to help young people develop abilities in accordance with industry requirements, appealing to all young brothers and sisters to participate in the programme in large numbers. To facilitate participation from different parts of the state, the administration has arranged free bus services and additional train services for candidates travelling to Agartala. Kumar added that the administration is always committed to supporting the youth so that they can not only improve their skills but also secure jobs according to their qualifications and capabilities. The event is expected to provide young job seekers an opportunity to interact with participating companies, explore career options and access industry-oriented training. Disclaimer: This story is source"
     },
     {
-      "id": "cand_786dc714220c",
-      "title": "Unity Promo Fest Driving Tourism Growth and Employment in Tripura, Says Minister Sushanta Chowdhury; Slams LoP",
-      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-driving-tourism-growth-and-employment-in-tripura-says-minister-sushanta-chowdhury-slams-lop/",
-      "domain": "tripurachronicle.in",
-      "tier": "local-news",
-      "origin": "gnews:tripura-tourism",
-      "published": "2026-12-18",
-      "fetch_status": 200,
-      "date_hint": "2026-12-18",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://tripurachronicle.in/media/2026/12/9-4.png",
-      "text_excerpt": "Unity Promo Fest Driving Tourism Growth and Employment in Tripura, Says Minister Sushanta Chowdhury; Slams LoP - Tripura Chronicle Sign in Join Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Create an account Privacy Policy Sign up Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email Search Menu Tripura Chronicle Subscribe Now Menu Home Contact us Terms & Conditions Privacy Policy Search Search 18 C Agartala Friday, December 18, 2026 My account Get into your account. Login Register Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Get help Create an account Privacy Policy Create an account Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Local News Top News Unity Promo Fest Driving Tourism Growth and Employment in Tripura, Says Minister Sushanta Chowdhury; Slams LoP By: Abhishek Dey Date: December 18, 2026 Agartala, 18 th December 2026 : Tourism Minister Sushanta Chowdhury on Friday strongly defended the Unity Promo Fest, countering criticism from Leader of the Opposition Jitendra Chaudhury by highlighting its contribution to tourism promotion, economic activities and employment generation in Tripura. Speaking to reporters at his official residence in Agartala, Chowdhury said the festival should not be viewed simply as an entertainment event. Instead, it serves as a platform to showcase the state’s rich cultural diversity, strengthen communal harmony and create new economic opportunities for local communities. Reacting to the CPI(M) leader’s allegation that the festival was diverting attention from unemployment and other pressing issues, the Minister said the growing public participation reflected its acceptance among people. He maintained that the impact of the initiative should be measured through the overall growth of tourism rather than the number of foreign visitors alone. Citing the example of Nagaland’s Hornbill Festival, Chowdhury said it had taken nearly 26 years to establish its international reputation. Tripura’s Unity Promo Fest, launched in 2024, was still in its early stages and required time to achieve similar recognition. Referring to Tourism Ministry figures, he claimed Tripura ranked second in the Northeast after Sikkim in tourist arrivals, while visitor numbers had registered growth of more than nine per cent over the corresponding period last year. The Minister also pointed to the expansion of tourism-related businesses, stating that the number of recognised homestays had risen from nine to more than 250. Popular destinations such as Narikel Kunja and Jampui Hills were experiencing increasing tourist demand, benefiting local entrepreneurs and homestay operators. On expenditure, he said around Rs 67 crore was associated with the initiative, including Rs 4.50 crore provided by the Finance Department. Chowdhury fur"
-    },
-    {
       "id": "cand_5a3469ac01b4",
       "title": "Unity Promo Fest Begins in Udaipur, CM Dr Manik Saha Said This Event Will Connect Tripura With the Rest of India and the World",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNanN2SXJrMGZvYkxqX3h4TndncEJLc1pOZmc5bEM1RERmcldFM0hoLW5XZzJpbnFJUTFkWUNYdG1RSDVaeU5MVXBIdDBXYkhRNE8tUzBYOUFQM1ExS3NuM05LTGQta0dpZk1sYmhLZXBhSVRleFRtVm9OTnNiZFB3em51M01yYWUzbGpycWJXRXYyaktZM1UzT01pa0l2Tm9iZVBVSGo4M0JYa3lvTG9YVk9pTDA1R1A3VzZvcXVFakNXMlZPVTdQWmNFRzJkUzE2amRBOVV0MlRFcmRzbEFST3p0WldJeVN6ZVM1dzQ4UTMxcU5CN3hBWTBuWXdIdnNqdkQtYmU1YjVFMDF4WmdCV1JwS1k?oc=5",
@@ -255,6 +275,46 @@
       "origin": "gnews:tripura-tourism",
       "published": "2026-12-17",
       "fetch_status": "gnews_unresolved",
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
+    },
+    {
+      "id": "cand_8096bf57a9f2",
+      "title": "Unity Promo Fest 2026 At Jampui Hills ; Tourism Minister Sushanta Chowdhury Inaugurates.",
+      "url": "https://www.tripurastarnews.com/unity-promo-fest-2026-at-jampui-hills-tourism-minister-sushanta-chowdhury-inaugurates/",
+      "domain": "tripurastarnews.com",
+      "tier": "local-news",
+      "origin": "gnews:tripura-tourism",
+      "published": "2026-12-19",
+      "fetch_status": null,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
+    },
+    {
+      "id": "cand_786dc714220c",
+      "title": "Unity Promo Fest Driving Tourism Growth and Employment in Tripura, Says Minister Sushanta Chowdhury; Slams LoP",
+      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-driving-tourism-growth-and-employment-in-tripura-says-minister-sushanta-chowdhury-slams-lop/",
+      "domain": "tripurachronicle.in",
+      "tier": "local-news",
+      "origin": "gnews:tripura-tourism",
+      "published": "2026-12-18",
+      "fetch_status": null,
       "date_hint": null,
       "end_date_hint": null,
       "time_hint": null,
@@ -334,17 +394,17 @@
       "tier": "other-web",
       "origin": "gnews:tripura-tourism",
       "published": "2026-12-18",
-      "fetch_status": 200,
-      "date_hint": "2026-12-18",
+      "fetch_status": null,
+      "date_hint": null,
       "end_date_hint": null,
       "time_hint": null,
-      "date_source": "explicit",
+      "date_source": null,
       "venue_hint": "",
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/Sushanta.jpg",
-      "text_excerpt": "Tripura Tourism Minister Defends Unity Promo Fest Sign in HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Sign in Welcome! Log into your account your username your password Forgot your password? Privacy Policy Password recovery Recover your password your email Search NewsWeek PRO Facebook Instagram X Youtube Friday, December 18, 2026 Search HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT TOP STORIES Manipur Police Constable Killing: Fresh Details Emerge Now Juria Vegetable Traders Now Halt Upper Assam Supplies Assam to Announce New Land Policy Within 10 Days, Sets Pre-1951 Residency Amul Plans ₹100 Crore Dairy Investment in Tripura, Seeks 20 Acres Near Bodhjungnagar Tripura Aims to Become Northeast’s Skill Development Capital as Kaushal Mahotsav Offers 9,000 Jobs Tripura Forest Minister Announces Infrastructure Push, Community Conservation and New Livelihood Plans in North Tripura Tripura Government Approves ₹5 Crore for Modern Heifer Rearing Centre at R.K. Nagar HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Home News Tripura News Tripura Tourism Minister Defends Unity Promo Fest, Cites Growth in Tourist Arrivals... News Tripura News Tripura Tourism Minister Defends Unity Promo Fest, Cites Growth in Tourist Arrivals and Homestays By Boyar Debbarma - December 18, 2026 0 Facebook X Pinterest WhatsApp Ads Tripura Tourism Minister Sushanta Chowdhury has defended the state government’s Unity Promo Fest against criticism from Leader of the Opposition Jitendra Chaudhury. He said the festival aims to promote tourism, showcase Tripura’s cultural diversity and create livelihood opportunities for local people. Speaking to reporters in Agartala, Chowdhury highlighted growth in tourist arrivals, recognised homestays and tourism-related businesses. He also pointed to rising demand at destinations such as Jampui Hills and Narkel Kunja. The minister maintained that the festival, which began in 2024, needs time to establish a wider national and international identity. Read More: Tripura Kaushal Mahotsav Offers 9,000 Jobs Key Facts About Unity Promo Fest Festival: Unity Promo Fest State: Tripura Started: 2024 Tourism Minister: Sushanta Chowdhury Opposition leader: Jitendra Chaudhury Reported annual participation: More than two lakh people, according to the minister Reported overall expenditure: Around ₹67 crore, as cited by the minister 2026 edition funding: ₹4.5 crore from the state and ₹80 lakh from the Centre, according to the December announcement Recognised homestays: More than 250, according to the minister’s statement Tourism projects highlighted: Mata Tripura Sundari Temple and Chabimura Minister Says Unity Promo Fest Goes Beyond Entertainment Addressing reporters at his official residence in Agartala, Sushanta Chowdhury said the Unity Promo Fest was not simply a series of entertainment programmes. Instead, he described it as an initiative to promote Tripura’s tourism potential and present its diverse cultures, traditions and food to visitors. The minister was responding to criticism from CPI(M) leader Jitendra Chaudhury, who questioned whether the festival was attracting foreign tourists and argued that the government should focus more on unemployment. Chowdhury rejected the criticism and said the festival had received public support. He maintained that cultural promotion could also strengthen tourism businesses and create income opportunities for local r"
+      "poster_image": "",
+      "text_excerpt": ""
     },
     {
       "id": "cand_9685dac66d58",
@@ -374,17 +434,17 @@
       "tier": "local-news",
       "origin": "gnews:unity-promo",
       "published": "2026-12-17",
-      "fetch_status": 200,
-      "date_hint": "2026-12-19",
+      "fetch_status": null,
+      "date_hint": null,
       "end_date_hint": null,
       "time_hint": null,
-      "date_source": "explicit",
+      "date_source": null,
       "venue_hint": "",
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-4.56.33-PM-1.jpeg",
-      "text_excerpt": "CM Of Tripura Dr. Manik Saha Inaugurates Two-Day Unity Promo Fest 2026 In Udaipur. - TRIPURA STAR NEWS Skip to content December 19, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news State Government’s Aim Is To Ensure That Skills Acquired By Youth Are Converted Into Employment Opportunities : Chief Minister Of Tripura Dr. Manik Saha At Skill Festival. Scheduled Caste Welfare Minister At Press Conference Constitution Quiz And Speech Competition To Be Held Among Students. Tripura Kaushal Mahotsav 2026 Records Over 20,000 Youth Registrations, Employers Shortlist More Than 5,000 Candidates. State Government Is Working To Make The State’s Health System Modern And Bring Health Services To The People : Chief Minister At Celebration Of Dental College Foundation Day. Tripura Secures First Place Nationwide In National Energy Conservation Awards 2026; Minister Ratan Lal Nath Congratulates TSECL Team. Search for: Watch Online Home Tripura News CM Of Tripura Dr. Manik Saha Inaugurates Two-Day Unity Promo Fest 2026 In Udaipur. Agartala Tripura News CM Of Tripura Dr. Manik Saha Inaugurates Two-Day Unity Promo Fest 2026 In Udaipur. tripurastarnews30 December 17, 2026 Spread the love Udaipur, Tripura, 17th of December, 2026 : With the initiative of Tourism Department Government of Tripura organized Unity Promo Fest – 2026 at Sports Ground, Udaipur under Gomati District on Wednesday (16th December, 2026). In the presence of many distinguished dignitaries Hon’ble Chief Minister Dr. Manik Saha inaugurated the two-day Third Unity Promo Fest – 2026 by lighting the lamp . Addressing at the inauguration ceremony of Third Unity Promo Fest – 2026 Hon’ble Chief Minister Dr. Manik Saha said that Unity Promo Fest is not merely about music and entertainment; it is being organised with the aim of fostering a sense of unity and harmony among people and placing Tripura on a higher platform on the global stage. If the tourism potential of Tripura is properly explored and developed, the state will benefit immensely. The present state government is working towards achieving this objective, and organising Unity Promo Fest is also part of this initiative. Chief Minister said that Prime Minister Narendra Modi is also placing special emphasis on the development of tourism as a key factor in the overall development of a state. Following his guidance, the state government is moving forward with various initiatives aimed at promoting tourism. Unity Promo Fest is being organised not merely for music and entertainment but also to foster a sense of unity and harmony among people and to showcase Tripura on a higher platform before the world. Since the launch of the Promo Fest in 2024, the number of tourists visiting the state has increased significantly. It is expected that this year’s Promo Fest will also achieve its desired objectives. Dr. Saha stated that the 51 Shakti Peethas are being developed at Banduar in the subdivision. He expressed hope that once the 51 Shakti Peethas are opened to devotees and visitors, the temple town will attain a distinct identity and recognition across the world. It is also expected that the number of tourists visiting the destination from not only different parts of the country but also various corners of the world will increase considerably. Addressing the gathering, Hon’ble Tourism Minister Sushanta Chowdhury said that Unity Promo Fest is being organised at eight locations across the state"
+      "poster_image": "",
+      "text_excerpt": ""
     },
     {
       "id": "cand_956c1acfdf5e",
@@ -427,33 +487,13 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_e64711db5f72",
-      "title": "Tripura to Host First-Ever Forest Carnival 2026 at Bholagiri on December 21–22, Animesh Debbarma Reviews Preparations",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWmtFQVF4Y2NENXlTTUpEZjFIeE05U1pTRTBJcmd2djA4LTYzYWwxcENzbHlKclBzTjlUVEdiYmJwSG9EQWYzeHpQRmNPblFZRTl3XzQwUzY2cm90cXhySFFrRkZfbFp3eVdUa0ptX2hHRGI5ZHJNeF9qV09JOEdNa2o4eDB6OTlCUFZaRTFDYTV3Vl95MzlsZDdKWk8yT0ZIR016emZSTGpjNTRQc1hULWkyZmJHanJlanlVTmpmWWQ1MmRTb1Q1WTNWUE5VZ2E1Q0NLNWdMYUl0V2l5RlFvRjFJNllBcVBreW44VnlYQU9fai10d1FobS1ZamJaT2ZjT0JLZkJIUkNWVngzelRVOQ?oc=5",
-      "domain": "news.google.com",
-      "tier": "other-web",
-      "origin": "gnews:tripurainfo",
-      "published": "2026-12-17",
-      "fetch_status": "gnews_unresolved",
-      "date_hint": "2026-12-21",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "",
-      "text_excerpt": ""
-    },
-    {
       "id": "cand_4c3bb7cab872",
       "title": "Agartala",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02M0hoVmlGU2hwaWQwWFpKYzhhZGpyeXFwcEEyTU5nbXN6NTJGZkw4amxqTGxpemZVTTlrVjJoOU9LMkJpcElZQUVacnZ0UllfLUdQX0g2QmVJV0dyeTJCbmNwYnRqRTBtNUE?oc=5",
       "domain": "news.google.com",
       "tier": "other-web",
       "origin": "gnews:newsonair",
-      "published": "2026-12-17",
+      "published": "2026-12-19",
       "fetch_status": "gnews_unresolved",
       "date_hint": null,
       "end_date_hint": null,
@@ -465,26 +505,6 @@
       "price_hint": null,
       "poster_image": "",
       "text_excerpt": ""
-    },
-    {
-      "id": "cand_76bde3c1e2db",
-      "title": "‘Khelo Tripura Para Games’ begin in Agartala with seven disciplines",
-      "url": "https://newsonair.gov.in/khelo-tripura-para-games-begin-in-agartala-with-seven-disciplines/",
-      "domain": "newsonair.gov.in",
-      "tier": "official-venue/govt",
-      "origin": "gnews:newsonair",
-      "published": "2026-12-16",
-      "fetch_status": 200,
-      "date_hint": "2026-12-19",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "",
-      "text_excerpt": "‘Khelo Tripura Para Games’ begin in Agartala with seven disciplines | Akashvani News Social Media Links Facebook Twitter Instagram YouTube Rss Podcast whatsapp Search Close Start Date to End Date Select Type Select Type News Listen News Regional Bulletins Bulletins Detail News Programmes Special Programs Mann ki Baat From Archives Circulars RTI Replies Vacancies Regional Units Detail Download Mobile App Language Selection English हिन्दी मराठी ગુજરાતી Urdu Dogri Assamese Rajasthani বাংলা Menu Listen News Morning News Mann Ki Baat Screen Reader Access Transcript summary Play Audio Morning News News On AIR | December 12, 2026 7:44 PM ‘Khelo Tripura Para Games’ begin in Agartala with seven disciplines Tripura Chief Minister Dr Manik Saha has said that the state government is committed to the overall development of persons with disabilities. While inaugurating a two-day state-level ‘Khelo Tripura Para Games’ in Agartala today Mr Saha praised their abilities and efficiency in fulfilling responsibilities. The event is jointly organised by the Departments of Social Welfare and Social Education, and Youth Affairs and Sports. A total of 416 athletes from eight districts are participating after district-level selection. Competitions will be held in seven disciplines, including swimming, football, cricket, athletics and chess. During the inaugural programme, financial assistance was provided to national-level para-sports medal winners and meritorious students with disabilities in secondary and higher secondary examinations. Financial support was also extended through the Kanya Bibaha Yojana and Balika Samriddhi Yojana. Most Read View All 3 hours ago 140 UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals to maintain accu... 4 hours ago 91 PM Modi expresses grief over demise of senior journalist Prashant Mishra 3 hours ago 82 21st December to be observed as Siddha Day annually to promote Siddha system of medicine 4 hours ago 76 IMD forecasts dense fog over several states 5 hours ago 71 Govt approves Strategic Investment Plan worth ₹200 crore for Bharuch-Ankleshwar ITI clu... Privacy Policy | Copyright © 2026 News On Air. All rights reserved Last Updated: 19th Dec 2026 Back to top"
     },
     {
       "id": "cand_4019cb967060",
@@ -493,7 +513,7 @@
       "domain": "news.google.com",
       "tier": "other-web",
       "origin": "gnews:newsonair",
-      "published": "2026-12-18",
+      "published": "2026-12-19",
       "fetch_status": "gnews_unresolved",
       "date_hint": null,
       "end_date_hint": null,
@@ -505,6 +525,26 @@
       "price_hint": null,
       "poster_image": "",
       "text_excerpt": ""
+    },
+    {
+      "id": "cand_d7a89f98e727",
+      "title": "Tripura: Northeast Bharat Expo 2026 Concludes in Agartala",
+      "url": "https://newsonair.gov.in/tripura-northeast-bharat-expo-2026-concludes-in-agartala/",
+      "domain": "newsonair.gov.in",
+      "tier": "official-venue/govt",
+      "origin": "gnews:newsonair",
+      "published": "2026-12-20",
+      "fetch_status": 200,
+      "date_hint": "2026-12-20",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "Tripura: Northeast Bharat Expo 2026 Concludes in Agartala | Akashvani News Social Media Links Facebook Twitter Instagram YouTube Rss Podcast whatsapp Search Close Start Date to End Date Select Type Select Type News Listen News Regional Bulletins Bulletins Detail News Programmes Special Programs Mann ki Baat From Archives Circulars RTI Replies Vacancies Regional Units Detail Download Mobile App Language Selection English हिन्दी मराठी ગુજરાતી Urdu Dogri Assamese Rajasthani বাংলা Menu Listen News Morning News Mann Ki Baat Screen Reader Access Transcript summary Play Audio Morning News News On AIR | December 19, 2026 8:06 PM Tripura: Northeast Bharat Expo 2026 Concludes in Agartala In Tripura, the three-day mega exhibition, ‘Northeast Bharat Expo – Unnati Ka Sankalp 2026’, concluded today with a grand closing ceremony at Swami Vivekananda Maidan in Agartala. The expo celebrated the 25-year journey of Prime Minister Narendra Modi in public life, highlighting India’s developmental achievements over the past 12 years and the vision of Amrit Kaal and Viksit Bharat @2047. Organised by Tarmeh Events, the exhibition showcased the industrial, cultural, traditional and economic potential of Northeast India. Stalls featuring government departments, research institutions and organisations, including C-DAC, ICMR, ICAR, APEDA, FSSAI and NEEPCO, attracted visitors. Students from various schools participated enthusiastically, exploring innovative displays on skill development, science and technology, rural innovation, healthcare and education. Cultural programmes also added vibrancy to the event. The closing ceremony was attended by the Deputy Mayor of Agartala Municipal Corporation, the DM and Collector of West Tripura, AMC Corporators and other dignitaries. The organisers received appreciation for providing a common platform to showcase the region’s opportunities, encourage innovation and create awareness among youth. Most Read View All 3 hours ago 154 7 people killed and over 80 injured in clashes between Awami League supporters and poli... 5 mins ago 120 All-Party meeting ahead of Winter Session of Parliament underway at Parliament Annexe B... 2 hours ago 114 US blacklists 51 companies and individuals over national security and foreign policy in... 3 hours ago 99 PM Modi to address concluding session of BJP’s National Executive meeting in New ... 3 hours ago 77 BSF rejects Pakistan’s claims over border firing in Punjab Privacy Policy | Copyright © 2026 News On Air. All rights reserved Last Updated: 20th Dec 2026 Back to top"
     },
     {
       "id": "cand_343d62b7031b",
@@ -693,7 +733,7 @@
       "domain": "news.google.com",
       "tier": "other-web",
       "origin": "gnews:newsonair",
-      "published": "2026-12-18",
+      "published": "2026-12-17",
       "fetch_status": "gnews_unresolved",
       "date_hint": null,
       "end_date_hint": null,
@@ -813,7 +853,7 @@
       "domain": "news.google.com",
       "tier": "other-web",
       "origin": "gnews:newsonair",
-      "published": "2026-12-17",
+      "published": "2026-12-19",
       "fetch_status": "gnews_unresolved",
       "date_hint": null,
       "end_date_hint": null,
@@ -893,7 +933,7 @@
       "domain": "news.google.com",
       "tier": "other-web",
       "origin": "gnews:newsonair",
-      "published": "2026-12-17",
+      "published": "2026-12-19",
       "fetch_status": "gnews_unresolved",
       "date_hint": null,
       "end_date_hint": null,
@@ -965,62 +1005,14 @@
       "price_hint": null,
       "poster_image": "",
       "text_excerpt": ""
-    },
-    {
-      "id": "cand_78f405990d72",
-      "title": "Agartala",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tcjNRZ1pGb1d5NzdzMG1Jc2I4eDVURXNVNTU4VFVzQnB2ODRnWVJZajBENGdLajlyOFQzcFFJTVIydXM3a29RQktJR2p4UE5XNVhUSDNfUjZjLXlWWDBnOUpnU2xEZG5HelE?oc=5",
-      "domain": "news.google.com",
-      "tier": "other-web",
-      "origin": "gnews:newsonair",
-      "published": "2026-12-17",
-      "fetch_status": "gnews_unresolved",
-      "date_hint": null,
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": null,
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "",
-      "text_excerpt": ""
-    },
-    {
-      "id": "cand_e3b6e2b72f6b",
-      "title": "Agartala",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZdTlaNkEyMkdDNVMwcmtZNmFEcGhFVThOdHN4RUNadDJkbGMyeTA1OUNscTkzX2xubGEtUDhodFhVdTAtckVENDdVTE5Ob2NkUzhhS3VucDg3VHk1SEtFY3dSS040TlZ5MnllRWxvWF9vMnFS?oc=5",
-      "domain": "news.google.com",
-      "tier": "other-web",
-      "origin": "gnews:newsonair",
-      "published": "2026-12-17",
-      "fetch_status": "gnews_unresolved",
-      "date_hint": null,
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": null,
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "",
-      "text_excerpt": ""
     }
   ],
   "health": {
     "news.google.com": {
-      "attempts": 189,
-      "ok": 189,
+      "attempts": 181,
+      "ok": 181,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -1225,6 +1217,15 @@
       ]
     },
     "enewstime.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "nenow.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -1240,21 +1241,13 @@
         200
       ]
     },
-    "nenow.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "tripurastarnews.com": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurastarnews.com/feed"
+      ],
+      "statuses": []
     },
     "www.aninews.in": {
       "attempts": 1,
@@ -1266,12 +1259,11 @@
         403
       ]
     },
-    "tripurachronicle.in": {
-      "attempts": 2,
-      "ok": 2,
+    "firstdespatch.com": {
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
         200
       ]
     },
@@ -1284,23 +1276,6 @@
         200
       ]
     },
-    "www.tripurastarnews.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "sundayguardianlive.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "utkarsh.com": {
       "attempts": 1,
       "ok": 1,
@@ -1308,6 +1283,25 @@
       "statuses": [
         200
       ]
+    },
+    "boroktimes.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://boroktimes.com/minister-animesh-debbarma-unveils-bust-of-nobel-laureate-",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://boroktimes.com/tripura-tourism-minister-defends-unity-promo-fest-cites-g"
+      ],
+      "statuses": []
+    },
+    "tripurachronicle.in": {
+      "attempts": 3,
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurachronicle.in/local-news/assam-rifles-pipe-band-participates-in-5t",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurachronicle.in/local-news/high-court-issues-show-cause-notice-to-ed",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurachronicle.in/local-news/unity-promo-fest-driving-tourism-growth-a"
+      ],
+      "statuses": []
     },
     "www.lokmattimes.com": {
       "attempts": 1,
@@ -1317,15 +1311,17 @@
         200
       ]
     },
-    "www.indiatodayne.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
+    "www.tripurastarnews.com": {
+      "attempts": 3,
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://www.tripurastarnews.com/unity-promo-fest-2026-at-jampui-hills-tourism-mi",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-two-day-"
+      ],
+      "statuses": []
     },
-    "boroktimes.com": {
+    "www.indiatodayne.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],

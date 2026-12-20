@@ -1,19 +1,11 @@
 {
-  "generated_at": "2026-12-19T05:55:11",
+  "generated_at": "2026-12-20T05:54:17",
   "health": {
     "news.google.com": {
-      "attempts": 189,
-      "ok": 189,
+      "attempts": 181,
+      "ok": 181,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -218,6 +210,15 @@
       ]
     },
     "enewstime.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "nenow.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -233,21 +234,13 @@
         200
       ]
     },
-    "nenow.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "tripurastarnews.com": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurastarnews.com/feed"
+      ],
+      "statuses": []
     },
     "www.aninews.in": {
       "attempts": 1,
@@ -259,12 +252,11 @@
         403
       ]
     },
-    "tripurachronicle.in": {
-      "attempts": 2,
-      "ok": 2,
+    "firstdespatch.com": {
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
         200
       ]
     },
@@ -277,23 +269,6 @@
         200
       ]
     },
-    "www.tripurastarnews.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "sundayguardianlive.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "utkarsh.com": {
       "attempts": 1,
       "ok": 1,
@@ -301,6 +276,25 @@
       "statuses": [
         200
       ]
+    },
+    "boroktimes.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://boroktimes.com/minister-animesh-debbarma-unveils-bust-of-nobel-laureate-",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://boroktimes.com/tripura-tourism-minister-defends-unity-promo-fest-cites-g"
+      ],
+      "statuses": []
+    },
+    "tripurachronicle.in": {
+      "attempts": 3,
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurachronicle.in/local-news/assam-rifles-pipe-band-participates-in-5t",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurachronicle.in/local-news/high-court-issues-show-cause-notice-to-ed",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurachronicle.in/local-news/unity-promo-fest-driving-tourism-growth-a"
+      ],
+      "statuses": []
     },
     "www.lokmattimes.com": {
       "attempts": 1,
@@ -310,6 +304,16 @@
         200
       ]
     },
+    "www.tripurastarnews.com": {
+      "attempts": 3,
+      "ok": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://www.tripurastarnews.com/unity-promo-fest-2026-at-jampui-hills-tourism-mi",
+        "URLError: <urlopen error [Errno 101] Network is unreachable> https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-two-day-"
+      ],
+      "statuses": []
+    },
     "www.indiatodayne.in": {
       "attempts": 1,
       "ok": 1,
@@ -318,21 +322,11 @@
         200
       ]
     },
-    "boroktimes.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "allevents.in": {
-      "attempts": 36,
-      "ok": 36,
+      "attempts": 34,
+      "ok": 34,
       "errors": [],
       "statuses": [
-        200,
-        200,
         200,
         200,
         200,
@@ -379,17 +373,15 @@
         403
       ]
     },
-    "www.eventbrite.com": {
+    "insider.in": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 405 https://www.eventbrite.com/d/india--agartala/events/"
-      ],
+      "ok": 1,
+      "errors": [],
       "statuses": [
-        405
+        200
       ]
     },
-    "insider.in": {
+    "www.eventbrite.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -428,51 +420,23 @@
         200
       ]
     },
-    "codes.findlaw.com": {
+    "publicholidays.info": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://codes.findlaw.com/mn/civil-procedure-ch-540-552/mn-st-sect-550-10/"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.revisor.mn.gov": {
-      "attempts": 3,
-      "ok": 3,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
-        200,
         200
       ]
     },
-    "law.justia.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://law.justia.com/codes/minnesota/chapters-540-552/chapter-550/",
-        "HTTP 403 https://law.justia.com/codes/minnesota/chapters-540-552/chapter-550/section-550-10/"
-      ],
+    "www.govtholidays.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
       "statuses": [
-        403,
-        403
+        200
       ]
     },
-    "www.lawserver.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 307 https://www.lawserver.com/law/state/minnesota/mn-statutes/minnesota_statutes_550-10",
-        "HTTP 307 https://www.lawserver.com/law/state/minnesota/mn-statutes/minnesota_statutes_chapter_550"
-      ],
-      "statuses": [
-        307,
-        307
-      ]
-    },
-    "learn.microsoft.com": {
+    "www.timeanddate.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -481,19 +445,17 @@
         200
       ]
     },
-    "community.fabric.microsoft.com": {
-      "attempts": 2,
+    "www.copenhagentourism.org": {
+      "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/upgrade-power-bi-dataflows-",
-        "HTTP 403 https://community.fabric.microsoft.com/discussions/power-bi-web-app/migration-dataflows-ge"
+        "HTTP 508 https://www.copenhagentourism.org/public-holidays-denmark/"
       ],
       "statuses": [
-        403,
-        403
+        508
       ]
     },
-    "pragmaticworks.com": {
+    "danishsteps.dk": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -501,7 +463,16 @@
         200
       ]
     },
-    "www.hoptonanalytics.com": {
+    "www.cfp.net": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "denmarkexpat.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -509,7 +480,16 @@
         200
       ]
     },
-    "www.wickedsmartdata.com": {
+    "www.letsmakeaplan.org": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "nationalcffassociation.org": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -517,19 +497,87 @@
         200
       ]
     },
-    "hk.news.yahoo.com": {
-      "attempts": 5,
-      "ok": 5,
+    "findafinancialadvisor.com": {
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
-        200,
         200
       ]
     },
-    "www.phdata.io": {
+    "denmark.dk": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "advisor.guide": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "supabase.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "isbusinessemail.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "heygovind.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.sequenzy.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.twilio.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "sensecrypt.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "expertinsights.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "smartasset.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
