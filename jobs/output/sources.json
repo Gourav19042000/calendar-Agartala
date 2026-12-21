@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-20T05:54:17",
+  "generated_at": "2026-12-21T06:50:23",
   "health": {
     "news.google.com": {
-      "attempts": 181,
-      "ok": 181,
-      "errors": [],
+      "attempts": 140,
+      "ok": 134,
+      "errors": [
+        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20event&hl=en-IN&gl=IN&ceid=IN:en",
+        "HTTP 429 https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVkzRXBEQUNlM01PV3BaYU9kU215VVV3WFJRd",
+        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOREowanUtUFh5S283aG5kY1hUUTdXUXE0QWt4T",
+        "HTTP 429 https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzlGRG9WNUFwVUpuWm04VEFWNHh4NW12aU9oN",
+        "HTTP 429 https://news.google.com/rss/articles/CBMivAFBVV95cUxNUEpVX2ZkbWE1V3hOOC1CUjNyenFMbWF0UXZ4c",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBTUXlMQkR2YXJIeVVmZjBlWjVORnA0SDFBVmI5N"
+      ],
       "statuses": [
+        429,
         200,
         200,
         200,
@@ -28,6 +36,8 @@
         200,
         200,
         200,
+        429,
+        429,
         200,
         200,
         200,
@@ -36,6 +46,7 @@
         200,
         200,
         200,
+        429,
         200,
         200,
         200,
@@ -46,6 +57,7 @@
         200,
         200,
         200,
+        429,
         200,
         200,
         200,
@@ -140,53 +152,7 @@
         200,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200
+        429
       ]
     },
     "northeasttoday.in": {
@@ -210,12 +176,36 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 2,
-      "ok": 2,
+      "attempts": 5,
+      "ok": 5,
       "errors": [],
       "statuses": [
         200,
+        200,
+        200,
+        200,
         200
+      ]
+    },
+    "tripurastarnews.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "tripuratimes.com": {
+      "attempts": 3,
+      "ok": 1,
+      "errors": [
+        "HTTP 404 https://tripuratimes.com/ttimes/21st-regional-saras-fair-showcases-tripura%E2%80%99s-women",
+        "HTTP 403 https://tripuratimes.com/ttimes/vacant-teaching-posts-tripura-hc-asks-officials-to-show-ca"
+      ],
+      "statuses": [
+        200,
+        404,
+        403
       ]
     },
     "nenow.in": {
@@ -226,47 +216,43 @@
         200
       ]
     },
-    "tripuratimes.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "tripurastarnews.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurastarnews.com/feed"
-      ],
-      "statuses": []
-    },
-    "www.aninews.in": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.aninews.in/news/national/general-news/tripura-cm-manik-saha-inaugurates-5th-in"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "firstdespatch.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "newsonair.gov.in": {
+    "boroktimes.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
       "statuses": [
         200,
         200
+      ]
+    },
+    "newsonair.gov.in": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "tripurachronicle.in": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "timesofindia.indiatimes.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://timesofindia.indiatimes.com/city/guwahati/tripura-hc-issues-show-cause-notices-to-"
+      ],
+      "statuses": [
+        403
       ]
     },
     "utkarsh.com": {
@@ -277,43 +263,6 @@
         200
       ]
     },
-    "boroktimes.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "URLError: <urlopen error [Errno 101] Network is unreachable> https://boroktimes.com/minister-animesh-debbarma-unveils-bust-of-nobel-laureate-",
-        "URLError: <urlopen error [Errno 101] Network is unreachable> https://boroktimes.com/tripura-tourism-minister-defends-unity-promo-fest-cites-g"
-      ],
-      "statuses": []
-    },
-    "tripurachronicle.in": {
-      "attempts": 3,
-      "ok": 0,
-      "errors": [
-        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurachronicle.in/local-news/assam-rifles-pipe-band-participates-in-5t",
-        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurachronicle.in/local-news/high-court-issues-show-cause-notice-to-ed",
-        "URLError: <urlopen error [Errno 101] Network is unreachable> https://tripurachronicle.in/local-news/unity-promo-fest-driving-tourism-growth-a"
-      ],
-      "statuses": []
-    },
-    "www.lokmattimes.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.tripurastarnews.com": {
-      "attempts": 3,
-      "ok": 0,
-      "errors": [
-        "URLError: <urlopen error [Errno 101] Network is unreachable> https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-the-5th-",
-        "URLError: <urlopen error [Errno 101] Network is unreachable> https://www.tripurastarnews.com/unity-promo-fest-2026-at-jampui-hills-tourism-mi",
-        "URLError: <urlopen error [Errno 101] Network is unreachable> https://www.tripurastarnews.com/cm-of-tripura-dr-manik-saha-inaugurates-two-day-"
-      ],
-      "statuses": []
-    },
     "www.indiatodayne.in": {
       "attempts": 1,
       "ok": 1,
@@ -322,11 +271,23 @@
         200
       ]
     },
-    "allevents.in": {
-      "attempts": 34,
-      "ok": 34,
+    "www.tripurastarnews.com": {
+      "attempts": 4,
+      "ok": 4,
       "errors": [],
       "statuses": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "allevents.in": {
+      "attempts": 35,
+      "ok": 35,
+      "errors": [],
+      "statuses": [
+        200,
         200,
         200,
         200,
@@ -373,15 +334,17 @@
         403
       ]
     },
-    "insider.in": {
+    "www.eventbrite.com": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
+      "ok": 0,
+      "errors": [
+        "HTTP 405 https://www.eventbrite.com/d/india--agartala/events/"
+      ],
       "statuses": [
-        200
+        405
       ]
     },
-    "www.eventbrite.com": {
+    "insider.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -420,23 +383,19 @@
         200
       ]
     },
-    "publicholidays.info": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
+    "aas.org": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://aas.org/press/american-astronomical-society-warns-counterfeit-fake-eclipse-glasses",
+        "HTTP 403 https://aas.org/press/american-astronomical-society-offers-warnings-reassurances-eclipse-g"
+      ],
       "statuses": [
-        200
+        403,
+        403
       ]
     },
-    "www.govtholidays.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.timeanddate.com": {
+    "eclipse.aas.org": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -445,17 +404,82 @@
         200
       ]
     },
-    "www.copenhagentourism.org": {
+    "pnjsolar.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "orroglasses.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "charitywatch.org": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "astronaal.ku.edu": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "nonprofitpoint.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.charitynavigator.org": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "www.givingwhatwecan.org": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "moneyminder.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "paperzz.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 508 https://www.copenhagentourism.org/public-holidays-denmark/"
+        "HTTP 403 https://paperzz.com/doc/8685812/understanding-aspe-sections-3240--share-capital--3251"
       ],
       "statuses": [
-        508
+        403
       ]
     },
-    "danishsteps.dk": {
+    "www.forbes.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -463,16 +487,7 @@
         200
       ]
     },
-    "www.cfp.net": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "denmarkexpat.com": {
+    "docslib.org": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -480,16 +495,17 @@
         200
       ]
     },
-    "www.letsmakeaplan.org": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
+    "www.collegesidekick.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.collegesidekick.com/study-docs/28023876"
+      ],
       "statuses": [
-        200,
-        200
+        403
       ]
     },
-    "nationalcffassociation.org": {
+    "www.amazon.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -497,7 +513,17 @@
         200
       ]
     },
-    "findafinancialadvisor.com": {
+    "www.bdo.ca": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.bdo.ca/insights/accounting-knowledge-center/aspe/share-capital-equity-reserves"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "largestcharities.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -505,7 +531,7 @@
         200
       ]
     },
-    "denmark.dk": {
+    "www.bccpa.ca": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -513,71 +539,7 @@
         200
       ]
     },
-    "advisor.guide": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "supabase.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "isbusinessemail.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "heygovind.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.sequenzy.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.twilio.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "sensecrypt.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "expertinsights.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "smartasset.com": {
+    "iasplus.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
