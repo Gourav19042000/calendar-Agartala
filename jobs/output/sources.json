@@ -1,19 +1,11 @@
 {
-  "generated_at": "2026-12-21T06:50:23",
+  "generated_at": "2026-12-22T07:17:53",
   "health": {
     "news.google.com": {
-      "attempts": 140,
-      "ok": 134,
-      "errors": [
-        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20event&hl=en-IN&gl=IN&ceid=IN:en",
-        "HTTP 429 https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVkzRXBEQUNlM01PV3BaYU9kU215VVV3WFJRd",
-        "HTTP 429 https://news.google.com/rss/articles/CBMivgFBVV95cUxOREowanUtUFh5S283aG5kY1hUUTdXUXE0QWt4T",
-        "HTTP 429 https://news.google.com/rss/articles/CBMioAFBVV95cUxQNzlGRG9WNUFwVUpuWm04VEFWNHh4NW12aU9oN",
-        "HTTP 429 https://news.google.com/rss/articles/CBMivAFBVV95cUxNUEpVX2ZkbWE1V3hOOC1CUjNyenFMbWF0UXZ4c",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBTUXlMQkR2YXJIeVVmZjBlWjVORnA0SDFBVmI5N"
-      ],
+      "attempts": 123,
+      "ok": 123,
+      "errors": [],
       "statuses": [
-        429,
         200,
         200,
         200,
@@ -36,8 +28,6 @@
         200,
         200,
         200,
-        429,
-        429,
         200,
         200,
         200,
@@ -46,7 +36,6 @@
         200,
         200,
         200,
-        429,
         200,
         200,
         200,
@@ -57,7 +46,6 @@
         200,
         200,
         200,
-        429,
         200,
         200,
         200,
@@ -140,30 +128,16 @@
         200,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        429
+        200
       ]
     },
     "northeasttoday.in": {
-      "attempts": 2,
+      "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://northeasttoday.in/feed",
-        "HTTP 403 https://northeasttoday.in/northeast/tripura-minister-sushanta-chowdhury-defends-unity-prom"
+        "HTTP 403 https://northeasttoday.in/feed"
       ],
       "statuses": [
-        403,
         403
       ]
     },
@@ -176,10 +150,11 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 5,
-      "ok": 5,
+      "attempts": 6,
+      "ok": 6,
       "errors": [],
       "statuses": [
+        200,
         200,
         200,
         200,
@@ -187,7 +162,7 @@
         200
       ]
     },
-    "tripurastarnews.com": {
+    "nenow.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -196,19 +171,17 @@
       ]
     },
     "tripuratimes.com": {
-      "attempts": 3,
+      "attempts": 2,
       "ok": 1,
       "errors": [
-        "HTTP 404 https://tripuratimes.com/ttimes/21st-regional-saras-fair-showcases-tripura%E2%80%99s-women",
         "HTTP 403 https://tripuratimes.com/ttimes/vacant-teaching-posts-tripura-hc-asks-officials-to-show-ca"
       ],
       "statuses": [
         200,
-        404,
         403
       ]
     },
-    "nenow.in": {
+    "tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -235,16 +208,6 @@
         200
       ]
     },
-    "tripurachronicle.in": {
-      "attempts": 3,
-      "ok": 3,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200
-      ]
-    },
     "timesofindia.indiatimes.com": {
       "attempts": 1,
       "ok": 0,
@@ -255,29 +218,29 @@
         403
       ]
     },
-    "utkarsh.com": {
-      "attempts": 1,
-      "ok": 1,
+    "firstdespatch.com": {
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
+        200,
         200
       ]
     },
-    "www.indiatodayne.in": {
-      "attempts": 1,
-      "ok": 1,
+    "tripurachronicle.in": {
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
+        200,
         200
       ]
     },
     "www.tripurastarnews.com": {
-      "attempts": 4,
-      "ok": 4,
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
-        200,
-        200,
         200,
         200
       ]
@@ -383,19 +346,59 @@
         200
       ]
     },
-    "aas.org": {
-      "attempts": 2,
+    "www.vancebrooksfuneralhome.net": {
+      "attempts": 8,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://aas.org/press/american-astronomical-society-warns-counterfeit-fake-eclipse-glasses",
-        "HTTP 403 https://aas.org/press/american-astronomical-society-offers-warnings-reassurances-eclipse-g"
+        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/obituary-listings?page=1",
+        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Raymond-Royce-Fowler?obId=48572923",
+        "HTTP 403 https://www.vancebrooksfuneralhome.net/",
+        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Linda-Stephens?obId=48591087",
+        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Craig-Sterling-Corcoran?obId=48379327",
+        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Alice-Marguriete-Purcell?obId=48379393",
+        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/William-Roy-Rosso?obId=48379040",
+        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Faye-Harden-Hatcher?obId=48576703"
       ],
       "statuses": [
+        403,
+        403,
+        403,
+        403,
+        403,
+        403,
         403,
         403
       ]
     },
-    "eclipse.aas.org": {
+    "www.celebritynetworth.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.celebritynetworth.com/richest-celebrities/singers/frankie-valli-net-worth/"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "celebsindepth.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://celebsindepth.com/frankie-valli-dies-at-92/"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.aol.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "obsproject.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -404,7 +407,7 @@
         200
       ]
     },
-    "pnjsolar.com": {
+    "www.merca20.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -412,74 +415,17 @@
         200
       ]
     },
-    "orroglasses.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "charitywatch.org": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "astronaal.ku.edu": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "nonprofitpoint.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.charitynavigator.org": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "www.givingwhatwecan.org": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "moneyminder.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "paperzz.com": {
+    "hollywoodlife.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://paperzz.com/doc/8685812/understanding-aspe-sections-3240--share-capital--3251"
+        "HTTP 403 https://hollywoodlife.com/feature/frankie-valli-net-worth-5591638/"
       ],
       "statuses": [
         403
       ]
     },
-    "www.forbes.com": {
+    "www.iheart.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -487,7 +433,7 @@
         200
       ]
     },
-    "docslib.org": {
+    "www.yahoo.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -495,17 +441,33 @@
         200
       ]
     },
-    "www.collegesidekick.com": {
+    "www.the-express.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "en.mediamass.net": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.oregonlive.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.collegesidekick.com/study-docs/28023876"
+        "HTTP 403 https://www.oregonlive.com/pacific-northwest-news/2026/12/seattle-storm-closes-airport-run"
       ],
       "statuses": [
         403
       ]
     },
-    "www.amazon.com": {
+    "www.wftv.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -513,33 +475,7 @@
         200
       ]
     },
-    "www.bdo.ca": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.bdo.ca/insights/accounting-knowledge-center/aspe/share-capital-equity-reserves"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "largestcharities.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.bccpa.ca": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "iasplus.com": {
+    "kahawatungu.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],

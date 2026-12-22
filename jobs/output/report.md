@@ -1,16 +1,14 @@
-# AI Curator Report — 2026-12-21
-- Mode: `gemini:gemini-3.1-flash-lite+gemini:gemini-flash-lite-latest` · Raw candidates checked: 52
+# AI Curator Report — 2026-12-22
+- Mode: `gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite` · Raw candidates checked: 49
 - Auto-published (high rank ≥ 85, ≥2 sources): **2**
-- Ready for Job 5 approval (`pending_events.json`, ranked): **8**
+- Ready for Job 5 approval (`pending_events.json`, ranked): **6**
 - Needs verification (`needs_verification.json`): **0**
-- Filtered/rejected by AI: **3**
+- Filtered/rejected by AI: **19**
 
 ## Pending Approval (Ranked)
-- **[Score 80] 2027-01-10 — Voice Icons of Tripura Season 3** (confirmed) · Rabindra Bhawan, Agartala · https://allevents.in/agartala/voice-icons-of-tripura-season-3/4100031336702326
-- **[Score 80] 2027-08-15 — Independence Day Celebration at Little Millennium** (confirmed) · Badharghat, Agartala · https://allevents.in/agartala/independence-day/200031180426353
-- **[Score 65] 2026-12-21 — Petuk Somabesh 2026 - Day 1** (confirmed) · Netaji Subhash Vidyaniketan Ground, Agartala · https://enewstime.in/tripura-news/petuk-somabesh-2026-agartala-food-festival-112074.html
-- **[Score 65] 2026-12-22 — Petuk Somabesh 2026 - Day 2** (confirmed) · Netaji Subhash Vidyaniketan Ground, Agartala · https://enewstime.in/tripura-news/petuk-somabesh-2026-agartala-food-festival-112074.html
-- **[Score 65] 2026-12-23 — Petuk Somabesh 2026 - Day 3** (confirmed) · Netaji Subhash Vidyaniketan Ground, Agartala · https://enewstime.in/tripura-news/petuk-somabesh-2026-agartala-food-festival-112074.html
-- **[Score 65] 2026-12-24 — Petuk Somabesh 2026 - Day 4** (confirmed) · Netaji Subhash Vidyaniketan Ground, Agartala · https://enewstime.in/tripura-news/petuk-somabesh-2026-agartala-food-festival-112074.html
-- **[Score 65] 2026-12-25 — Petuk Somabesh 2026 - Day 5** (confirmed) · Netaji Subhash Vidyaniketan Ground, Agartala · https://enewstime.in/tripura-news/petuk-somabesh-2026-agartala-food-festival-112074.html
-- **[Score 65] 2026-12-25 — Annual Kumbh Mela 2026** (confirmed) · Kumbh Kali Temple, Ranirbazar · https://www.tripurastarnews.com/annual-kumbh-mela-2026-to-be-held-at-ranirbazar-from-december-25-to-january-1/?utm_source=rss&utm_medium=rss&utm_campaign=annual-kumbh-mela-2026-to-be-held-at-ranirbazar-from-december-25-to-january-1
+- **[Score 85] 2027-01-03 — Unity Promo Fest 2026-27 (Kailashahar)** (confirmed) · Kailashahar, Unakoti District, Tripura · Artists: Neeti Mohan · https://tripurachronicle.in/local-news/unity-promo-fest-2026-27-to-be-held-in-kailashahar-on-january-3-bollywood-singer-neeti-mohan-to-perform-minister-reviews-prep/
+- **[Score 80] 2026-12-24 — FDFS KING - Shah Rukh Khan Movie Celebration** (confirmed) · SSR Cinemas Pvt. Ltd., Agartala · Artists: Shah Rukh Khan · https://allevents.in/agartala/fdfs-king-shahrukh-khan-movie/200031315362531
+- **[Score 80] 2027-01-10 — Voice Icons of Tripura Season 3** (confirmed) · Rabindra Bhawan, Town Hall, Agartala · https://allevents.in/agartala/voice-icons-of-tripura-season-3/4100031336702326
+- **[Score 70] 2026-12-20 — Unity Promo Fest - Vanghmun (Esther Hnamte Performance)** (confirmed) · Vanghmun Ground, Jampui Hills, Tripura · Artists: Esther Lalduhawmi Hnamte · https://enewstime.in/tripura-news/esther-hnamte-tripura-debut-unity-promo-fest-vanghmun-112040.html
+- **[Score 65] 2026-12-18 — 21st Regional SARAS Fair 2026** (confirmed) · Agartala, Tripura · https://www.tripurastarnews.com/tripura-gramin-bank-participates-in-21st-regional-saras-fair-2026/
+- **[Score 55] 2026-12-18 — Tripura Kaushal Mahotsav 2026** (confirmed) · Hapania International Fair Ground, Agartala · https://boroktimes.com/cm-manik-saha-inaugurates-tripura-kaushal-mahotsav-2026-in-agartala/
