@@ -1,18 +1,46 @@
 {
-  "generated_at": "2026-12-23T06:53:19",
-  "curated_by": "gemini:gemini-3.1-flash-lite",
-  "count": 3,
+  "generated_at": "2026-12-23T18:32:17",
+  "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+  "count": 13,
   "events": [
     {
-      "title": "King - First Day First Show Celebration",
-      "description": "Fan club celebration for the movie 'King' featuring cake cutting and fan gathering.",
+      "title": "Unity Promo Fest 2026-27 (Kailashahar) - Neeti Mohan Live",
+      "description": "Unakoti district's edition of the Unity Promo Fest showcasing local heritage and tourism, featuring a special live performance by Bollywood playback singer Neeti Mohan.",
+      "artists": "Neeti Mohan",
+      "date": "2027-01-03",
+      "end_date": null,
+      "time": null,
+      "venue": "Kailashahar, Unakoti District",
+      "scope": "tripura-state",
+      "category": "concert",
+      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-2026-27-to-be-held-in-kailashahar-on-january-3-bollywood-singer-neeti-mohan-to-perform-minister-reviews-prep/",
+      "domain": "tripurachronicle.in",
+      "tier": "local-news",
+      "sources": [
+        "tripurachronicle.in|https://tripurachronicle.in/local-news/unity-promo-fest-2026-27-to-be-held-in-kailashahar-on-january-3-bollywood-singer-neeti-mohan-to-perform-minister-reviews-prep/"
+      ],
+      "source_count": 1,
+      "poster_image": "https://tripurachronicle.in/media/2026/12/941192181_1766213251744862_8441209786551259738_n-1024x683.jpeg",
+      "origin": "gnews:unity-promo",
+      "suggested_status": "confirmed",
+      "priority": "high",
+      "reasons": [
+        " Announced by Minister Tinku Roy for January 3, 2027."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 85,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "First Day First Show Celebration: King (Shah Rukh Khan)",
+      "description": "A grand fan celebration for the release of Shah Rukh Khan's movie 'King', featuring a cake-cutting ceremony, posters, and fan meetups by SRK Universe Tripura Chapter.",
       "artists": "Shah Rukh Khan",
       "date": "2026-12-24",
       "end_date": null,
       "time": "08:30",
       "venue": "SSR Cinemas Pvt. Ltd., Agartala",
       "scope": "agartala",
-      "category": "community",
+      "category": "youth",
       "url": "https://allevents.in/agartala/fdfs-king-shahrukh-khan-movie/200031315362531",
       "domain": "allevents.in",
       "tier": "aggregator",
@@ -24,17 +52,47 @@
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "priority": "normal",
-      "reasons": [],
-      "curated_by": "gemini:gemini-3.1-flash-lite",
+      "reasons": [
+        "FDFS movie fan event scheduled for December 24, 2026."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
       "status": "pending_human_approval"
     },
     {
-      "title": "Blood Donation Camp",
-      "description": "Community blood donation drive.",
+      "title": "45th Agartala Book Fair 2027",
+      "description": "The 14-day annual literary celebration commemorating the 150th birth anniversary of Sarat Chandra Chattopadhyay, featuring publishers, book stalls, and cultural events.",
+      "artists": "",
+      "date": "2027-01-04",
+      "end_date": "2027-01-17",
+      "time": null,
+      "venue": "International Fair Ground, Hapania, Agartala",
+      "scope": "agartala",
+      "category": "cultural",
+      "url": "https://firstdespatch.com/fdn/45th-agartala-book-fair-2027-to-begin-january-4-11-awards-announced-31377.html",
+      "domain": "firstdespatch.com",
+      "tier": "local-news",
+      "sources": [
+        "firstdespatch.com|https://firstdespatch.com/fdn/45th-agartala-book-fair-2027-to-begin-january-4-11-awards-announced-31377.html"
+      ],
+      "source_count": 1,
+      "poster_image": "https://firstdespatch.com/Media/NewsImages/31377.jpg",
+      "origin": "gnews:book-fair",
+      "suggested_status": "confirmed",
+      "priority": "high",
+      "reasons": [
+        "Official committee announcement sets the fair from Jan 4 to Jan 17, 2027."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Blood Donation Camp at ILS Hospital Indranagar",
+      "description": "Community health initiative organized for blood donation.",
       "artists": "",
       "date": "2027-01-05",
-      "end_date": null,
+      "end_date": "2027-01-05",
       "time": "09:30",
       "venue": "Blood Bank, ILS Hospital, Indranagar, Agartala",
       "scope": "agartala",
@@ -50,19 +108,21 @@
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "priority": "normal",
-      "reasons": [],
-      "curated_by": "gemini:gemini-3.1-flash-lite",
+      "reasons": [
+        "Charitable camp scheduled for January 5, 2027."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
       "status": "pending_human_approval"
     },
     {
       "title": "Voice Icons of Tripura Season 3",
-      "description": "Musical competition to crown the next Voice Icon of Tripura.",
+      "description": "A musical singing competition showcasing emerging musical talent from across Tripura, organized by Manju Welfare Society.",
       "artists": "",
       "date": "2027-01-10",
-      "end_date": null,
+      "end_date": "2027-01-10",
       "time": "13:00",
-      "venue": "Rabindra Bhawan, Agartala",
+      "venue": "Rabindra Bhawan, Town Hall, Agartala",
       "scope": "agartala",
       "category": "concert",
       "url": "https://allevents.in/agartala/voice-icons-of-tripura-season-3/4100031336702326",
@@ -76,9 +136,235 @@
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "priority": "normal",
-      "reasons": [],
-      "curated_by": "gemini:gemini-3.1-flash-lite",
+      "reasons": [
+        "Ticketing and venue details confirmed for January 10, 2027."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Maha Shivaratri Celebrations",
+      "description": "Vibrant annual Hindu festival celebrating Lord Shiva with devotional rituals and community gatherings.",
+      "artists": "",
+      "date": "2027-03-06",
+      "end_date": null,
+      "time": "00:00",
+      "venue": "Udaipur City, near Agartala",
+      "scope": "tripura-state",
+      "category": "festival",
+      "url": "https://allevents.in/agartala/maha-shivaratri/200031231595528",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "sources": [
+        "allevents.in|https://allevents.in/agartala/maha-shivaratri/200031231595528"
+      ],
+      "source_count": 1,
+      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8zNDM5NzU0MjRmYjc2NjYwMGZiNTM4NTcxMzBjODA1NzQyYjdkMWIzNGE5MjQ2N2Q5YmY4Y2UwMGI3OWNkMGQzLXJpbWctdzEyMDAtaDE1OTktZGNmOGY4ZjgtZ21pcj92PTE3OTc5ODc1OTQ.avif",
+      "origin": "direct-jsonld",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Traditional festival date for March 6, 2027."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Little Millennium Preschool Independence Day Celebration",
+      "description": "Special patriotic children's program featuring music, dance, and cultural performances by the students of Little Millennium Badharghat.",
+      "artists": "",
+      "date": "2027-08-15",
+      "end_date": null,
+      "time": "07:30",
+      "venue": "Badharghat, Agartala",
+      "scope": "agartala",
+      "category": "cultural",
+      "url": "https://allevents.in/agartala/independence-day/200031180426353",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "sources": [
+        "allevents.in|https://allevents.in/agartala/independence-day/200031180426353"
+      ],
+      "source_count": 1,
+      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Independence+day+&date=Sun+Jul+04+2027+at+07%3A30+am&bg=4",
+      "origin": "direct-jsonld",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "School celebration event for Independence Day (correcting aggregator date error 2027-07-04 to 2027-08-15 as per excerpt)."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Northeast Bharat Expo – Unnati Ka Sankalp 2026",
+      "description": "A three-day mega exhibition celebrating PM Narendra Modi's public life journey and showcasing regional industrial, cultural, and technological potential.",
+      "artists": "",
+      "date": "2026-12-20",
+      "end_date": "2026-12-22",
+      "time": null,
+      "venue": "Swami Vivekananda Maidan, Agartala",
+      "scope": "agartala",
+      "category": "fair",
+      "url": "https://newsonair.gov.in/tripura-northeast-bharat-expo-2026-concludes-in-agartala/",
+      "domain": "newsonair.gov.in",
+      "tier": "official-venue/govt",
+      "sources": [
+        "newsonair.gov.in|https://newsonair.gov.in/tripura-northeast-bharat-expo-2026-concludes-in-agartala/"
+      ],
+      "source_count": 1,
+      "poster_image": "",
+      "origin": "gnews:newsonair",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Concluded on December 22-23, 2026."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 75,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Mariamnagar Christmas Celebrations & Fair",
+      "description": "Annual Christmas celebrations featuring midnight mass, special services, cake-cutting ceremonies, and a community Christmas fair at the historic Queen of Peace Catholic Church.",
+      "artists": "",
+      "date": "2026-12-24",
+      "end_date": "2026-12-25",
+      "time": "23:00",
+      "venue": "Queen of Peace Catholic Church, Mariamnagar, Agartala",
+      "scope": "agartala",
+      "category": "festival",
+      "url": "https://nenow.in/north-east-news/tripura/the-mini-portugal-in-tripura-decked-up-for-christmas-celebrations.html",
+      "domain": "nenow.in",
+      "tier": "local-news",
+      "sources": [
+        "nenow.in|https://nenow.in/north-east-news/tripura/the-mini-portugal-in-tripura-decked-up-for-christmas-celebrations.html"
+      ],
+      "source_count": 1,
+      "poster_image": "https://nenow.in/wp-content/uploads/2026/12/Untitled-Design-2026-12-23T172239.131.jpg",
+      "origin": "rss:nenow-rss",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Scheduled for December 24 and 25, 2026."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 70,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Third Reverse Buyer-Seller Meet (RBSM 3.0)",
+      "description": "Exhibition and business networking event connecting local manufacturers of traditional handlooms, Queen pineapples, and forest products with national buyers.",
+      "artists": "",
+      "date": "2026-12-22",
+      "end_date": null,
+      "time": null,
+      "venue": "Hapania International Fair Ground, Agartala",
+      "scope": "agartala",
+      "category": "fair",
+      "url": "https://enewstime.in/tripura-news/tripura-indigenous-products-wider-markets-rbsm-3-112174.html",
+      "domain": "enewstime.in",
+      "tier": "local-news",
+      "sources": [
+        "enewstime.in|https://enewstime.in/tripura-news/tripura-indigenous-products-wider-markets-rbsm-3-112174.html"
+      ],
+      "source_count": 1,
+      "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/Reverse-Buyer-Seller-Meet-3.jpg",
+      "origin": "rss:enewstime-rss",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Inaugurated on December 22, 2026."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 65,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Sipahijala District-level ATMA Farmers' Fair",
+      "description": "A two-day agricultural fair organized on National Farmers' Day to promote modern farming, alternative crops, and agricultural development.",
+      "artists": "",
+      "date": "2026-12-23",
+      "end_date": "2026-12-24",
+      "time": null,
+      "venue": "Nabadwip Chandra Institute, Sonamura",
+      "scope": "tripura-state",
+      "category": "fair",
+      "url": "https://firstdespatch.com/fdn/kishor-barman-inaugurates-two-day-atma-farmers-fair-in-sonamura-on-national-farmers-day-31378.html",
+      "domain": "firstdespatch.com",
+      "tier": "local-news",
+      "sources": [
+        "firstdespatch.com|https://firstdespatch.com/fdn/kishor-barman-inaugurates-two-day-atma-farmers-fair-in-sonamura-on-national-farmers-day-31378.html"
+      ],
+      "source_count": 1,
+      "poster_image": "https://firstdespatch.com/Media/NewsImages/31378.jpg",
+      "origin": "gnews:book-fair",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Inaugurated on December 23, 2026."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 65,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Forest Carnival & Tring Festival 2026",
+      "description": "Tripura's first-ever Forest Carnival and Tring Festival celebrating indigenous culture, traditional Gairing structures, and forest conservation under the theme 'One Forest, Many Communities.'",
+      "artists": "",
+      "date": "2026-12-21",
+      "end_date": "2026-12-22",
+      "time": "16:30",
+      "venue": "APC Playground, Bholagiri, Agartala",
+      "scope": "agartala",
+      "category": "cultural",
+      "url": "https://boroktimes.com/tripuras-first-ever-forest-carnival-tring-festival-2026-begins-in-agartala/",
+      "domain": "boroktimes.com",
+      "tier": "other-web",
+      "sources": [
+        "boroktimes.com|https://boroktimes.com/tripuras-first-ever-forest-carnival-tring-festival-2026-begins-in-agartala/"
+      ],
+      "source_count": 1,
+      "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/8.jpg",
+      "origin": "gnews:concert",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Held on December 21-22, 2026."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 60,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Tripura Kaushal Mahotsav 2026",
+      "description": "A mega job fair and skill development recruitment event featuring over 50 employers and registered job seekers, inaugurated by Chief Minister Dr. Manik Saha.",
+      "artists": "",
+      "date": "2026-12-18",
+      "end_date": null,
+      "time": null,
+      "venue": "Hapania International Fair Ground, Agartala",
+      "scope": "agartala",
+      "category": "youth",
+      "url": "https://boroktimes.com/cm-manik-saha-inaugurates-tripura-kaushal-mahotsav-2026-in-agartala/",
+      "domain": "boroktimes.com",
+      "tier": "other-web",
+      "sources": [
+        "boroktimes.com|https://boroktimes.com/cm-manik-saha-inaugurates-tripura-kaushal-mahotsav-2026-in-agartala/"
+      ],
+      "source_count": 1,
+      "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/57.jpg",
+      "origin": "gnews:events",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Event successfully inaugurated on December 18, 2026."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 55,
       "status": "pending_human_approval"
     }
   ]

@@ -1,16 +1,34 @@
 {
-  "generated_at": "2026-12-23T06:53:06",
+  "generated_at": "2026-12-23T18:32:01",
   "health": {
     "news.google.com": {
-      "attempts": 89,
-      "ok": 89,
-      "errors": [],
+      "attempts": 88,
+      "ok": 73,
+      "errors": [
+        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20show%20tickets&hl=en-IN&gl=IN&ceid=IN:en",
+        "HTTP 429 https://news.google.com/rss/search?q=Rabindra%20Bhawan%20Agartala%20programme&hl=en-IN&gl=",
+        "HTTP 429 https://news.google.com/rss/articles/CBMikgFBVV95cUxQMkZYVFJkWFRCR25TaHJ1QU1yRDMyLU93VDZUT",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaWpHcWFzdExaX0RfSFBva2Q2UzBDOGxNYnote",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi5wJBVV95cUxQclRuLUx3dW9uaDZ0LW84OF93SWc1SkM0Nlp1W",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1ZWdllSYndfZzY0UVhWTkhoRDVyRmFxc1NhZ",
+        "HTTP 429 https://news.google.com/rss/articles/CBMirAFBVV95cUxPdkxGQzZMRUZaWjZLS2Y1QUVrWDY3NV9Sek5zd",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZHBaY3pUVVRfZEhYa2ZiMGJEMHRJajRjSjRnV",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiswJBVV95cUxQYUNsTnI3OEdscF9rM1RjZXVWd1p0MVZfSFJhd",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZHBaY3pUVVRfZEhYa2ZiMGJEMHRJajRjSjRnV",
+        "HTTP 429 https://news.google.com/rss/articles/CBMic0FVX3lxTE1RZms1MXJCZlVoakllT0J5N3REQmRqR2ZWOVpCe",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE5wQ01JVXBfSklSWG1EcmhBeV9WZ0J3YnpyekVxc",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiakFVX3lxTE9QOVgzU3Z5UWEyQzhHY3BKMUlUWEN1NW5HSHBNR",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWUxVmVjTmRpdnB1VEs1TC1WZU9pZFFHQVdxN",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiakFVX3lxTE9QOVgzU3Z5UWEyQzhHY3BKMUlUWEN1NW5HSHBNR"
+      ],
       "statuses": [
+        429,
         200,
         200,
         200,
         200,
         200,
+        429,
         200,
         200,
         200,
@@ -21,6 +39,7 @@
         200,
         200,
         200,
+        429,
         200,
         200,
         200,
@@ -38,12 +57,14 @@
         200,
         200,
         200,
+        429,
         200,
         200,
         200,
         200,
         200,
         200,
+        429,
         200,
         200,
         200,
@@ -53,6 +74,8 @@
         200,
         200,
         200,
+        429,
+        429,
         200,
         200,
         200,
@@ -61,8 +84,13 @@
         200,
         200,
         200,
+        429,
+        429,
+        429,
         200,
         200,
+        429,
+        429,
         200,
         200,
         200,
@@ -77,22 +105,9 @@
         200,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
+        429,
+        429,
+        429,
         200,
         200
       ]
@@ -116,21 +131,12 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 4,
-      "ok": 4,
+      "attempts": 3,
+      "ok": 3,
       "errors": [],
       "statuses": [
         200,
         200,
-        200,
-        200
-      ]
-    },
-    "tripurastarnews.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
         200
       ]
     },
@@ -143,6 +149,15 @@
       ]
     },
     "nenow.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -160,11 +175,12 @@
         200
       ]
     },
-    "newsonair.gov.in": {
-      "attempts": 3,
-      "ok": 3,
+    "firstdespatch.com": {
+      "attempts": 4,
+      "ok": 4,
       "errors": [],
       "statuses": [
+        200,
         200,
         200,
         200
@@ -182,7 +198,7 @@
         200
       ]
     },
-    "firstdespatch.com": {
+    "tripurachronicle.in": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -191,7 +207,7 @@
         200
       ]
     },
-    "tripurachronicle.in": {
+    "www.sentinelassam.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -199,10 +215,23 @@
         200
       ]
     },
+    "newsonair.gov.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
     "allevents.in": {
       "attempts": 36,
-      "ok": 36,
-      "errors": [],
+      "ok": 33,
+      "errors": [
+        "HTTP 410 https://allevents.in/agartala/fishing-special/200030802851946",
+        "HTTP 410 https://allevents.in/agartala/da-biraj/200030766936213",
+        "HTTP 410 https://allevents.in/agartala/fishing-special/200030802851946?ref=faq"
+      ],
       "statuses": [
         200,
         200,
@@ -218,6 +247,9 @@
         200,
         200,
         200,
+        410,
+        200,
+        410,
         200,
         200,
         200,
@@ -231,10 +263,7 @@
         200,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
+        410,
         200,
         200,
         200,
@@ -252,14 +281,6 @@
         403
       ]
     },
-    "insider.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "www.eventbrite.com": {
       "attempts": 1,
       "ok": 0,
@@ -268,6 +289,14 @@
       ],
       "statuses": [
         405
+      ]
+    },
+    "insider.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
       ]
     },
     "tripuratourism.gov.in": {
@@ -301,65 +330,7 @@
         200
       ]
     },
-    "www.spectrum.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.spectrum.com/?msockid=1cdf75b0dafc6b342bf36d88db9f6a99",
-        "HTTP 403 https://www.spectrum.com/contact-spectrum?msockid=1cdf75b0dafc6b342bf36d88db9f6a99"
-      ],
-      "statuses": [
-        403,
-        403
-      ]
-    },
-    "www.spectrum.net": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "customers.spectrum.com": {
-      "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://customers.spectrum.com/customer-portal/login",
-        "HTTP 403 https://customers.spectrum.com/customer-portal"
-      ],
-      "statuses": [
-        403,
-        403
-      ]
-    },
-    "watch.spectrum.net": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "mail3.spectrum.net": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "internet.spectrum.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://internet.spectrum.com/"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "zee-scoot.itch.io": {
+    "www.regionalonehealth.org": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -368,7 +339,33 @@
         200
       ]
     },
-    "itch.io": {
+    "regionalonehealth.goredde.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "npiprofile.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://npiprofile.com/npi/1144213117"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.uthsc.edu": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "krillion.io": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -377,49 +374,83 @@
         200
       ]
     },
-    "turbowarp.org": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.dimod.org": {
+    "www.facebook.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 502 https://www.dimod.org/Epic_Mariano/pizza-tower-gba-in-dimod-test"
+        "HTTP 400 https://www.facebook.com/RegOneHealthFDN/"
       ],
       "statuses": [
-        502
+        400
       ]
     },
-    "weather.com": {
+    "www.krillion.org": {
       "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://weather.com/us/texas/city/highlands/tenday",
-        "HTTP 403 https://weather.com/us/texas/city/highlands/today"
-      ],
+      "ok": 2,
+      "errors": [],
       "statuses": [
-        403,
-        403
+        200,
+        200
       ]
     },
-    "www.accuweather.com": {
+    "krillion.to": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "doctor.webmd.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "krillion.cc": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.blog.bronners.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "RemoteDisconnected: Remote end closed connection without response https://www.blog.bronners.com/diy-funny-face-game-blindfold/"
+      ],
+      "statuses": []
+    },
+    "krillion-game.org": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "krillion.game": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.tiktok.com": {
       "attempts": 2,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.accuweather.com/en/us/highlands/77562/hourly-weather-forecast/2103491",
-        "HTTP 403 https://www.accuweather.com/en/us/highlands/77562/weather-radar/2103491"
-      ],
+      "ok": 2,
+      "errors": [],
       "statuses": [
-        403,
-        403
+        200,
+        200
       ]
     },
-    "gamebanana.com": {
+    "store.steampowered.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -427,7 +458,7 @@
         200
       ]
     },
-    "www.snokido.com": {
+    "en.kogei-japonica.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -435,15 +466,13 @@
         200
       ]
     },
-    "www.wunderground.com": {
+    "health.usnews.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.wunderground.com/weather/us/tx/highlands/77562"
+        "TimeoutError: The read operation timed out https://health.usnews.com/best-hospitals/area/tn/regional-medical-center-at-memp"
       ],
-      "statuses": [
-        403
-      ]
+      "statuses": []
     }
   }
 }
