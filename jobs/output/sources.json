@@ -1,45 +1,11 @@
 {
-  "generated_at": "2026-12-22T07:17:53",
+  "generated_at": "2026-12-23T06:53:06",
   "health": {
     "news.google.com": {
-      "attempts": 123,
-      "ok": 123,
+      "attempts": 89,
+      "ok": 89,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -150,15 +116,29 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 6,
-      "ok": 6,
+      "attempts": 4,
+      "ok": 4,
       "errors": [],
       "statuses": [
         200,
         200,
         200,
-        200,
-        200,
+        200
+      ]
+    },
+    "tripurastarnews.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "tripuratimes.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
         200
       ]
     },
@@ -170,30 +150,12 @@
         200
       ]
     },
-    "tripuratimes.com": {
-      "attempts": 2,
-      "ok": 1,
-      "errors": [
-        "HTTP 403 https://tripuratimes.com/ttimes/vacant-teaching-posts-tripura-hc-asks-officials-to-show-ca"
-      ],
+    "boroktimes.com": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
       "statuses": [
         200,
-        403
-      ]
-    },
-    "tripurastarnews.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "boroktimes.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
         200,
         200
       ]
@@ -208,14 +170,16 @@
         200
       ]
     },
-    "timesofindia.indiatimes.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://timesofindia.indiatimes.com/city/guwahati/tripura-hc-issues-show-cause-notices-to-"
-      ],
+    "www.tripurastarnews.com": {
+      "attempts": 5,
+      "ok": 5,
+      "errors": [],
       "statuses": [
-        403
+        200,
+        200,
+        200,
+        200,
+        200
       ]
     },
     "firstdespatch.com": {
@@ -228,28 +192,19 @@
       ]
     },
     "tripurachronicle.in": {
-      "attempts": 2,
-      "ok": 2,
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
-        200
-      ]
-    },
-    "www.tripurastarnews.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
         200
       ]
     },
     "allevents.in": {
-      "attempts": 35,
-      "ok": 35,
+      "attempts": 36,
+      "ok": 36,
       "errors": [],
       "statuses": [
+        200,
         200,
         200,
         200,
@@ -297,6 +252,14 @@
         403
       ]
     },
+    "insider.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
     "www.eventbrite.com": {
       "attempts": 1,
       "ok": 0,
@@ -305,14 +268,6 @@
       ],
       "statuses": [
         405
-      ]
-    },
-    "insider.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
       ]
     },
     "tripuratourism.gov.in": {
@@ -346,51 +301,19 @@
         200
       ]
     },
-    "www.vancebrooksfuneralhome.net": {
-      "attempts": 8,
+    "www.spectrum.com": {
+      "attempts": 2,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/obituary-listings?page=1",
-        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Raymond-Royce-Fowler?obId=48572923",
-        "HTTP 403 https://www.vancebrooksfuneralhome.net/",
-        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Linda-Stephens?obId=48591087",
-        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Craig-Sterling-Corcoran?obId=48379327",
-        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Alice-Marguriete-Purcell?obId=48379393",
-        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/William-Roy-Rosso?obId=48379040",
-        "HTTP 403 https://www.vancebrooksfuneralhome.net/obituaries/Faye-Harden-Hatcher?obId=48576703"
+        "HTTP 403 https://www.spectrum.com/?msockid=1cdf75b0dafc6b342bf36d88db9f6a99",
+        "HTTP 403 https://www.spectrum.com/contact-spectrum?msockid=1cdf75b0dafc6b342bf36d88db9f6a99"
       ],
       "statuses": [
-        403,
-        403,
-        403,
-        403,
-        403,
-        403,
         403,
         403
       ]
     },
-    "www.celebritynetworth.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.celebritynetworth.com/richest-celebrities/singers/frankie-valli-net-worth/"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "celebsindepth.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://celebsindepth.com/frankie-valli-dies-at-92/"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.aol.com": {
+    "www.spectrum.net": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -398,7 +321,45 @@
         200
       ]
     },
-    "obsproject.com": {
+    "customers.spectrum.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://customers.spectrum.com/customer-portal/login",
+        "HTTP 403 https://customers.spectrum.com/customer-portal"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "watch.spectrum.net": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "mail3.spectrum.net": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "internet.spectrum.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://internet.spectrum.com/"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "zee-scoot.itch.io": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -407,7 +368,16 @@
         200
       ]
     },
-    "www.merca20.com": {
+    "itch.io": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "turbowarp.org": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -415,17 +385,41 @@
         200
       ]
     },
-    "hollywoodlife.com": {
+    "www.dimod.org": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://hollywoodlife.com/feature/frankie-valli-net-worth-5591638/"
+        "HTTP 502 https://www.dimod.org/Epic_Mariano/pizza-tower-gba-in-dimod-test"
       ],
       "statuses": [
+        502
+      ]
+    },
+    "weather.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://weather.com/us/texas/city/highlands/tenday",
+        "HTTP 403 https://weather.com/us/texas/city/highlands/today"
+      ],
+      "statuses": [
+        403,
         403
       ]
     },
-    "www.iheart.com": {
+    "www.accuweather.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.accuweather.com/en/us/highlands/77562/hourly-weather-forecast/2103491",
+        "HTTP 403 https://www.accuweather.com/en/us/highlands/77562/weather-radar/2103491"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "gamebanana.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -433,7 +427,7 @@
         200
       ]
     },
-    "www.yahoo.com": {
+    "www.snokido.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -441,46 +435,14 @@
         200
       ]
     },
-    "www.the-express.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "en.mediamass.net": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.oregonlive.com": {
+    "www.wunderground.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.oregonlive.com/pacific-northwest-news/2026/12/seattle-storm-closes-airport-run"
+        "HTTP 403 https://www.wunderground.com/weather/us/tx/highlands/77562"
       ],
       "statuses": [
         403
-      ]
-    },
-    "www.wftv.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "kahawatungu.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
       ]
     }
   }

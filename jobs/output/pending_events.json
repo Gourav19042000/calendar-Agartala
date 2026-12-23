@@ -1,46 +1,18 @@
 {
-  "generated_at": "2026-12-22T07:18:07",
-  "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-  "count": 6,
+  "generated_at": "2026-12-23T06:53:19",
+  "curated_by": "gemini:gemini-3.1-flash-lite",
+  "count": 3,
   "events": [
     {
-      "title": "Unity Promo Fest 2026-27 (Kailashahar)",
-      "description": "Unakoti district's Unity Promo Fest featuring a grand live performance by Bollywood playback singer Neeti Mohan.",
-      "artists": "Neeti Mohan",
-      "date": "2027-01-03",
-      "end_date": null,
-      "time": null,
-      "venue": "Kailashahar, Unakoti District, Tripura",
-      "scope": "tripura-state",
-      "category": "concert",
-      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-2026-27-to-be-held-in-kailashahar-on-january-3-bollywood-singer-neeti-mohan-to-perform-minister-reviews-prep/",
-      "domain": "tripurachronicle.in",
-      "tier": "local-news",
-      "sources": [
-        "tripurachronicle.in|https://tripurachronicle.in/local-news/unity-promo-fest-2026-27-to-be-held-in-kailashahar-on-january-3-bollywood-singer-neeti-mohan-to-perform-minister-reviews-prep/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://tripurachronicle.in/media/2026/12/941192181_1766213251744862_8441209786551259738_n-1024x683.jpeg",
-      "origin": "gnews:unity-promo",
-      "suggested_status": "confirmed",
-      "priority": "high",
-      "reasons": [
-        "Announced officially by Minister Tinku Roy for January 3, 2027."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 85,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "FDFS KING - Shah Rukh Khan Movie Celebration",
-      "description": "First Day First Show fan celebration for Shah Rukh Khan's upcoming movie 'KING', organized by SRK Universe Tripura Chapter with cake-cutting and fan gatherings.",
+      "title": "King - First Day First Show Celebration",
+      "description": "Fan club celebration for the movie 'King' featuring cake cutting and fan gathering.",
       "artists": "Shah Rukh Khan",
       "date": "2026-12-24",
       "end_date": null,
       "time": "08:30",
       "venue": "SSR Cinemas Pvt. Ltd., Agartala",
       "scope": "agartala",
-      "category": "youth",
+      "category": "community",
       "url": "https://allevents.in/agartala/fdfs-king-shahrukh-khan-movie/200031315362531",
       "domain": "allevents.in",
       "tier": "aggregator",
@@ -52,21 +24,45 @@
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "priority": "normal",
-      "reasons": [
-        "Direct event listing with precise ticketing and venue details."
+      "reasons": [],
+      "curated_by": "gemini:gemini-3.1-flash-lite",
+      "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Blood Donation Camp",
+      "description": "Community blood donation drive.",
+      "artists": "",
+      "date": "2027-01-05",
+      "end_date": null,
+      "time": "09:30",
+      "venue": "Blood Bank, ILS Hospital, Indranagar, Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://allevents.in/agartala/blood-donation-camp-at-zonal-general-hospital-tezu/200031341307758",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "sources": [
+        "allevents.in|https://allevents.in/agartala/blood-donation-camp-at-zonal-general-hospital-tezu/200031341307758"
       ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "source_count": 1,
+      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82NTA5NGNjNzVlYjA0ODJiZWE0M2FkYzIzMjQ5NjI3MjJiNDY1YjdlNTdjZjc3NjU0NTRkMTc3YzM0YjRlMjJmLXJpbWctdzk2MC1oOTMzLWRjZjhmOGY4LWdtaXI_dj0xNzk3ODExNDk3.avif",
+      "origin": "direct-jsonld",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [],
+      "curated_by": "gemini:gemini-3.1-flash-lite",
       "score": 80,
       "status": "pending_human_approval"
     },
     {
       "title": "Voice Icons of Tripura Season 3",
-      "description": "A musical evening and singing competition bringing together talented voices of Tripura to compete for the ultimate title, organized by Manju Welfare Society.",
+      "description": "Musical competition to crown the next Voice Icon of Tripura.",
       "artists": "",
       "date": "2027-01-10",
-      "end_date": "2027-01-10",
+      "end_date": null,
       "time": "13:00",
-      "venue": "Rabindra Bhawan, Town Hall, Agartala",
+      "venue": "Rabindra Bhawan, Agartala",
       "scope": "agartala",
       "category": "concert",
       "url": "https://allevents.in/agartala/voice-icons-of-tripura-season-3/4100031336702326",
@@ -80,95 +76,9 @@
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "priority": "normal",
-      "reasons": [
-        "Verified event ticket listing with specific date and venue."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "reasons": [],
+      "curated_by": "gemini:gemini-3.1-flash-lite",
       "score": 80,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Unity Promo Fest - Vanghmun (Esther Hnamte Performance)",
-      "description": "Cultural celebration and tourism promotion event featuring a special debut performance by child prodigy Esther Lalduhawmi Hnamte.",
-      "artists": "Esther Lalduhawmi Hnamte",
-      "date": "2026-12-20",
-      "end_date": null,
-      "time": null,
-      "venue": "Vanghmun Ground, Jampui Hills, Tripura",
-      "scope": "tripura-state",
-      "category": "cultural",
-      "url": "https://enewstime.in/tripura-news/esther-hnamte-tripura-debut-unity-promo-fest-vanghmun-112040.html",
-      "domain": "enewstime.in",
-      "tier": "local-news",
-      "sources": [
-        "enewstime.in|https://enewstime.in/tripura-news/esther-hnamte-tripura-debut-unity-promo-fest-vanghmun-112040.html"
-      ],
-      "source_count": 1,
-      "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/Esther-Hnamte.jpg",
-      "origin": "gnews:show",
-      "suggested_status": "confirmed",
-      "priority": "normal",
-      "reasons": [
-        "Successfully held on December 20, 2026."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 70,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "21st Regional SARAS Fair 2026",
-      "description": "Annual rural livelihood fair featuring over 350 stalls showcasing traditional craftsmanship, entrepreneurship, and cultural heritage.",
-      "artists": "",
-      "date": "2026-12-18",
-      "end_date": "2026-12-29",
-      "time": null,
-      "venue": "Agartala, Tripura",
-      "scope": "agartala",
-      "category": "fair",
-      "url": "https://www.tripurastarnews.com/tripura-gramin-bank-participates-in-21st-regional-saras-fair-2026/",
-      "domain": "tripurastarnews.com",
-      "tier": "local-news",
-      "sources": [
-        "tripurastarnews.com|https://www.tripurastarnews.com/tripura-gramin-bank-participates-in-21st-regional-saras-fair-2026/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-6.17.02-PM.jpeg",
-      "origin": "gnews:book-fair",
-      "suggested_status": "confirmed",
-      "priority": "normal",
-      "reasons": [
-        "Fair is ongoing from December 18 to December 29, 2026."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 65,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Tripura Kaushal Mahotsav 2026",
-      "description": "A mega job fair and skill development recruitment event featuring over 50 employers and thousands of registered job seekers.",
-      "artists": "",
-      "date": "2026-12-18",
-      "end_date": null,
-      "time": null,
-      "venue": "Hapania International Fair Ground, Agartala",
-      "scope": "agartala",
-      "category": "youth",
-      "url": "https://boroktimes.com/cm-manik-saha-inaugurates-tripura-kaushal-mahotsav-2026-in-agartala/",
-      "domain": "boroktimes.com",
-      "tier": "other-web",
-      "sources": [
-        "boroktimes.com|https://boroktimes.com/cm-manik-saha-inaugurates-tripura-kaushal-mahotsav-2026-in-agartala/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/57.jpg",
-      "origin": "gnews:events",
-      "suggested_status": "confirmed",
-      "priority": "normal",
-      "reasons": [
-        "Inaugurated by the Chief Minister on December 18, 2026."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 55,
       "status": "pending_human_approval"
     }
   ]
