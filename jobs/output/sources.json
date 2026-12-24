@@ -1,70 +1,33 @@
 {
-  "generated_at": "2026-12-23T18:32:01",
+  "generated_at": "2026-12-24T07:00:21",
   "health": {
     "news.google.com": {
-      "attempts": 88,
-      "ok": 73,
+      "attempts": 62,
+      "ok": 47,
       "errors": [
-        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20show%20tickets&hl=en-IN&gl=IN&ceid=IN:en",
-        "HTTP 429 https://news.google.com/rss/search?q=Rabindra%20Bhawan%20Agartala%20programme&hl=en-IN&gl=",
-        "HTTP 429 https://news.google.com/rss/articles/CBMikgFBVV95cUxQMkZYVFJkWFRCR25TaHJ1QU1yRDMyLU93VDZUT",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaWpHcWFzdExaX0RfSFBva2Q2UzBDOGxNYnote",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHdITXMtN09GUDkzeGdpUkYwZmdjbjNpRXcxR",
+        "HTTP 429 https://news.google.com/rss/articles/CBMimgFBVV95cUxONFZ6dkRvcTI2NGJPRldCSHBUT2NSWGUtYXlwY",
         "HTTP 429 https://news.google.com/rss/articles/CBMi5wJBVV95cUxQclRuLUx3dW9uaDZ0LW84OF93SWc1SkM0Nlp1W",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi5wJBVV95cUxQclRuLUx3dW9uaDZ0LW84OF93SWc1SkM0Nlp1W",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa3AyX0VBOFo2TTdiU016b2pnSW4wanlDeHJSX",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa3AyX0VBOFo2TTdiU016b2pnSW4wanlDeHJSX",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMDFkNng4emVZZXNIbWRrZkJWRjJ2TzBESGVIN",
         "HTTP 429 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1ZWdllSYndfZzY0UVhWTkhoRDVyRmFxc1NhZ",
-        "HTTP 429 https://news.google.com/rss/articles/CBMirAFBVV95cUxPdkxGQzZMRUZaWjZLS2Y1QUVrWDY3NV9Sek5zd",
-        "HTTP 429 https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZHBaY3pUVVRfZEhYa2ZiMGJEMHRJajRjSjRnV",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiswJBVV95cUxQYUNsTnI3OEdscF9rM1RjZXVWd1p0MVZfSFJhd",
-        "HTTP 429 https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZHBaY3pUVVRfZEhYa2ZiMGJEMHRJajRjSjRnV",
-        "HTTP 429 https://news.google.com/rss/articles/CBMic0FVX3lxTE1RZms1MXJCZlVoakllT0J5N3REQmRqR2ZWOVpCe",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMDFkNng4emVZZXNIbWRrZkJWRjJ2TzBESGVIN",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1ZWdllSYndfZzY0UVhWTkhoRDVyRmFxc1NhZ",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGRnMGRNcDZiaVVvY2ZUVy1TakpxTGtuWmZKW",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGRnMGRNcDZiaVVvY2ZUVy1TakpxTGtuWmZKW",
         "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE5wQ01JVXBfSklSWG1EcmhBeV9WZ0J3YnpyekVxc",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiakFVX3lxTE9QOVgzU3Z5UWEyQzhHY3BKMUlUWEN1NW5HSHBNR",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWUxVmVjTmRpdnB1VEs1TC1WZU9pZFFHQVdxN",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiakFVX3lxTE9QOVgzU3Z5UWEyQzhHY3BKMUlUWEN1NW5HSHBNR"
+        "HTTP 429 https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZHBaY3pUVVRfZEhYa2ZiMGJEMHRJajRjSjRnV",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE5wQ01JVXBfSklSWG1EcmhBeV9WZ0J3YnpyekVxc"
       ],
       "statuses": [
-        429,
-        200,
-        200,
-        200,
-        200,
-        200,
-        429,
         200,
         200,
         200,
         200,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        429,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        429,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        429,
         200,
         200,
         200,
@@ -85,22 +48,19 @@
         200,
         200,
         429,
+        200,
+        200,
+        200,
+        200,
         429,
-        429,
         200,
         200,
         429,
+        200,
+        200,
+        200,
+        200,
         429,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -109,7 +69,21 @@
         429,
         429,
         200,
-        200
+        200,
+        200,
+        429,
+        200,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        429,
+        429,
+        429
       ]
     },
     "northeasttoday.in": {
@@ -131,11 +105,10 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 3,
-      "ok": 3,
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
-        200,
         200,
         200
       ]
@@ -149,11 +122,10 @@
       ]
     },
     "nenow.in": {
-      "attempts": 2,
-      "ok": 2,
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
         200
       ]
     },
@@ -175,39 +147,7 @@
         200
       ]
     },
-    "firstdespatch.com": {
-      "attempts": 4,
-      "ok": 4,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200,
-        200
-      ]
-    },
-    "www.tripurastarnews.com": {
-      "attempts": 5,
-      "ok": 5,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200
-      ]
-    },
     "tripurachronicle.in": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "www.sentinelassam.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -215,7 +155,7 @@
         200
       ]
     },
-    "newsonair.gov.in": {
+    "firstdespatch.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -224,14 +164,26 @@
         200
       ]
     },
+    "newsonair.gov.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.tripurastarnews.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
     "allevents.in": {
-      "attempts": 36,
-      "ok": 33,
-      "errors": [
-        "HTTP 410 https://allevents.in/agartala/fishing-special/200030802851946",
-        "HTTP 410 https://allevents.in/agartala/da-biraj/200030766936213",
-        "HTTP 410 https://allevents.in/agartala/fishing-special/200030802851946?ref=faq"
-      ],
+      "attempts": 35,
+      "ok": 35,
+      "errors": [],
       "statuses": [
         200,
         200,
@@ -247,9 +199,6 @@
         200,
         200,
         200,
-        410,
-        200,
-        410,
         200,
         200,
         200,
@@ -263,7 +212,9 @@
         200,
         200,
         200,
-        410,
+        200,
+        200,
+        200,
         200,
         200,
         200,
@@ -330,34 +281,17 @@
         200
       ]
     },
-    "www.regionalonehealth.org": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "regionalonehealth.goredde.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "npiprofile.com": {
+    "www.regmovies.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://npiprofile.com/npi/1144213117"
+        "HTTP 403 https://www.regmovies.com/gifting"
       ],
       "statuses": [
         403
       ]
     },
-    "www.uthsc.edu": {
+    "www.fandango.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -365,7 +299,7 @@
         200
       ]
     },
-    "krillion.io": {
+    "www.costco.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -374,17 +308,113 @@
         200
       ]
     },
-    "www.facebook.com": {
+    "www.walmart.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.target.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.gettyimages.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 400 https://www.facebook.com/RegOneHealthFDN/"
+        "HTTP 403 https://www.gettyimages.com/detail/news-photo/marilyn-monroe-wearing-the-glasses-she-wore-"
       ],
       "statuses": [
-        400
+        403
       ]
     },
-    "www.krillion.org": {
+    "www.cinemark.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "community.qvc.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://community.qvc.com/t5/Fashion/Are-those-QVC-eyeglasses/td-p/8882016/page/2?msockid="
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "alchetron.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "millionaire.fandom.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://millionaire.fandom.com/wiki/Who_Wants_to_Be_a_Millionaire?",
+        "HTTP 403 https://millionaire.fandom.com/wiki/Meredith_Vieira"
+      ],
+      "statuses": [
+        403,
+        403
+      ]
+    },
+    "whoselineisitanyway.fandom.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://whoselineisitanyway.fandom.com/wiki/Who_Wants_to_Be_a_Millionaire?"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.amazon.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.entertainmentdaily.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "lebtown.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.yahoo.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.newyorkjets.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -393,7 +423,7 @@
         200
       ]
     },
-    "krillion.to": {
+    "sports.yahoo.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -401,47 +431,7 @@
         200
       ]
     },
-    "doctor.webmd.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "krillion.cc": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.blog.bronners.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "RemoteDisconnected: Remote end closed connection without response https://www.blog.bronners.com/diy-funny-face-game-blindfold/"
-      ],
-      "statuses": []
-    },
-    "krillion-game.org": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "krillion.game": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.tiktok.com": {
+    "www.si.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -449,30 +439,6 @@
         200,
         200
       ]
-    },
-    "store.steampowered.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "en.kogei-japonica.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "health.usnews.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "TimeoutError: The read operation timed out https://health.usnews.com/best-hospitals/area/tn/regional-medical-center-at-memp"
-      ],
-      "statuses": []
     }
   }
 }
