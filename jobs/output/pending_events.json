@@ -1,44 +1,18 @@
 {
-  "generated_at": "2026-12-24T07:00:34",
-  "curated_by": "gemini:gemini-3.1-flash-lite",
+  "generated_at": "2026-12-25T07:22:34",
+  "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
   "count": 4,
   "events": [
     {
-      "title": "Unity Promo Fest at Khumulwng",
-      "description": "A cultural festival aimed at promoting Tripura's tourism and cultural heritage, featuring a live performance by Ankit Tiwari.",
-      "artists": "Ankit Tiwari",
-      "date": "2027-01-06",
-      "end_date": null,
-      "time": null,
-      "venue": "Khumulwng",
-      "scope": "tripura-state",
-      "category": "festival",
-      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-at-khumulwng-on-january-6-ankit-tiwari-among-attractions-sushanta-reviews-preparations/",
-      "domain": "tripurachronicle.in",
-      "tier": "local-news",
-      "sources": [
-        "tripurachronicle.in|https://tripurachronicle.in/local-news/unity-promo-fest-at-khumulwng-on-january-6-ankit-tiwari-among-attractions-sushanta-reviews-preparations/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://tripurachronicle.in/media/2026/12/14-5.png",
-      "origin": "gnews:unity-promo",
-      "suggested_status": "confirmed",
-      "priority": "high",
-      "reasons": [],
-      "curated_by": "gemini:gemini-3.1-flash-lite",
-      "score": 85,
-      "status": "pending_human_approval"
-    },
-    {
       "title": "45th Agartala Book Fair 2027",
-      "description": "A 14-day literary event featuring book stalls, cultural programmes, and literary discussions celebrating the 150th birth anniversary of Sarat Chandra Chattopadhyay.",
+      "description": "The 14-day annual Agartala Book Fair featuring literary discussions, cultural programmes, exhibitions, and 11 awards.",
       "artists": "",
       "date": "2027-01-04",
       "end_date": "2027-01-17",
       "time": null,
-      "venue": "International Fair Ground, Hapania",
+      "venue": "International Fair Ground, Hapania, Agartala",
       "scope": "agartala",
-      "category": "festival",
+      "category": "fair",
       "url": "https://firstdespatch.com/fdn/45th-agartala-book-fair-2027-to-begin-january-4-11-awards-announced-31377.html",
       "domain": "firstdespatch.com",
       "tier": "local-news",
@@ -47,22 +21,24 @@
       ],
       "source_count": 1,
       "poster_image": "https://firstdespatch.com/Media/NewsImages/31377.jpg",
-      "origin": "gnews:book-fair",
+      "origin": "gnews:to-host",
       "suggested_status": "confirmed",
       "priority": "high",
-      "reasons": [],
-      "curated_by": "gemini:gemini-3.1-flash-lite",
+      "reasons": [
+        "Dates officially announced from January 4 to January 17, 2027."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
       "status": "pending_human_approval"
     },
     {
-      "title": "Blood Donation Camp at Zonal General Hospital",
-      "description": "A community health initiative organized by IDSP at the Zonal General Hospital blood bank.",
+      "title": "Blood Donation Camp at Indranagar",
+      "description": "Community blood donation camp organized by IDSP at the Blood Bank.",
       "artists": "",
       "date": "2027-01-05",
       "end_date": "2027-01-05",
       "time": "09:30",
-      "venue": "Zonal General Hospital, Indranagar, Agartala",
+      "venue": "Blood Bank-ILS Hospital, Indranagar, Agartala",
       "scope": "agartala",
       "category": "community",
       "url": "https://allevents.in/agartala/blood-donation-camp-at-zonal-general-hospital-tezu/200031341307758",
@@ -76,19 +52,21 @@
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "priority": "normal",
-      "reasons": [],
-      "curated_by": "gemini:gemini-3.1-flash-lite",
+      "reasons": [
+        "Scheduled community health event on January 5, 2027."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
       "status": "pending_human_approval"
     },
     {
       "title": "Voice Icons of Tripura Season 3",
-      "description": "A musical competition showcasing local talent to crown the next Voice Icon of Tripura.",
+      "description": "An unforgettable musical evening bringing together talented voices of Tripura to compete for the ultimate title.",
       "artists": "",
       "date": "2027-01-10",
       "end_date": "2027-01-10",
       "time": "13:00",
-      "venue": "Rabindra Bhawan, Agartala",
+      "venue": "Rabindra Bhawan, Town Hall, Agartala",
       "scope": "agartala",
       "category": "concert",
       "url": "https://allevents.in/agartala/voice-icons-of-tripura-season-3/4100031336702326",
@@ -102,9 +80,39 @@
       "origin": "direct-jsonld",
       "suggested_status": "confirmed",
       "priority": "normal",
-      "reasons": [],
-      "curated_by": "gemini:gemini-3.1-flash-lite",
+      "reasons": [
+        "Detailed ticketing and schedule listing on AllEvents for January 10, 2027."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Tring Bisikwtal 1437 Cultural Observances",
+      "description": "Traditional New Year celebrations for Tripura Era 1437 featuring cultural gatherings and the concluding programme of the state's first Forest Carnival.",
+      "artists": "",
+      "date": "2026-12-22",
+      "end_date": "2026-12-23",
+      "time": null,
+      "venue": "APC Ground, Agartala",
+      "scope": "tripura-state",
+      "category": "cultural",
+      "url": "https://boroktimes.com/tring-bisikwtal-1437-celebrated-across-tripura-with-cultural-gatherings-in-amarpur-and-agartala/",
+      "domain": "boroktimes.com",
+      "tier": "other-web",
+      "sources": [
+        "boroktimes.com|https://boroktimes.com/tring-bisikwtal-1437-celebrated-across-tripura-with-cultural-gatherings-in-amarpur-and-agartala/"
+      ],
+      "source_count": 1,
+      "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/30-1.webp",
+      "origin": "gnews:events",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Reported cultural observances across Tripura including Agartala on Dec 22-23, 2026."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 55,
       "status": "pending_human_approval"
     }
   ]
