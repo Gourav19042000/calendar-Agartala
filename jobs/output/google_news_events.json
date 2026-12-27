@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-26T06:57:33",
+  "generated_at": "2026-12-27T06:49:38",
   "source": "google_news_and_local_rss",
   "year": null,
   "days_back": 3,
-  "raw_count": 28,
-  "count": 20,
+  "raw_count": 18,
+  "count": 17,
   "events": [
     {
-      "id": "cand_465132ad14b9",
-      "title": "Tring Bisikwtal 1437 Celebrated Across Tripura with Cultural Gatherings in Amarpur and Agartala",
-      "url": "https://boroktimes.com/tring-bisikwtal-1437-celebrated-across-tripura-with-cultural-gatherings-in-amarpur-and-agartala/",
-      "domain": "boroktimes.com",
+      "id": "cand_f45e8b836dca",
+      "title": "Tripurainfo Mega Quiz Preparations in Full Swing, Grand Event Scheduled for December 27 at Agartala Hall",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOS1aTHh0Y1FKVDNfY2NWMVBxc0lHLURpVkgwRHdKOUZwWHBFQVlkU256YktiLUtkVTFXUUp5LXdZdGdtNnJnTVFFQXY5S1FESVV6ZGs5dzZaOG5xd3FoUVJhZV93QThYXzVEVTBsWk5YOWUtWG5BMGxFbERpenRZeU1ndms0dkVjTkVESzN4ekdGV3hyZVZmWVhHMHdQVWNmUW1sdEpuM3JFR0h2MzBIX2dWY3VGNHdNaThUVDBpc2tvR2hZWDd2d09fZEhCU1ptOERscEdDOFVQN1FkdW1QaWczTUZlNkQ4b3dQZXFzSDhkcDYw?oc=5",
+      "domain": "news.google.com",
       "tier": "other-web",
       "origin": "gnews:events",
-      "published": "2026-12-23",
-      "fetch_status": 200,
-      "date_hint": "2026-12-25",
+      "published": "2026-12-26",
+      "fetch_status": "gnews_unresolved",
+      "date_hint": "2026-12-27",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -23,19 +23,19 @@
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/30-1.webp",
-      "text_excerpt": "Tring Bisikwtal 1437 Celebrated Across Tripura with Cultural Gatherings in Amarpur and Agartala - Borok Times Sign in HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Sign in Welcome! Log into your account your username your password Forgot your password? Privacy Policy Password recovery Recover your password your email Search NewsWeek PRO Facebook Instagram X Youtube Friday, December 25, 2026 Search HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT TOP STORIES Assam Flood Relief: Cheques Now Ease Payment Delays Baptist Church Leaders Now Earn Praise for Manipur Peace Bid Manipur Police arrest three UNLF cadres in major crackdown Khowai to Hold Second-Phase Civil Defence Air Raid and Blackout Mock Drill BBM College Observes World Meditation Day 2026, Highlights Indian Knowledge Systems Minister Santana Chakma Highlights Bamboo, Rubber and Agar Industries at Tripura Buyer-Seller Meet MP Kriti Devi Debbarman Seeks Time-Bound Roadmap for TIPRASA Accord Implementation HOME TRIPURA NEWS NEWS NATIONAL INTERNATIONAL ENTERTAINMENT STORIES SPOTLIGHT Home News Tring Bisikwtal 1437 Celebrated Across Tripura with Cultural Gatherings in Amarpur and... News Tring Bisikwtal 1437 Celebrated Across Tripura with Cultural Gatherings in Amarpur and Agartala By Tanshu Gandhi - December 23, 2026 0 Facebook X Pinterest WhatsApp Ads Indigenous Tripuri communities across Tripura celebrated Tring Bisikwtal, marking the traditional New Year of Tripura Era 1437. Observances on December 22 and 23 included cultural gatherings at Thansa Hati in Ampi Nagar, Amarpur, and the concluding programme of the state’s first Forest Carnival at APC Ground in Agartala. The celebrations highlighted indigenous identity, traditional practices and the importance of preserving cultural heritage. Khowai to Hold Second-Phase Civil Defence Air Raid and Blackout Mock Drill Boxanagar House Destroyed in Overnight Fire; Family Reports ₹5 Lakh Loss Tripuri Communities Welcome Traditional New Year 1437 Tring Bisikwtal holds cultural significance for indigenous Tripuri communities. The traditional observance marks the beginning of a new year according to the Tripura Era calendar. This year’s celebration welcomed Tripura Era 1437 through gatherings and cultural programmes in different parts of the state. Communities used the occasion to reconnect with their traditions and celebrate their shared heritage. Unlike a conventional calendar observance, Tring carries a strong cultural identity. It brings attention to the history, customs and traditions associated with the indigenous people of Tripura. The celebrations also create opportunities for different generations to participate in cultural activities. Traditional music, dance and community gatherings help keep these practices visible among younger people. Moreover, local organisations and community groups play an important role in organising celebrations. Their participation allows the festival to reach neighbourhoods and rural areas beyond major public events. Thansa Hati Committee Organises Celebration in Ampi Nagar One of the reported celebrations took place at the Thansa Hati premises in Ampi Nagar, under Amarpur in Gomati district, on December 23. The Thansa Hati Committee organised the programme with participation from local villagers and dignitaries representing different sectors. The gathering brought community members together to mark Tring Bisikwtal 1437. According to the event re"
+      "poster_image": "",
+      "text_excerpt": ""
     },
     {
-      "id": "cand_c2d0e2da398c",
-      "title": "Kishor Barman Inaugurates Atal Poetry, Literature and Recitation Festival 2026 in Tripura",
-      "url": "https://firstdespatch.com/fdn/kishor-barman-inaugurates-atal-poetry-literature-and-recitation-festival-2026-in-tripura-31443.html",
-      "domain": "firstdespatch.com",
+      "id": "cand_34fa8ec5a635",
+      "title": "MLA Ratan Chakraborty Inaugurated The Christmas Festival And Fair At Mariamnagar.",
+      "url": "https://www.tripurastarnews.com/mla-ratan-chakraborty-inaugurated-the-christmas-festival-and-fair-at-mariamnagar/",
+      "domain": "tripurastarnews.com",
       "tier": "local-news",
       "origin": "gnews:festival",
-      "published": "2026-12-24",
+      "published": "2026-12-26",
       "fetch_status": 200,
-      "date_hint": "2026-12-25",
+      "date_hint": "2026-12-27",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -43,8 +43,8 @@
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://firstdespatch.com/Media/NewsImages/31443.jpg",
-      "text_excerpt": "Kishor Barman Inaugurates Atal Poetry, Literature and Recitation Festival 2026 in Tripura | First Despatch FIRST DESPATCH • DIGITAL NEWS MEDIA TRIPURA • NORTHEAST • NATIONAL • INTERNATIONAL The Most Trusted Digital Voice of Tripura & Northeast India Trending now Kishor Barman Inaugurates Atal Poetry, Literature and Recitation Festival 2026 in Tripura Opposition leader predicts change of government in Tripura in 2028, accuses BJP of relying on undemocratic practices Immigration clearance brings Agartala airport closer to international status: Minister Tripura plans 216 additional dental surgeon posts, separate directorate for dental services Tripura focuses on planned urbanisation, modern housing and improved civic amenities: CM Tripura HC Grants Family Pension Rights to Unmarried Daughter PM Modi to chair sixth National Conference of Chief Secretaries tomorrow 'One Pensioner, One Portal' integrates pension-related services on unified digital platform, says Union Minister Jitendra Singh Nation observes Good Governance Day commemorating birth anniversary of former PM Atal Bihari Vajpayee Seva Doot Abhiyan focuses on outreach programme for eligible citizens deprived of govt schemes, says PM Modi Tripura Kishor Barman Inaugurates Atal Poetry, Literature and Recitation Festival 2026 in Tripura By Firstdespatch Desk December 25, 2026 • Santirbazar • 2 min read • 34 views Share: First Despatch Visual Archive Santirbazar, Dec 25 (FD) Tripura Higher Education Minister Kishor Barman inaugurated the two-day state-level Atal Poetry, Literature and Recitation Festival 2026 at Mukut Auditorium in Santirbazar on the occasion of the birth anniversary of former Prime Minister and Bharat Ratna awardee Atal Bihari Vajpayee. Addressing the inaugural programme, the Minister highlighted Vajpayee's contributions as a statesman, administrator, orator, thinker and poet. He said that Vajpayee's life was guided by a strong commitment to national service, while his literary works continue to inspire people with patriotism, humanity and positive thinking. Kishor Barman said that Vajpayee's leadership helped India move towards strength and development. He also recalled the country's nuclear tests during Vajpayee's tenure, highlighting his commitment to protecting India's national security, sovereignty and peace. The Minister noted that several important development initiatives were implemented during Vajpayee's premiership. He added that his vision of building a developed India continues to guide the country's development efforts under Prime Minister Narendra Modi. Emphasising the importance of literature and cultural activities, Barman said poets and writers play an important role in guiding younger generations through their creative works and ideas. He stressed that literary contributions should reach more young people to encourage patriotism, human values and awareness of national responsibilities. The festival is expected to bring a new dimension to Tripura's literary and cultural landscape, with more than 200 poets, writers and literature enthusiasts participating from different districts of the state. The Minister expressed hope that the two-day programme would provide a platform for literary discussions, poetry recitations and cultural exchange while promoting Vajpayee's ideals among younger generations. Director of the Information and Cultural Affairs Department, Bimbisar Bhattacharya, delivered the welcome address at the inaugural programme. FD SB Enjoyed t"
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-1.08.03-AM-1.jpeg",
+      "text_excerpt": "MLA Ratan Chakraborty Inaugurated The Christmas Festival And Fair At Mariamnagar. - TRIPURA STAR NEWS Skip to content December 27, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Governor Of Tripura Indrasena Reddy Nallu Inaugurates Platinum Jubilee Celebrations Of Suryamaninagar Higher Secondary School. CM Of Tripura Inaugurates 17 Projects, Lays Foundation Stones For Five More In Kailasahar. Every Child Has The Right To Safety, Dignity And A Secure Future: Governor of Tripura Indrasena Reddy Nallu. CM Of Tripura Inaugurates & Lays Of Foundation Stone Of Different Projects Under Kumarghat Sub Division From Krishnanagar Bani Mandir High School. Voice Of Media Organises Friendly Cricket Match With NIT Agartala At Jirania. Search for: Watch Online Home Tripura News MLA Ratan Chakraborty Inaugurated The Christmas Festival And Fair At Mariamnagar. Agartala Tripura News MLA Ratan Chakraborty Inaugurated The Christmas Festival And Fair At Mariamnagar. tripurastarnews30 December 26, 2026 Spread the love Agartala, Tripura, 26th of December, 2026 : MLA Ratan Chakraborty inaugurated the Christmas Festival and Fair at the premises of Mariamnagar Higher Secondary School, Khayerpur, Agartala on Friday (25th December, 2026). Addressing the inaugural programme, MLA Ratan Chakraborty said that the contributions of former Prime Minister Late Atal Bihari Vajpayee towards the development of the country’s infrastructure and communication systems would always be remembered. Following his path and upholding the ideals of Swami Vivekananda, Prime Minister Narendra Modi has been making continuous efforts to promote youth development, empower women and strengthen India’s stature on the international stage. He further stated that the present state government is also working to maintain the momentum of development across Tripura. Emphasising the need to build a drug-free society, Chakraborty said that young people must be increasingly encouraged to participate in sports and cultural activities. He added that greater involvement in these fields would help build a healthy, progressive and ideal society. Addressing the programme, Agartala Municipal Corporation (AMC) Mayor Tushar Kanti Bhattacharya said that the fair and festival at Mariamnagar beautifully reflect the unique beauty and diversity of the country’s traditions, culture and celebrations. He stated that Lord Jesus Christ, through his life and teachings, conveyed the values of sacrifice, perseverance, peace, love and forgiveness. His noble ideals will continue to remain a source of inspiration for all humanity. He further said that the Mariamnagar Fair and Festival has now become a distinctive symbol of tradition, heritage and culture. The event represents a unique expression of cultural diversity, traditional values and communal harmony. The programme was attended by MLA Deepak Majumder, Chairman of the Old Agartala Panchayat Samiti Jharna Das, Agartala Municipal Corporation Corporator Pinky Ghosh, Sadar Sub-Divisional Magistrate Manik Lal Das, among others. On the occasion, artists from various organisations presented an engaging cultural programme, adding to the festive atmosphere of the celebration. Related Leave a Reply Cancel reply Your email address will not be published. Required fields are marked * Comment * Name * Email * Website Save my name, email, and website in this browser for the next time I comment. Notify me of follow-up comments"
     },
     {
       "id": "cand_f9f6cf08acff",
@@ -67,35 +67,15 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_d39648c24925",
-      "title": "5th International Youth & Heritage Fest 2026 Concludes in Agartala, Deputy Speaker Ramprasad Paul Highlights Role of Cultural Heritage in Promoting National Integration and Youth Brotherhood",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQclRuLUx3dW9uaDZ0LW84OF93SWc1SkM0Nlp1WjJMalUwVzVHR3VZclBnbFFBdjg0ZDBuTlhWQWJCM2RXQUV2U3ZBT00wZmRuUWNORm16OEpZUmRQQzkxdjNseFNFLWZTLTlXYXJWcU9QNl9iMk1UazQ0SndZdHRwZUFudWJlZVBqajdBU2kydVdlQlV4WVFiSEVPNTNnTWwtdjRPTmwxVHllcUswTXRMazJ1SndrQUk1eE8yc2tSelAyaHc5Zl8ya0Z6Sy0tS2RSWEJ2VkhxNDJhdUpzTzZmSS1CUlg5czNnbzFjaWkxTGJoT2o2b0s2andxTkN3SGVERkdwQ05fNTVPMnkzeHh2RnFHbzM1TWlEV19jVndIN2pQSEVkOUJIU3RTUjN0bHVtYnpYYUJPRUo4aDBOS0J1dExHaXhnSkNWWXNwbDhNcHFQTUo0dHBzYm9Uc1lyUnd5SzNXc1JnZw?oc=5",
-      "domain": "news.google.com",
-      "tier": "other-web",
-      "origin": "gnews:festival",
-      "published": "2026-12-23",
-      "fetch_status": "gnews_unresolved",
-      "date_hint": null,
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": null,
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "",
-      "text_excerpt": ""
-    },
-    {
-      "id": "cand_4fa707665409",
-      "title": "Tripura to Host First Unity Promo Fest at Khumulwng on January 6",
-      "url": "https://firstdespatch.com/fdn/tripura-to-host-first-unity-promo-fest-at-khumulwng-on-january-6-31382.html",
+      "id": "cand_8803fbb8f212",
+      "title": "Ratan Chakraborty inaugurates Christmas festival and fair at Mariamnagar",
+      "url": "https://firstdespatch.com/fdn/ratan-chakraborty-inaugurates-christmas-festival-and-fair-at-mariamnagar-31445.html",
       "domain": "firstdespatch.com",
       "tier": "local-news",
       "origin": "gnews:festival",
-      "published": "2026-12-23",
+      "published": "2026-12-25",
       "fetch_status": 200,
-      "date_hint": "2026-01-06",
+      "date_hint": "2026-12-26",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -103,8 +83,8 @@
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://firstdespatch.com/Media/NewsImages/31382.jpg",
-      "text_excerpt": "Tripura to Host First Unity Promo Fest at Khumulwng on January 6 | First Despatch FIRST DESPATCH • DIGITAL NEWS MEDIA TRIPURA • NORTHEAST • NATIONAL • INTERNATIONAL The Most Trusted Digital Voice of Tripura & Northeast India Trending now Kishor Barman Inaugurates Atal Poetry, Literature and Recitation Festival 2026 in Tripura Opposition leader predicts change of government in Tripura in 2028, accuses BJP of relying on undemocratic practices Immigration clearance brings Agartala airport closer to international status: Minister Tripura plans 216 additional dental surgeon posts, separate directorate for dental services Tripura focuses on planned urbanisation, modern housing and improved civic amenities: CM Tripura HC Grants Family Pension Rights to Unmarried Daughter PM Modi to chair sixth National Conference of Chief Secretaries tomorrow 'One Pensioner, One Portal' integrates pension-related services on unified digital platform, says Union Minister Jitendra Singh Nation observes Good Governance Day commemorating birth anniversary of former PM Atal Bihari Vajpayee Seva Doot Abhiyan focuses on outreach programme for eligible citizens deprived of govt schemes, says PM Modi Tripura Tripura to Host First Unity Promo Fest at Khumulwng on January 6 By Firstdespatch Desk December 24, 2026 • Agartala • 2 min read • 88 views Share: First Despatch Visual Archive Agartala, Dec 24 (FD) In a major initiative to promote Tripura’s cultural diversity and tourism potential, the ‘Unity Promo Fest’ will be organised for the first time at Khumulwng, the headquarters of the Tripura Tribal Areas Autonomous District Council (TTAADC), on January 6.India News Subscription Tourism Minister Sushanta Chowdhury on Wednesday attended a high-level preparatory meeting at Khumulwng to review arrangements and ensure the successful organisation of the festival. The meeting was attended by ADC Chief Executive Member Runiel Debbarma, other Executive Members, MLAs, the District Magistrate, Director of the Tourism Department, senior administrative officials and departmental representatives. Speaking about the initiative, Chowdhury said the festival would provide an important platform to showcase Tripura’s rich cultural heritage, glorious history, spiritual traditions and tourism potential before a wider audience, both nationally and internationally. He expressed optimism that the event would open new avenues for promoting the state’s tourism sector and strengthening its visibility as an attractive destination. The minister emphasised that the objective of organising the festival was not limited to holding a cultural programme. Rather, the initiative seeks to promote unity, cultural diversity and communal harmony while creating fresh opportunities for tourism development. He further highlighted the importance of establishing Khumulwng as a prominent tourism destination by showcasing its cultural identity and unique attractions. Renowned Indian singer Ankit Tiwari will headline the Unity Promo Fest 2027 with a live musical performance at the ADC headquarters in Khumulwng on January 6, 2027.India News Subscription The upcoming festival is expected to bring together different cultural elements and highlight Tripura’s diverse heritage, while giving a fresh impetus to tourism-related activities in the ADC area. FD JK Enjoyed this story? Share it with your friends and network. Related Stories Kishor Barman Inaugurates Atal Poetry, Literature and Recitation Festival 2026 in Tripura 25 "
+      "poster_image": "https://firstdespatch.com/Media/NewsImages/31445.jpg",
+      "text_excerpt": "Ratan Chakraborty inaugurates Christmas festival and fair at Mariamnagar | First Despatch FIRST DESPATCH • DIGITAL NEWS MEDIA TRIPURA • NORTHEAST • NATIONAL • INTERNATIONAL The Most Trusted Digital Voice of Tripura & Northeast India Trending now President Droupadi Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children; emphasises the need to ensure equal opportunities for every child Vice President C.P Radhakrishnan highlights role of educational institutions in achieving Viksit Bharat by 2047 INS Ikshak conducts joint training, community outreach in Mozambique FM Sitharaman says India moving towards women-led economic growth, cites rise in female workforce participation PM Modi chairs 6th National Conference of Chief Secretaries in New Delhi Railways Minister Ashwini Vaishnaw says Vande Bharat Sleeper trains will be manufactured in large numbers in country India's capital goods output surges 22.5% in October 2026 India and Israel to expand academic, scientific partnerships in 2027 South Sudan military helicopter crash kills all 15 on board Landslides triggered by heavy rains kill 17 in northern Ecuador Tripura Ratan Chakraborty inaugurates Christmas festival and fair at Mariamnagar By Firstdespatch Desk December 26, 2026 • Agartala • 2 min read • 56 views Share: First Despatch Visual Archive Agartala, Dec 26 (FD) MLA Ratan Chakraborty on Friday inaugurated a day-long Christmas festival and fair at the Mariamnagar Queen of Peace Catholic Church premises in Kashipur, highlighting the teachings of Jesus Christ and the importance of promoting peace, tolerance and communal harmony. Addressing the inaugural gathering at the Mariamnagar Higher Secondary School premises, Chakraborty said Jesus Christ had taught humanity to move from darkness towards light through forgiveness, tolerance and compassion. He also highlighted the contributions of former Prime Minister Atal Bihari Vajpayee to the country's infrastructure and communication development. Referring to the leadership of Prime Minister Narendra Modi, he said the Centre was working to empower women, promote youth development and strengthen India's standing internationally by following Vajpayee's vision and the ideals of Swami Vivekananda. Chakraborty stressed the need to involve young people more actively in sports and cultural activities to build a healthy, disciplined and addiction-free society. Agartala Municipal Corporation Mayor Tushar Kanti Bhattacharjee described the Mariamnagar fair as a reflection of India's rich cultural traditions and diversity. He said the life and teachings of Jesus Christ, based on sacrifice, peace, love and forgiveness, would continue to inspire humanity. He added that the Mariamnagar Christmas festival had gradually developed into an important symbol of tradition, culture and communal harmony. Former Mayor and Ramnagar MLA Dipak Majumder, Sadar Sub-Divisional Magistrate Manik Lal Das, AMC Corporator Pinky Ghosh, Old Agartala Panchayat Samiti Chairperson Jharna Das and other dignitaries attended the programme. Artists from different organisations presented cultural performances as part of the celebrations. FD SB Enjoyed this story? Share it with your friends and network. Related Stories CM Manik Saha Launches 22 Development Projects Worth Over Rs 58.95 Crore in Kailashahar 26 Dec 2026 67 views Tripura gears up for electoral roll revision amid opposition allegations of roll manipulation 26 Dec 2026 94 views Tripura BJP president Abhishek Pays Trib"
     },
     {
       "id": "cand_68a06f4c9be3",
@@ -115,7 +95,7 @@
       "origin": "gnews:show",
       "published": "2026-12-24",
       "fetch_status": 200,
-      "date_hint": "2026-12-26",
+      "date_hint": "2026-12-27",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -124,7 +104,7 @@
       "has_jsonld": false,
       "price_hint": null,
       "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/Malabara-Artistry-event.jpeg",
-      "text_excerpt": "Malabar Gold & Diamonds Brings The Artistry Show To Somajiguda, Hyderabad. - TRIPURA STAR NEWS Skip to content December 26, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Atalji Embodied The Finest Qualities Of Leadership, Humanity: CM Of Tripura Dr. Manik Saha. Hong Kong Returns As Partner For The 50 Best Restaurants Asia Awards For Its Second Consecutive Year. Vegas Mall Celebrates Christmas With Venkateshwar International School Students Leading The Festive Inauguration. VinFast And Green SM: From Market Expansion To Setting New Standards For Green Mobility In India. Christmas, Parsi Dairy Farm Shares A Morning Of Movement And Mithai With Mumbai’s Seniors. Search for: Watch Online Home National Malabar Gold & Diamonds Brings The Artistry Show To Somajiguda, Hyderabad. National Malabar Gold & Diamonds Brings The Artistry Show To Somajiguda, Hyderabad. tripurastarnews30 December 24, 2026 Spread the love Hyderabad, Telangana, 24th of December, 2026 : Malabar Gold & Diamonds, the world’s fourth-largest jewellery retailer and ‘The Responsible Jeweller’, has launched the Artistry Show at its Somajiguda showroom, showcasing the craftsmanship of its specialised jewellery sub-brands. The event brings together signature creations from each sub-brand under one roof, offering customers an opportunity to explore diverse design styles and an extensive range of jewellery collections. The show will be open to visitors from 25 th Dec 2026 until January 11, 2027, from 10:30 am to 8:30 pm. The launch was marked by a fashion presentation in which models wore exclusive jewellery pieces from Malabar Gold & Diamonds’ sub-brands, before an audience of invited guests, customers and well-wishers Dr. Ch. Preeti Reddy, Vice-Chairman, Malla Reddy Vishwa Vidyapeeth, was the Chief Guest and inaugurated the show. She was joined by Mr. Muhammed Shareej K, Zonal Head-Telangana, Mr. Muhammed Ali Rejai, Showroom Head Somajiguda, and Mr. Jijeesh K.M, Deputy Showroom Head Somajiguda Store, Malabar Gold & Diamonds. Speaking about the showcase, M. P. Ahammad, Chairman, Malabar Group, said, “ Every piece of jewellery begins as an idea shaped by skilled hands, and the Artistry Show is our way of celebrating those hands and the traditions they carry forward. Under one roof, Hyderabad can now experience everything from regal bridal sets to light, graceful designs for everyday wear. We are delighted to share this showcase with our customers in Somajiguda, and we are grateful for the trust they place in us, which drives us to continue upholding the highest standards of quality, transparency and craftsmanship .” The collections on display feature an extensive range of bridal jewellery alongside designs suited to different occasions and preferences. Viraaz Royal Polki and Era Uncut draw inspiration from the jewellery traditions of Hyderabad and Junagadh, while Divine showcases temple and Chettinad designs, and Ethnix features antique-inspired pieces. Precia Gem Jewellery highlights rubies, emeralds, blue sapphires and other Navaratna gemstones. NUWA and SWAYE present natural diamond jewellery, while Zoul offers lightweight designs for everyday wear, and Starlit features jewellery created especially for children. Customers visiting the Artistry Show can also enjoy exclusive offers as part of the annual Mine Diamond Festival at Malabar Gold & Diamonds, running across its APTS showrooms until January 10, 2027. The festival"
+      "text_excerpt": "Malabar Gold & Diamonds Brings The Artistry Show To Somajiguda, Hyderabad. - TRIPURA STAR NEWS Skip to content December 27, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Governor Of Tripura Indrasena Reddy Nallu Inaugurates Platinum Jubilee Celebrations Of Suryamaninagar Higher Secondary School. CM Of Tripura Inaugurates 17 Projects, Lays Foundation Stones For Five More In Kailasahar. Every Child Has The Right To Safety, Dignity And A Secure Future: Governor of Tripura Indrasena Reddy Nallu. CM Of Tripura Inaugurates & Lays Of Foundation Stone Of Different Projects Under Kumarghat Sub Division From Krishnanagar Bani Mandir High School. Voice Of Media Organises Friendly Cricket Match With NIT Agartala At Jirania. Search for: Watch Online Home National Malabar Gold & Diamonds Brings The Artistry Show To Somajiguda, Hyderabad. National Malabar Gold & Diamonds Brings The Artistry Show To Somajiguda, Hyderabad. tripurastarnews30 December 24, 2026 Spread the love Hyderabad, Telangana, 24th of December, 2026 : Malabar Gold & Diamonds, the world’s fourth-largest jewellery retailer and ‘The Responsible Jeweller’, has launched the Artistry Show at its Somajiguda showroom, showcasing the craftsmanship of its specialised jewellery sub-brands. The event brings together signature creations from each sub-brand under one roof, offering customers an opportunity to explore diverse design styles and an extensive range of jewellery collections. The show will be open to visitors from 25 th Dec 2026 until January 11, 2027, from 10:30 am to 8:30 pm. The launch was marked by a fashion presentation in which models wore exclusive jewellery pieces from Malabar Gold & Diamonds’ sub-brands, before an audience of invited guests, customers and well-wishers Dr. Ch. Preeti Reddy, Vice-Chairman, Malla Reddy Vishwa Vidyapeeth, was the Chief Guest and inaugurated the show. She was joined by Mr. Muhammed Shareej K, Zonal Head-Telangana, Mr. Muhammed Ali Rejai, Showroom Head Somajiguda, and Mr. Jijeesh K.M, Deputy Showroom Head Somajiguda Store, Malabar Gold & Diamonds. Speaking about the showcase, M. P. Ahammad, Chairman, Malabar Group, said, “ Every piece of jewellery begins as an idea shaped by skilled hands, and the Artistry Show is our way of celebrating those hands and the traditions they carry forward. Under one roof, Hyderabad can now experience everything from regal bridal sets to light, graceful designs for everyday wear. We are delighted to share this showcase with our customers in Somajiguda, and we are grateful for the trust they place in us, which drives us to continue upholding the highest standards of quality, transparency and craftsmanship .” The collections on display feature an extensive range of bridal jewellery alongside designs suited to different occasions and preferences. Viraaz Royal Polki and Era Uncut draw inspiration from the jewellery traditions of Hyderabad and Junagadh, while Divine showcases temple and Chettinad designs, and Ethnix features antique-inspired pieces. Precia Gem Jewellery highlights rubies, emeralds, blue sapphires and other Navaratna gemstones. NUWA and SWAYE present natural diamond jewellery, while Zoul offers lightweight designs for everyday wear, and Starlit features jewellery created especially for children. Customers visiting the Artistry Show can also enjoy exclusive offers as part of the annual Mine Diamond Festival at Malabar Gold & Diamonds, running across "
     },
     {
       "id": "cand_1dec4cfe01b8",
@@ -135,7 +115,7 @@
       "origin": "gnews:theatre",
       "published": "2026-12-24",
       "fetch_status": 200,
-      "date_hint": "2026-12-26",
+      "date_hint": "2026-12-27",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -144,87 +124,7 @@
       "has_jsonld": false,
       "price_hint": null,
       "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-5.40.36-PM.jpeg",
-      "text_excerpt": "A Grand Confluence Of Theatre And Culture, 12th Learners’ Natyamancha Theatre Festival Begins In Dharmanagar. - TRIPURA STAR NEWS Skip to content December 26, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Atalji Embodied The Finest Qualities Of Leadership, Humanity: CM Of Tripura Dr. Manik Saha. Hong Kong Returns As Partner For The 50 Best Restaurants Asia Awards For Its Second Consecutive Year. Vegas Mall Celebrates Christmas With Venkateshwar International School Students Leading The Festive Inauguration. VinFast And Green SM: From Market Expansion To Setting New Standards For Green Mobility In India. Christmas, Parsi Dairy Farm Shares A Morning Of Movement And Mithai With Mumbai’s Seniors. Search for: Watch Online Home Tripura News A Grand Confluence Of Theatre And Culture, 12th Learners’ Natyamancha Theatre Festival Begins In Dharmanagar. Agartala Tripura News A Grand Confluence Of Theatre And Culture, 12th Learners’ Natyamancha Theatre Festival Begins In Dharmanagar. tripurastarnews30 December 24, 2026 Spread the love Dharmanagar, Tripura, 24th of December, 2026 : Amidst a confluence of theatre and culture, the 12th Natyamancha Theatre Festival has begun in Dharmanagar. Organised by the Learners Educational Society, the six-day theatre festival was formally inaugurated on Tuesday evening with a colourful ceremony at the Ardhendu Bhattacharya Smriti Bhavan in Dharmanagar. The festival was inaugurated by lighting the lamp by Dharmanagar MLA Jahar Chakraborty.Present at the inaugural ceremony were Dharmanagar Municipal Council Chairperson Soma Sen Dey, President of Learners Educational Society Manideep Das, along with several distinguished members of the organisation and cultural personalities. The theatre festival, being held from 22 to 27 December, 2026, has already generated enthusiasm and excitement in the cultural circles of Dharmanagar. At the inaugural ceremony, the invited guests praised the organisation of the theatre festival and highlighted the importance of theatre practice and cultural activities in society. In their speeches, it was pointed out that theatre is not merely a medium of entertainment, it is one of the most powerful art forms for enriching society and people’s understanding of life. Such cultural initiatives not only create interest in art and literature among the new generation, but also play an important role in the development of local artists and talents.The guests extended heartfelt thanks and congratulations to all the members of Learners Educational Society for taking up such a beautiful cultural initiative. They also expressed hope that such programmes will continue in the coming days and that the scope of art, literature and culture in Dharmanagar will become even richer. The six-day cultural programme centred around theatre has created widespread interest among theatre lovers. It is expected that the cultural arena of Dharmanagar will remain vibrant with various theatrical performances till 27 December. Related Leave a Reply Cancel reply Your email address will not be published. Required fields are marked * Comment * Name * Email * Website Save my name, email, and website in this browser for the next time I comment. Notify me of follow-up comments by email. Notify me of new posts by email. More Stories Agartala Tripura News Atalji Embodied The Finest Qualities Of Leadership, Humanity: CM Of Tripura Dr. Manik Saha. December 26, 2026 tripu"
-    },
-    {
-      "id": "cand_542ade8660cb",
-      "title": "Tourism Minister reviews preparations for Unity Promo Fest at Khumulwng",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZzdlclhkTk1SSjEzdnluLWRxZUwtU2FtNE5HZ2pWYjZUZmM2Yk4wZzNFa0FXblBqM0dRQmx0Qm4xYktHOUZ5aUtVMW5HY3d0dVBSbnJQX3BNZ2VCV1A4cEVNWFBxSmhYNzdnd3h5U3VLbkY2a2QtQWRsN3Z4VzR0ZjV2NWtkd2RlSlNmREdOMXZXdVgwZE9tWU91cFd6MWc2Y1c0YkV4dGFFbzZjbE1WODlTUUNES3lLd3hVcjFLNnZrT1NGaXRfZXRR?oc=5",
-      "domain": "news.google.com",
-      "tier": "other-web",
-      "origin": "gnews:tripura-tourism",
-      "published": "2026-12-23",
-      "fetch_status": "gnews_unresolved",
-      "date_hint": null,
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": null,
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "",
-      "text_excerpt": ""
-    },
-    {
-      "id": "cand_7a5bf0d29044",
-      "title": "Tourism Minister Sushanta Chowdhury Chairs Preparatory Meeting For First-Ever Unity Promo Fest At Khumulwng On January 6.",
-      "url": "https://www.tripurastarnews.com/tourism-minister-sushanta-chowdhury-chairs-preparatory-meeting-for-first-ever-unity-promo-fest-at-khumulwng-on-january-6/",
-      "domain": "tripurastarnews.com",
-      "tier": "local-news",
-      "origin": "gnews:tripura-tourism",
-      "published": "2026-12-23",
-      "fetch_status": 200,
-      "date_hint": "2026-01-06",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-3.53.44-PM.jpeg",
-      "text_excerpt": "Tourism Minister Sushanta Chowdhury Chairs Preparatory Meeting For First-Ever Unity Promo Fest At Khumulwng On January 6. - TRIPURA STAR NEWS Skip to content December 26, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Atalji Embodied The Finest Qualities Of Leadership, Humanity: CM Of Tripura Dr. Manik Saha. Hong Kong Returns As Partner For The 50 Best Restaurants Asia Awards For Its Second Consecutive Year. Vegas Mall Celebrates Christmas With Venkateshwar International School Students Leading The Festive Inauguration. VinFast And Green SM: From Market Expansion To Setting New Standards For Green Mobility In India. Christmas, Parsi Dairy Farm Shares A Morning Of Movement And Mithai With Mumbai’s Seniors. Search for: Watch Online Home Tripura News Tourism Minister Sushanta Chowdhury Chairs Preparatory Meeting For First-Ever Unity Promo Fest At Khumulwng On January 6. Agartala Tripura News TTAADC Tourism Minister Sushanta Chowdhury Chairs Preparatory Meeting For First-Ever Unity Promo Fest At Khumulwng On January 6. tripurastarnews30 December 23, 2026 Spread the love Khumulwng, Tripura, 23rd of December, 2026 : The first time, the Unity Promo Fest is set to be organised on January 6, 2027 at Khumulwng, the headquarters of the Tripura Tribal Areas Autonomous District Council (TTAADC). The festival aims to showcase Tripura’s rich cultural heritage, glorious history, spiritual significance and immense tourism potential on national and international platforms. To ensure the successful organisation of the event, Tourism Minister Sushanta Chowdhury chaired preparatory meeting at Khumulwng on Wednesday (23rd December, 2026). The meeting discussed various aspects of the arrangements required to make the festival a grand success. Amidst the distinguished dignitaries there were TTAADC Chief Executive Member (CEM) Shri Runiel Debbarma, other Executive Members, MLAs, the District Magistrate, the Director of the Tourism Department, senior administrative officials and representatives of the Tourism Department. Tourism Minister Sushanta Chowdhury expressed hope that the festival would open up new horizons in promoting Tripura’s rich cultural traditions, glorious history, spiritual significance and vast tourism potential before a wider national and international audience. He further stated that the festival would serve as a platform for promoting unity, culture and communal harmony while strengthening the State’s tourism industry. The initiative is also expected to create new opportunities to establish Khumulwng as an attractive tourist destination and bring greater recognition to its tourism potential. Related Leave a Reply Cancel reply Your email address will not be published. Required fields are marked * Comment * Name * Email * Website Save my name, email, and website in this browser for the next time I comment. Notify me of follow-up comments by email. Notify me of new posts by email. More Stories Agartala Tripura News Atalji Embodied The Finest Qualities Of Leadership, Humanity: CM Of Tripura Dr. Manik Saha. December 26, 2026 tripurastarnews30 Agartala Tripura News Tourism Minister Sushanta Chowdhury Inaugurates Eight-Day Annual Kumbh Mela In Ranirbazar. December 26, 2026 tripurastarnews30 Agartala Tripura News Tulsi Mata Puja Celebrated With Grandeur In Dharmanagar. December 26, 2026 tripurastarnews30 You may have missed Agartala Tripura News Atalji Embodied The Finest Qualities Of Lea"
-    },
-    {
-      "id": "cand_d5648b3a4e9b",
-      "title": "Unity Promo Fest at Khumulwng on January 6, Ankit Tiwari among attractions; Sushanta reviews preparations",
-      "url": "https://tripurachronicle.in/local-news/unity-promo-fest-at-khumulwng-on-january-6-ankit-tiwari-among-attractions-sushanta-reviews-preparations/",
-      "domain": "tripurachronicle.in",
-      "tier": "local-news",
-      "origin": "gnews:tripura-tourism",
-      "published": "2026-12-23",
-      "fetch_status": 200,
-      "date_hint": "2026-01-06",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://tripurachronicle.in/media/2026/12/14-5.png",
-      "text_excerpt": "Unity Promo Fest at Khumulwng on January 6, Ankit Tiwari among attractions; Sushanta reviews preparations - Tripura Chronicle Sign in Join Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Create an account Privacy Policy Sign up Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email Search Menu Tripura Chronicle Subscribe Now Menu Home Contact us Terms & Conditions Privacy Policy Search Search 17.5 C Agartala Thursday, December 24, 2026 My account Get into your account. Login Register Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Home Tenders e-Tender Old e-Tender Top News Local News National News World News About us Contact us Sign in Welcome! Log into your account your username your password Log in With Facebook Forgot your password? Get help Create an account Privacy Policy Create an account Welcome! Register for an account your email your username Log in With Facebook A password will be e-mailed to you. Privacy Policy Password recovery Recover your password your email A password will be e-mailed to you. Local News Unity Promo Fest at Khumulwng on January 6, Ankit Tiwari among attractions; Sushanta reviews preparations By: Abhishek Dey Date: December 23, 2026 Agartala, 23 rd December 2026 : Khumulwng is gearing up to host the first-ever ‘Unity Promo Fest’ on January 6, 2027, with the Tourism Department aiming to highlight Tripura’s cultural richness and expand the state’s tourism footprint. The festival will be organised at the headquarters of the Tripura Tribal Areas Autonomous District Council (TTAADC). Tourism Minister Sushanta Chowdhury visited Khumulwng on Wednesday and took part in a key review meeting to assess the preparations for the upcoming event. ADC Chief Executive Member Runiel Debbarma, Executive Members, MLAs, the District Magistrate, the Director of Tourism and other senior officials and departmental representatives were present at the meeting. During the discussion, Chowdhury stressed that the festival would serve as a significant platform to bring Tripura’s diverse traditions, historical legacy, spiritual heritage and tourism attractions into the national and international spotlight. He said the initiative was intended to achieve more than just organising a festive gathering. By combining cultural celebrations with the message of unity and harmony, the government seeks to create fresh opportunities for tourism growth and promote Tripura as an attractive destination. The minister also underlined the need to develop Khumulwng as an emerging tourism hub by highlighting its distinctive cultural identity and potential attractions. A major attraction of the festival will be a live performance by renowned Bollywood singer Ankit Tiwari, who is scheduled to entertain audiences at the ADC headquarters on January 6. The event is expected to provide a platform for showcasing the state’s cultural diversity while encouraging tourism-related activities and creating greater recognition for Khumulwng on the tourism map. Tags TRIPURA Previous article IG Krishnendu Chakravertty Takes Charge as Mentor of Amtali Police Station; inspects overall Infrastructure and Public Services Next article BJP recon"
-    },
-    {
-      "id": "cand_54a24bba536b",
-      "title": "CM Saha Inaugurates Kunjaban Township Project in Agartala, 83% Flats Booked",
-      "url": "https://firstdespatch.com/fdn/cm-saha-inaugurates-kunjaban-township-project-in-agartala-83-flats-booked-31385.html",
-      "domain": "firstdespatch.com",
-      "tier": "local-news",
-      "origin": "gnews:unity-promo",
-      "published": "2026-12-23",
-      "fetch_status": 200,
-      "date_hint": "2026-12-24",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://firstdespatch.com/Media/NewsImages/31385.jpg",
-      "text_excerpt": "CM Saha Inaugurates Kunjaban Township Project in Agartala, 83% Flats Booked | First Despatch FIRST DESPATCH • DIGITAL NEWS MEDIA TRIPURA • NORTHEAST • NATIONAL • INTERNATIONAL The Most Trusted Digital Voice of Tripura & Northeast India Trending now Kishor Barman Inaugurates Atal Poetry, Literature and Recitation Festival 2026 in Tripura Opposition leader predicts change of government in Tripura in 2028, accuses BJP of relying on undemocratic practices Immigration clearance brings Agartala airport closer to international status: Minister Tripura plans 216 additional dental surgeon posts, separate directorate for dental services Tripura focuses on planned urbanisation, modern housing and improved civic amenities: CM Tripura HC Grants Family Pension Rights to Unmarried Daughter PM Modi to chair sixth National Conference of Chief Secretaries tomorrow 'One Pensioner, One Portal' integrates pension-related services on unified digital platform, says Union Minister Jitendra Singh Nation observes Good Governance Day commemorating birth anniversary of former PM Atal Bihari Vajpayee Seva Doot Abhiyan focuses on outreach programme for eligible citizens deprived of govt schemes, says PM Modi Tripura CM Saha Inaugurates Kunjaban Township Project in Agartala, 83% Flats Booked By Firstdespatch Desk December 24, 2026 • Agartala • 2 min read • 123 views Share: First Despatch Visual Archive Agartala, Dec 24 (FD) Tripura Chief Minister Dr. Manik Saha inaugurated the newly constructed Kunjaban Township Project of the Tripura Urban Planning and Development Authority (TUDA) in Agartala, marking another step towards modern and planned urban development in the state. The project features a multi-storey B+G+12 building with 72 High Income Group (HIG) flats, of which approximately 83 per cent have already been booked. Addressing the inauguration ceremony, the Chief Minister said the state government was committed to strengthening urban infrastructure through modern technology, improved construction methods and better civic amenities. He described the township as an example of Prime Minister Narendra Modi's vision of developing modern, planned cities. Dr. Saha said the project, which began in 2021, experienced delays due to the COVID-19 pandemic and other factors. Considering the limited availability of land in Tripura, he emphasised the importance of multi-storey housing projects to accommodate more people within limited spaces. He highlighted the importance of safe, comfortable and quality housing for families and urged flat owners to maintain the buildings and surrounding environment through mutual cooperation. The Chief Minister also handed over symbolic keys to three flat owners and inspected the apartments and available facilities. Speaking about other housing initiatives, Dr. Saha said 79,652 houses had been approved under PMAY-Urban 1.0, with 76,936 completed. Another 5,374 houses have received approval under the second phase. Under the Light House Project, Agartala has been selected among six locations nationwide, with 1,000 flats planned. The handover process for around 278 families in Towers A and F has progressed. The Chief Minister also highlighted development works worth approximately Rs 191 crore under AMRUT 2.0 across eight urban bodies. Tripura ranks first among northeastern and Himalayan states in implementing the scheme. Additionally, 65 projects worth Rs 581.7 crore have been completed under the Agartala Smart City Mission, while further projec"
+      "text_excerpt": "A Grand Confluence Of Theatre And Culture, 12th Learners’ Natyamancha Theatre Festival Begins In Dharmanagar. - TRIPURA STAR NEWS Skip to content December 27, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Governor Of Tripura Indrasena Reddy Nallu Inaugurates Platinum Jubilee Celebrations Of Suryamaninagar Higher Secondary School. CM Of Tripura Inaugurates 17 Projects, Lays Foundation Stones For Five More In Kailasahar. Every Child Has The Right To Safety, Dignity And A Secure Future: Governor of Tripura Indrasena Reddy Nallu. CM Of Tripura Inaugurates & Lays Of Foundation Stone Of Different Projects Under Kumarghat Sub Division From Krishnanagar Bani Mandir High School. Voice Of Media Organises Friendly Cricket Match With NIT Agartala At Jirania. Search for: Watch Online Home Tripura News A Grand Confluence Of Theatre And Culture, 12th Learners’ Natyamancha Theatre Festival Begins In Dharmanagar. Agartala Tripura News A Grand Confluence Of Theatre And Culture, 12th Learners’ Natyamancha Theatre Festival Begins In Dharmanagar. tripurastarnews30 December 24, 2026 Spread the love Dharmanagar, Tripura, 24th of December, 2026 : Amidst a confluence of theatre and culture, the 12th Natyamancha Theatre Festival has begun in Dharmanagar. Organised by the Learners Educational Society, the six-day theatre festival was formally inaugurated on Tuesday evening with a colourful ceremony at the Ardhendu Bhattacharya Smriti Bhavan in Dharmanagar. The festival was inaugurated by lighting the lamp by Dharmanagar MLA Jahar Chakraborty.Present at the inaugural ceremony were Dharmanagar Municipal Council Chairperson Soma Sen Dey, President of Learners Educational Society Manideep Das, along with several distinguished members of the organisation and cultural personalities. The theatre festival, being held from 22 to 27 December, 2026, has already generated enthusiasm and excitement in the cultural circles of Dharmanagar. At the inaugural ceremony, the invited guests praised the organisation of the theatre festival and highlighted the importance of theatre practice and cultural activities in society. In their speeches, it was pointed out that theatre is not merely a medium of entertainment, it is one of the most powerful art forms for enriching society and people’s understanding of life. Such cultural initiatives not only create interest in art and literature among the new generation, but also play an important role in the development of local artists and talents.The guests extended heartfelt thanks and congratulations to all the members of Learners Educational Society for taking up such a beautiful cultural initiative. They also expressed hope that such programmes will continue in the coming days and that the scope of art, literature and culture in Dharmanagar will become even richer. The six-day cultural programme centred around theatre has created widespread interest among theatre lovers. It is expected that the cultural arena of Dharmanagar will remain vibrant with various theatrical performances till 27 December. Related Leave a Reply Cancel reply Your email address will not be published. Required fields are marked * Comment * Name * Email * Website Save my name, email, and website in this browser for the next time I comment. Notify me of follow-up comments by email. Notify me of new posts by email. More Stories Agartala Tripura News Governor Of Tripura Indrasena Reddy Nallu Inaugurates Platin"
     },
     {
       "id": "cand_b56efb29267f",
@@ -244,27 +144,7 @@
       "has_jsonld": false,
       "price_hint": null,
       "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-1.00.14-PM.jpeg",
-      "text_excerpt": "45th Agartala Book Fair From January 4 To 17 ; 11 Awards To Be Presented In Different Categories. - TRIPURA STAR NEWS Skip to content December 26, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Atalji Embodied The Finest Qualities Of Leadership, Humanity: CM Of Tripura Dr. Manik Saha. Hong Kong Returns As Partner For The 50 Best Restaurants Asia Awards For Its Second Consecutive Year. Vegas Mall Celebrates Christmas With Venkateshwar International School Students Leading The Festive Inauguration. VinFast And Green SM: From Market Expansion To Setting New Standards For Green Mobility In India. Christmas, Parsi Dairy Farm Shares A Morning Of Movement And Mithai With Mumbai’s Seniors. Search for: Watch Online Home Tripura News 45th Agartala Book Fair From January 4 To 17 ; 11 Awards To Be Presented In Different Categories. Agartala Tripura News 45th Agartala Book Fair From January 4 To 17 ; 11 Awards To Be Presented In Different Categories. tripurastarnews30 December 25, 2026 Spread the love Agartala, Tripura, 25th of December, 2026 : The second preparatory committee meeting for the 45th Agartala Book Fair 2027 was held on Wednesday (23rd December, 2026) at the Conference Hall of the Higher Education Department. The meeting was chaired by Hon’ble Mayor of Agartala Municipal Corporation Tushar Kanti Bhattacharjee. The main theme of this year’s book fair is the celebration of the “150th Birth Anniversary of Eminent Bengali Litterateur Sarat Chandra Chattopadhyay”. Director of Information and Cultural Affairs Department Bimbisar Bhattacharya said that the 14-day-long 45th Agartala Book Fair will commence on January 4 at the International Fair Ground in Hapania and continue until January 17. He informed that the book fair will remain open from 2 :30 PM to 9 PM on working days and from 2 PM to 9 PM on other holidays. So far, the department has received 161 applications for setting up book stalls from various states, including Tripura, West Bengal, Andhra Pradesh and New Delhi. He stated that the upcoming book fair will feature discussion sessions, poets’ meets, quiz competitions, souvenir publications, extempore speech competitions, debate competitions and colourful cultural programmes featuring artists from different communities and tribal groups. A photo exhibition gallery will also be arranged for photojournalists. Free bus services will be provided to facilitate transportation for book lovers visiting the fair. He added that a total of 11 awards will be presented in different categories during this year’s book fair. Participating in the discussion, Agartala Municipal Corporation Mayor Tushar Kanti Bhattacharjee said that a decision has been taken to revive the municipal library. In addition, the AMC has undertaken an initiative to establish libraries in all 51 wards of the corporation. He urged various schools, colleges and universities to purchase books during the upcoming book fair. He also sought everyone’s cooperation to ensure the smooth and peaceful organisation of the event. Addressing at the meeting, Vice-Chairman of the Tripura State Cultural Advisory Committee Subrata Chakraborty said that around 1,600 artists from different communities and tribal groups across the state would participate in the cultural programmes during this year’s book fair. He informed that the cultural stage would be named after Dr. Syama Prasad Mukherjee on the opening day, while on the concluding"
-    },
-    {
-      "id": "cand_f909c69ca8b4",
-      "title": "Assam Book Fair 2026 to Begin in Guwahati on 24th December; With 130 Publishers, 500 Stalls - The Sentinel",
-      "url": "https://www.sentinelassam.com/amp/story/breakingnews/assam-book-fair-2026-to-begin-n-guwahati-on-24th-december-with-130-publishers-500-stalls",
-      "domain": "sentinelassam.com",
-      "tier": "local-news",
-      "origin": "gnews:book-fair",
-      "published": "2026-12-23",
-      "fetch_status": 200,
-      "date_hint": "2026-12-24",
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": "explicit",
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "https://media.assettype.com/sentinelassam-english%2F2026-12-23%2Fveycvi8n%2Fimage-2026-12-23T173107.558.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "text_excerpt": "Assam Book Fair 2026: 130 Publishers, 500 Stalls in Guwahati X Home Live Blog Breaking News Top Headlines Cities > Agartala Dibrugarh Imphal Itanagar Shillong Silchar Guwahati < NE News > Assam Arunachal Pradesh Manipur Meghalaya Mizoram Nagaland Sikkim Tripura < Sentinel Media > Sentinel TV Web Stories < Sports > Athletics Badminton Cricket Football Hockey Tennis Local Sports < Education > Competitive Examinations < Jobs > IBPS Clerk IBPS PO IBPS RRB IBPS SO Northeast Jobs SBI Clerk SBI PO SSC CGL SSC CHSL SSC JE SSC MTS SSC Stenographer Jobs in Assam Jobs in Rest of India Jobs in NE < Assam Book Fair 2026 Begins December 24 With 130 Publishers, 500 Stalls BreakingNews Assam Book Fair 2026 to Begin in Guwahati on 24th December; With 130 Publishers, 500 Stalls The 14-day literary event at Khanapara will feature prominent authors, poetry sessions, children's programmes, cultural competitions and discussions on literature and history Sentinel Digital Desk Published: 23rd Dec, 2026 at 5:35 PM Guwahati: The Assam Book Fair 2026 will begin on December 24 at the College of Veterinary Science playground in Khanapara, Guwahati, bringing together more than 130 publishing houses and around 500 stalls. Jointly organised by the Assam Publication Board and the Publishers and Booksellers Guild, North East, the 14-day event will promote reading, Assamese literature and literary exchange. The Guwahati edition of the Assam Book Fair will run from December 24, 2026, to January 6, 2027, at the College of Veterinary Science playground in Khanapara .The event is being jointly organised by the Assam Publication Board and the Publishers and Booksellers Guild, North East, as part of the Board's 2026–27 annual programme. Speaking at a press conference on 23rd December, Assam Publication Board Secretary Pramod Kalita said preparations for the fair had been completed.He also noted that the Guwahati edition followed book fairs organised successfully in Jorhat and Nalbari. Who Will Attend the Assam Book Fair Inauguration? The Education Minister and Assam Publication Board Chairman Dr Ranoj Pegu will formally inaugurate the fair at 3 pm on December 24. Dr Anand Ranganathan, a Jawaharlal Nehru University professor, author and scientist, will attend as the distinguished guest. Assamese writer from Arunachal Pradesh, Yeshe Dorjee Thongchi, will be present as the special guest. Chief Minister Himanta Biswa Sarma is also expected to visit the fair during its 14-day schedule. More than 130 publishing houses from Assam, Delhi, Kolkata, Haryana, Maharashtra, Hyderabad, Manipur and Agra are expected to participate. What Are the Major Programmes at Assam Book Fair 2026? The fair will feature literary discussions, poetry sessions, storytelling events, writers' and readers' interactions, and programmes for children. One of the major attractions will be a special programme on December 25 at 2.30 pm to mark the centenary of Aji Bondo Ki Chhonde Re , a song by Asam Kesari Ambikagiri Raichoudhury. On December 26 at 3 pm, the Assam Publication Board Fellowship presentation ceremony will take place, with Dr Ranoj Pegu attending as the chief guest. December 27 will be observed as Children's Day, featuring an inaugural programme by Rashmi Narzary at 9.30 am, followed by a storytelling session titled 'Galpa-Gatha' at 3 pm. A discussion on classical Indian languages is scheduled for December 28 at 2 pm. Which Literary and Cultural Events Are Scheduled in January? Poetry programmes will t"
+      "text_excerpt": "45th Agartala Book Fair From January 4 To 17 ; 11 Awards To Be Presented In Different Categories. - TRIPURA STAR NEWS Skip to content December 27, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Governor Of Tripura Indrasena Reddy Nallu Inaugurates Platinum Jubilee Celebrations Of Suryamaninagar Higher Secondary School. CM Of Tripura Inaugurates 17 Projects, Lays Foundation Stones For Five More In Kailasahar. Every Child Has The Right To Safety, Dignity And A Secure Future: Governor of Tripura Indrasena Reddy Nallu. CM Of Tripura Inaugurates & Lays Of Foundation Stone Of Different Projects Under Kumarghat Sub Division From Krishnanagar Bani Mandir High School. Voice Of Media Organises Friendly Cricket Match With NIT Agartala At Jirania. Search for: Watch Online Home Tripura News 45th Agartala Book Fair From January 4 To 17 ; 11 Awards To Be Presented In Different Categories. Agartala Tripura News 45th Agartala Book Fair From January 4 To 17 ; 11 Awards To Be Presented In Different Categories. tripurastarnews30 December 25, 2026 Spread the love Agartala, Tripura, 25th of December, 2026 : The second preparatory committee meeting for the 45th Agartala Book Fair 2027 was held on Wednesday (23rd December, 2026) at the Conference Hall of the Higher Education Department. The meeting was chaired by Hon’ble Mayor of Agartala Municipal Corporation Tushar Kanti Bhattacharjee. The main theme of this year’s book fair is the celebration of the “150th Birth Anniversary of Eminent Bengali Litterateur Sarat Chandra Chattopadhyay”. Director of Information and Cultural Affairs Department Bimbisar Bhattacharya said that the 14-day-long 45th Agartala Book Fair will commence on January 4 at the International Fair Ground in Hapania and continue until January 17. He informed that the book fair will remain open from 2 :30 PM to 9 PM on working days and from 2 PM to 9 PM on other holidays. So far, the department has received 161 applications for setting up book stalls from various states, including Tripura, West Bengal, Andhra Pradesh and New Delhi. He stated that the upcoming book fair will feature discussion sessions, poets’ meets, quiz competitions, souvenir publications, extempore speech competitions, debate competitions and colourful cultural programmes featuring artists from different communities and tribal groups. A photo exhibition gallery will also be arranged for photojournalists. Free bus services will be provided to facilitate transportation for book lovers visiting the fair. He added that a total of 11 awards will be presented in different categories during this year’s book fair. Participating in the discussion, Agartala Municipal Corporation Mayor Tushar Kanti Bhattacharjee said that a decision has been taken to revive the municipal library. In addition, the AMC has undertaken an initiative to establish libraries in all 51 wards of the corporation. He urged various schools, colleges and universities to purchase books during the upcoming book fair. He also sought everyone’s cooperation to ensure the smooth and peaceful organisation of the event. Addressing at the meeting, Vice-Chairman of the Tripura State Cultural Advisory Committee Subrata Chakraborty said that around 1,600 artists from different communities and tribal groups across the state would participate in the cultural programmes during this year’s book fair. He informed that the cultural stage would be named after Dr. Syama Prasa"
     },
     {
       "id": "cand_4525fb2cdc96",
@@ -307,26 +187,6 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_eed8c128842e",
-      "title": "RK Mission Spends Rs. 1,768.22 Crore on Education, Healthcare and Welfare Activities Across India, Viveknagar Student from Agartala Secures Top Honours in Three Kung Fu Disciplines",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZHBaY3pUVVRfZEhYa2ZiMGJEMHRJajRjSjRnVThweXJXRENOMGgxbTNEOUVZc3llbEhNejFiUGt2bi16dE1zYkMxYUptaDF6RmtTU051LWdDS2lRNFJyRnFPYjFlT1c5MDk1V2hhOXEtYmg0QjE1R2g2REZpRDIxS0xFOVZ6US1iekd4NjJuSGtlbkFHZk9hZXJkcnZqMXhmS0ZuWHBnaDBmc25ZTmwzcDVocGJ6bjZjS0kzNURoOW1OUko2eEp4ZUE5ZWxsTU4yZUt1dzh4LUxRTnJXZWdxM2dHR3UzeW9fV3k5MnZqX1V4SWMzMGpFZjBWM2xpMF9RTGUtNV83OTNGWGRIbUZMeDNRV21CY05teS10bHh6RGs3SVhQMjN2cXg2QVNubUpEd2tBUkg5X1Rzd09SenAydE56SmhCOUhtU3gwak1HVDFJS2pB?oc=5",
-      "domain": "news.google.com",
-      "tier": "other-web",
-      "origin": "gnews:tripurainfo",
-      "published": "2026-12-23",
-      "fetch_status": "gnews_unresolved",
-      "date_hint": null,
-      "end_date_hint": null,
-      "time_hint": null,
-      "date_source": null,
-      "venue_hint": "",
-      "locality_hint": "",
-      "has_jsonld": false,
-      "price_hint": null,
-      "poster_image": "",
-      "text_excerpt": ""
-    },
-    {
       "id": "cand_6ec21526fafb",
       "title": "Chief Minister Inaugurates Modern Kunjaban Township Project in Agartala, 83% of 72 HIG Flats Already Booked",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSGpPajVLR2VSSVBpN0VrTGpnQy1Qa042bWtNWXFrUElvQU5Nc2JPY1VpSXF5ZVhVRFBTa24tUVpENE9scVhUdGo0ckFSTE5weVVwbUhaQ3c3U2RCN0diT1NYUWV6V2dZeHRoQlFXcUZFMHdlejJhMFNUb2poMkFtb3hrb0s1WmFMN0JkS1o3RjBuSWc1TUxVR2pCNHY5VzU2eWtfQmw3UVhRdUlvaVdGc2lCNWo3Nk5oZTNsVlFkcWpxSWcyZFNrNUhkVzhYUnZDankyLVdyY1RCeXJGTG03X1FNRmZfWWx0U09ZOTBFUnoxX3BNZG5r?oc=5",
@@ -347,15 +207,55 @@
       "text_excerpt": ""
     },
     {
-      "id": "cand_296287e1baf0",
-      "title": "Holy Cross School in North Tripura Creates Christmas Star Featuring 740 Students",
-      "url": "https://enewstime.in/tripura-news/holy-cross-school-north-tripura-christmas-star-740-students-112272.html",
-      "domain": "enewstime.in",
-      "tier": "local-news",
-      "origin": "rss:enewstime-rss",
-      "published": "2026-12-25",
+      "id": "cand_a346770ca966",
+      "title": "BJP-Flagged Rally Attacks Left Student and Youth Organisations Headquarters in Agartala, Alleges Srijan Deb",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUXdUX0tvWDZjSXJobXBHU1RqT0lXTzl3Vk80dzNXZTZoSmdSUENfam5lU0phNV9pLWdUNzhlaXl6Q0hBbzU1NkM1UUp1S0JQa3VFbkFRelgwMGJZLTItbjhuM0xVSEdRemZ1bkZBMGJmR3I3UjBia1ZubUdiQ1hwNF90LTM2VFMtQWtSempXUzEwTFNZME1wWWh5RjczYS1HZTFPNDMxT3MxMkpjZWFQVGpya1hUbms0cndkb3NCcnQ3RzZlUW1ISmMxTXp3SmhqVV80djZvV2tLX19qRkhwR081QnoxVzdKTExiVGhtWk9Iak5BYk5YUA?oc=5",
+      "domain": "news.google.com",
+      "tier": "other-web",
+      "origin": "gnews:tripurainfo",
+      "published": "2026-12-26",
+      "fetch_status": "gnews_unresolved",
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
+    },
+    {
+      "id": "cand_3012a442f7c9",
+      "title": "BJP Youth Morcha Rally Turns Violent in Agartala; Police Personnel Injured in Clash Outside Left Student-Youth Bhavan",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxON1RyV0k5UjdIa2Qzbjl5WkRqZFAteVptOE1KbmhlYkZjaHh1dGVWMnNkUExjR0pkNFBHTzhLZjZqZU55RjBIWVVhRWhHZXN3Nmg0eWh2SVg1OUFBdy0tVExVYzZxMklNUGw3UW1VbGtCQWhIeE1faXp6Z0M4dGRDM1E5QTR4LW8wVmx4Ui1SSXVocFY0UGxRWFFMUDAyR3RIdmtVWENwOUZ6RndMSV9XcFRqOXMzcl93QlZ3NVRQSkpORVgyVnk0c3UtMUVxTGFCYkk3ZWQ2cjU3eW5QWXVXanVnX3dhbWJrMWJhQVpvXzdfMlh6cW1iMjFYcVNuejZNakJYUDRR?oc=5",
+      "domain": "news.google.com",
+      "tier": "other-web",
+      "origin": "gnews:tripurainfo",
+      "published": "2026-12-26",
+      "fetch_status": "gnews_unresolved",
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": ""
+    },
+    {
+      "id": "cand_cbf040424f40",
+      "title": "Tripura Governor attends Platinum Jubilee celebration of Suryamaninagar Higher Secondary School",
+      "url": "https://newsonair.gov.in/tripura-governor-attends-platinum-jubilee-celebration-of-suryamaninagar-higher-secondary-school/",
+      "domain": "newsonair.gov.in",
+      "tier": "official-venue/govt",
+      "origin": "gnews:newsonair",
+      "published": "2026-12-26",
       "fetch_status": 200,
-      "date_hint": "2026-12-25",
+      "date_hint": "2026-12-27",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -363,19 +263,19 @@
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://enewstime.in/wp-content/uploads/2026/12/Holy-Cross-Tripura-Christmas.jpg",
-      "text_excerpt": "Holy Cross School in North Tripura Creates Christmas Star Featuring 740 Students - ENewsTime Skip to content Friday, December 25, 2026 19°C Agartala Open menu Menu Close menu Welcome 2027 W e l c o m e 2027 Search Open menu Menu Close menu Search Search ENewsTime Welcome 2027 W e l c o m e 2027 Just in Visually Impaired Dharmanagar Musician Seeks Government Support for Livelihood Holy Cross School in North Tripura Creates Christmas Star Featuring 740 Students Minister Sushanta Urges Local Clubs to Lead Fight Against Substance Abuse Tripura Celebrates Christmas with Midnight Prayers at Mariamnagar Shantir Rani Church Indian Tennis 2026 Year-End Review: A Year of Historic Success and Disappointments Visually Impaired Dharmanagar Musician Seeks Government Support for Livelihood Holy Cross School in North Tripura Creates Christmas Star Featuring 740 Students Minister Sushanta Urges Local Clubs to Lead Fight Against Substance Abuse Tripura Celebrates Christmas with Midnight Prayers at Mariamnagar Shantir Rani Church Indian Tennis 2026 Year-End Review: A Year of Historic Success and Disappointments Holy Cross School in North Tripura Creates Christmas Star Featuring 740 Students PP By Paritosh Pal · Dec 25, 2026, 4:33 PM Dec 25, 4:33 PM Holy Cross School makes huge Christmas Star with photo of 740 students’ photos Holy Cross School in Chailengta in North Tripura brought together 740 students, teachers and staff for a distinctive Christmas celebration on December 25, creating a grand nativity scene and a special Christmas star featuring every student’s photograph to promote unity, love and creativity. The school has constructed a grand nativity scene and designed a unique Christmas star featuring photographs of all 740 students. The two installations have emerged as major attractions for residents of Chailengta and neighbouring areas. They also convey messages of faith, love, unity and togetherness. Grand Christmas Nativity Scene Depicts Bethlehem The elaborate nativity scene recreates the historic setting of the birth of Jesus Christ in Bethlehem. It features Baby Jesus, Mother Mary and Saint Joseph, along with the Three Wise Men, shepherds, angels and various animals and birds. Careful planning, artistic skills and collective effort have gone into creating the installation. Its detailed presentation brings the traditional Christmas birth scene to life. The school authorities claim that the installation is the largest Christmas nativity scene in Tripura. Its scale and presentation have made it one of the principal attractions of this year’s Christmas celebrations in North Tripura. Christmas Star Features Photographs of 740 Students Another distinctive feature of the celebration is a large Christmas star incorporating photographs of all 740 students. The initiative has given every student a place in the school’s Christmas creation. It carries a message of mutual affection, unity and a shared sense of belonging. According to the school authorities, the star represents more than festive decoration. It recognises the individual identity of every student while highlighting their importance as members of the school community. By bringing all 740 students into a single creative project, the institution has transformed a traditional Christmas symbol into a representation of collective identity. Collective Effort Highlights Education Beyond Classrooms The school management, teachers, students and staff worked together to make the two installations poss"
+      "poster_image": "",
+      "text_excerpt": "Tripura Governor attends Platinum Jubilee celebration of Suryamaninagar Higher Secondary School | Akashvani News Social Media Links Facebook Twitter Instagram YouTube Rss Podcast whatsapp Search Close Start Date to End Date Select Type Select Type News Listen News Regional Bulletins Bulletins Detail News Programmes Special Programs Mann ki Baat From Archives Circulars RTI Replies Vacancies Regional Units Detail Download Mobile App Language Selection English हिन्दी मराठी ગુજરાતી Urdu Dogri Assamese Rajasthani বাংলা Menu Listen News Midday News Mann Ki Baat Screen Reader Access Transcript summary Play Audio Midday News News On AIR | December 26, 2026 5:24 PM Tripura Governor attends Platinum Jubilee celebration of Suryamaninagar Higher Secondary School Tripura Governor Indra Sena Reddy Nallu attended the Platinum Jubilee celebration marking the 70th anniversary of Suryamaninagar Higher Secondary School today. Addressing the gathering, he said that while infrastructure is important for an educational institution, its real strength lies in the collective efforts of teachers, students and all stakeholders. The Governor highlighted the school’s glorious history, achievements and future development plans. He urged students to uphold the legacy built through the hard work and sacrifices of previous generations and set higher goals for the future. He described the Platinum Jubilee as the beginning of a new journey and called for renewed commitments towards the school’s progress over the next 70 years. He also urged alumni to play a more active role in its development. Deputy Speaker Ramprasad Paul and Headmistress Leena Debbarma were among those present. The Governor released the school’s commemorative souvenir, while meritorious students were felicitated. Most Read View All 4 hours ago 251 Hezbollah’s top military commander Bilal Abu Issa targeted in airstrike, says Isr... 4 hours ago 149 IMD issues Red Alert for heavy to very heavy rainfall & snowfall in J&K today 4 hours ago 132 President gives assent to law extending protection to unauthorised structures in Delhi ... 6 hours ago 119 PM Modi chairs 6th National Conference of Chief Secretaries in New Delhi 4 hours ago 94 Women’s Cricket: India beat South Africa by 5 wickets in first T20I of 3-match se... Privacy Policy | Copyright © 2026 News On Air. All rights reserved Last Updated: 27th Dec 2026 Back to top"
     },
     {
-      "id": "cand_0b59d14d9daf",
-      "title": "Rural Women From Across India Gather In Dholpur For Nirmatee 2026, Show The Way To Self-Reliance.",
-      "url": "https://www.tripurastarnews.com/rural-women-from-across-india-gather-in-dholpur-for-nirmatee-2026-show-the-way-to-self-reliance/?utm_source=rss&utm_medium=rss&utm_campaign=rural-women-from-across-india-gather-in-dholpur-for-nirmatee-2026-show-the-way-to-self-reliance",
+      "id": "cand_52d62e433c15",
+      "title": "MLA Ratan Chakraborty Inaugurated The Christmas Festival And Fair At Mariamnagar.",
+      "url": "https://www.tripurastarnews.com/mla-ratan-chakraborty-inaugurated-the-christmas-festival-and-fair-at-mariamnagar/?utm_source=rss&utm_medium=rss&utm_campaign=mla-ratan-chakraborty-inaugurated-the-christmas-festival-and-fair-at-mariamnagar",
       "domain": "tripurastarnews.com",
       "tier": "local-news",
       "origin": "rss:tripurastar-rss",
       "published": "2026-12-26",
       "fetch_status": 200,
-      "date_hint": "2026-12-26",
+      "date_hint": "2026-12-27",
       "end_date_hint": null,
       "time_hint": null,
       "date_source": "explicit",
@@ -383,8 +283,48 @@
       "locality_hint": "",
       "has_jsonld": false,
       "price_hint": null,
-      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/image-185.png",
-      "text_excerpt": "Rural Women From Across India Gather In Dholpur For Nirmatee 2026, Show The Way To Self-Reliance. - TRIPURA STAR NEWS Skip to content December 26, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Atalji Embodied The Finest Qualities Of Leadership, Humanity: CM Of Tripura Dr. Manik Saha. Hong Kong Returns As Partner For The 50 Best Restaurants Asia Awards For Its Second Consecutive Year. Vegas Mall Celebrates Christmas With Venkateshwar International School Students Leading The Festive Inauguration. VinFast And Green SM: From Market Expansion To Setting New Standards For Green Mobility In India. Christmas, Parsi Dairy Farm Shares A Morning Of Movement And Mithai With Mumbai’s Seniors. Search for: Watch Online Home National Rural Women From Across India Gather In Dholpur For Nirmatee 2026, Show The Way To Self-Reliance. National Rural Women From Across India Gather In Dholpur For Nirmatee 2026, Show The Way To Self-Reliance. tripurastarnews30 December 26, 2026 Spread the love Dholpur, Rajasthan, 26th of December, 2026 : In a pickle unit in Pipret, women weigh spices, seal jars and check labels before the next order goes out. In Brithla, the morning milk is collected, tested and recorded, and every family knows its payment will arrive on time. Not long ago, many of these women seldom stepped outside their homes. This week, they were the teachers. Thousands of women from across the country came to Dholpur for Nirmatee 2026, Manjari Foundation’s two-day national programme on “Women Entrepreneurship and Their Enterprises”, held on 22 and 23 December. They were joined by professionals from the social and development sectors, CSR representatives and other distinguished guests. Together, they came to see how women-led micro-enterprises in rural Rajasthan are taking a step towards the dream of a developed India. The programme opened not in a hall, but in the villages. On 22 December, participants travelled in six groups to see Manjari Foundation’s work first-hand and to learn how they could start similar work in their own villages and towns. In Pipret, they saw a pickle processing unit that adds value to local produce, from sourcing to packaging and sales. In bijoli, a dairy and mustard processing unit showed how more of the harvest’s value can stay in the village. At Basai Nawab, women run a bottle unit as a small manufacturing business, while in Brithla a women-run dairy manages milk collection, quality checks and payments. The model villages of Vikrampura and Nandpura showed women’s groups leading development on livelihoods, services and community needs. At every stop, the women who run these enterprises explained how they work, and visitors asked practical questions about costs, quality, sales and sharing profits. In the evening, everyone gathered at the historic Machkund. Setting aside the tiredness of the day, the women enjoyed a cultural programme and Rajasthan’s famous dal-baati-churma. The next morning, the conversation moved from the villages to the stage. On 23 December, the women gathered at the Town Hall in Dholpur, where three panel discussions focused on their responsibilities, their challenges and the road ahead. The first panel, “Bridging the Last Mile”, moderated by Simi Priyadarshini, looked at digital finance and market access for rural women. She noted that women’s workforce participation in India stands at 33.7%, and that a survey in South Rajasthan found only 9% of"
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-1.08.03-AM-1.jpeg",
+      "text_excerpt": "MLA Ratan Chakraborty Inaugurated The Christmas Festival And Fair At Mariamnagar. - TRIPURA STAR NEWS Skip to content December 27, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Governor Of Tripura Indrasena Reddy Nallu Inaugurates Platinum Jubilee Celebrations Of Suryamaninagar Higher Secondary School. CM Of Tripura Inaugurates 17 Projects, Lays Foundation Stones For Five More In Kailasahar. Every Child Has The Right To Safety, Dignity And A Secure Future: Governor of Tripura Indrasena Reddy Nallu. CM Of Tripura Inaugurates & Lays Of Foundation Stone Of Different Projects Under Kumarghat Sub Division From Krishnanagar Bani Mandir High School. Voice Of Media Organises Friendly Cricket Match With NIT Agartala At Jirania. Search for: Watch Online Home Tripura News MLA Ratan Chakraborty Inaugurated The Christmas Festival And Fair At Mariamnagar. Agartala Tripura News MLA Ratan Chakraborty Inaugurated The Christmas Festival And Fair At Mariamnagar. tripurastarnews30 December 26, 2026 Spread the love Agartala, Tripura, 26th of December, 2026 : MLA Ratan Chakraborty inaugurated the Christmas Festival and Fair at the premises of Mariamnagar Higher Secondary School, Khayerpur, Agartala on Friday (25th December, 2026). Addressing the inaugural programme, MLA Ratan Chakraborty said that the contributions of former Prime Minister Late Atal Bihari Vajpayee towards the development of the country’s infrastructure and communication systems would always be remembered. Following his path and upholding the ideals of Swami Vivekananda, Prime Minister Narendra Modi has been making continuous efforts to promote youth development, empower women and strengthen India’s stature on the international stage. He further stated that the present state government is also working to maintain the momentum of development across Tripura. Emphasising the need to build a drug-free society, Chakraborty said that young people must be increasingly encouraged to participate in sports and cultural activities. He added that greater involvement in these fields would help build a healthy, progressive and ideal society. Addressing the programme, Agartala Municipal Corporation (AMC) Mayor Tushar Kanti Bhattacharya said that the fair and festival at Mariamnagar beautifully reflect the unique beauty and diversity of the country’s traditions, culture and celebrations. He stated that Lord Jesus Christ, through his life and teachings, conveyed the values of sacrifice, perseverance, peace, love and forgiveness. His noble ideals will continue to remain a source of inspiration for all humanity. He further said that the Mariamnagar Fair and Festival has now become a distinctive symbol of tradition, heritage and culture. The event represents a unique expression of cultural diversity, traditional values and communal harmony. The programme was attended by MLA Deepak Majumder, Chairman of the Old Agartala Panchayat Samiti Jharna Das, Agartala Municipal Corporation Corporator Pinky Ghosh, Sadar Sub-Divisional Magistrate Manik Lal Das, among others. On the occasion, artists from various organisations presented an engaging cultural programme, adding to the festive atmosphere of the celebration. Related Leave a Reply Cancel reply Your email address will not be published. Required fields are marked * Comment * Name * Email * Website Save my name, email, and website in this browser for the next time I comment. Notify me of follow-up comments"
+    },
+    {
+      "id": "cand_abfc3288edf1",
+      "title": "‘Tansen – Sangeet Samrat’ Receives Standing Ovation At Grand Premiere; Breathtaking Visual Effects And Anup Jalota’s Performance Leave Audience Spellboun.",
+      "url": "https://www.tripurastarnews.com/tansen-sangeet-samrat-receives-standing-ovation-at-grand-premiere-breathtaking-visual-effects-and-anup-jalotas-performance-leave-audience-spellboun/?utm_source=rss&utm_medium=rss&utm_campaign=tansen-sangeet-samrat-receives-standing-ovation-at-grand-premiere-breathtaking-visual-effects-and-anup-jalotas-performance-leave-audience-spellboun",
+      "domain": "tripurastarnews.com",
+      "tier": "local-news",
+      "origin": "rss:tripurastar-rss",
+      "published": "2026-12-26",
+      "fetch_status": 200,
+      "date_hint": "2026-12-27",
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": "explicit",
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-12.44.14-AM.jpeg",
+      "text_excerpt": "‘Tansen – Sangeet Samrat’ Receives Standing Ovation At Grand Premiere; Breathtaking Visual Effects And Anup Jalota’s Performance Leave Audience Spellboun. - TRIPURA STAR NEWS Skip to content December 27, 2026 facebook.com Twitter TRIPURA STAR NEWS Tripura's Latest News, Views & News Portal Exclusive Latest news Governor Of Tripura Indrasena Reddy Nallu Inaugurates Platinum Jubilee Celebrations Of Suryamaninagar Higher Secondary School. CM Of Tripura Inaugurates 17 Projects, Lays Foundation Stones For Five More In Kailasahar. Every Child Has The Right To Safety, Dignity And A Secure Future: Governor of Tripura Indrasena Reddy Nallu. CM Of Tripura Inaugurates & Lays Of Foundation Stone Of Different Projects Under Kumarghat Sub Division From Krishnanagar Bani Mandir High School. Voice Of Media Organises Friendly Cricket Match With NIT Agartala At Jirania. Search for: Watch Online Home National ‘Tansen – Sangeet Samrat’ Receives Standing Ovation At Grand Premiere; Breathtaking Visual Effects And Anup Jalota’s Performance Leave Audience Spellboun. National ‘Tansen – Sangeet Samrat’ Receives Standing Ovation At Grand Premiere; Breathtaking Visual Effects And Anup Jalota’s Performance Leave Audience Spellboun. tripurastarnews30 December 26, 2026 Spread the love Mumbai, Maharashtra, 26th of December, 2026 : The grand premiere of ‘Tansen – Sangeet Samrat’, featuring Padma Shri Anup Jalota in the iconic role of the legendary musical maestro Tansen, received an overwhelming response from the audience at Jamshed Bhabha Theatre, NCPA, Mumbai. The premiere turned into a memorable evening as the audience gave the production a standing ovation, applauding the spectacular presentation and its celebration of India’s rich musical heritage. From the soulful musical compositions and powerful acting to the engaging dialogues, different moments throughout the performance were greeted with enthusiastic applause. However, one of the biggest highlights of the production was its grand visual presentation. The impressive visual effects added scale, depth and a distinctive theatrical experience, transporting the audience into the world of Tansen. The background arrangements and musical presentation, conceptualised and brought together by producer Aditya Patel, further enhanced the overall impact of the show, making the experience truly immersive and emotionally engaging. Anup Jalota’s portrayal of Tansen emerged as one of the evening’s major attractions. Bringing together the musical legacy, spiritual depth and extraordinary journey of the legendary maestro, the performance struck an emotional chord with the audience. The combination of classical music, storytelling, theatrical performances and spectacular stagecraft kept viewers engrossed throughout. Speaking about the audience’s response, Anup Jalota said, “Tansen is not just a historical personality; he represents an extraordinary chapter in India’s musical heritage. Bringing his journey to the stage has been a very special experience for me. The love and appreciation we received from the audience, especially the standing ovation, is extremely encouraging. It is always rewarding when people connect with the music, the story and the emotions behind a performance. I hope this production inspires younger generations to explore and appreciate our rich classical music tradition.” Producer Aditya Patel said, “We wanted to create an experience that goes beyond a conventional theatrical production. Our vision was to bri"
+    },
+    {
+      "id": "cand_decdab44a53c",
+      "title": "Unity Promo Fest: Monali Thakur rocks Tripura's Belonia",
+      "url": "https://tripuratimes.com/ttimes/unity-promo-fest-monali-thakur-rocks-tripuras-belonia-45112.html",
+      "domain": "tripuratimes.com",
+      "tier": "local-news",
+      "origin": "rss:tripuratimes-rss",
+      "published": "2026-12-26",
+      "fetch_status": 403,
+      "date_hint": null,
+      "end_date_hint": null,
+      "time_hint": null,
+      "date_source": null,
+      "venue_hint": "",
+      "locality_hint": "",
+      "has_jsonld": false,
+      "price_hint": null,
+      "poster_image": "",
+      "text_excerpt": "_"
     },
     {
       "id": "cand_a55129ae328c",
@@ -409,18 +349,10 @@
   ],
   "health": {
     "news.google.com": {
-      "attempts": 61,
-      "ok": 61,
+      "attempts": 53,
+      "ok": 53,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -495,31 +427,24 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "tripuratimes.com": {
-      "attempts": 2,
-      "ok": 1,
-      "errors": [
-        "HTTP 403 https://tripuratimes.com/ttimes/tripura-to-host-eight-day-kumbh-mela-on-grand-scale-next-y"
-      ],
-      "statuses": [
-        200,
-        403
-      ]
-    },
-    "tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
       "statuses": [
         200
+      ]
+    },
+    "tripuratimes.com": {
+      "attempts": 3,
+      "ok": 1,
+      "errors": [
+        "HTTP 403 https://tripuratimes.com/ttimes/unity-promo-fest-monali-thakur-rocks-tripuras-belonia-4511",
+        "HTTP 403 https://tripuratimes.com/ttimes/tripura-to-host-eight-day-kumbh-mela-on-grand-scale-next-y"
+      ],
+      "statuses": [
+        200,
+        403,
+        403
       ]
     },
     "nenow.in": {
@@ -530,41 +455,24 @@
         200
       ]
     },
-    "boroktimes.com": {
+    "tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
       "statuses": [
-        200
-      ]
-    },
-    "firstdespatch.com": {
-      "attempts": 3,
-      "ok": 3,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
         200
       ]
     },
     "www.tripurastarnews.com": {
-      "attempts": 5,
-      "ok": 5,
+      "attempts": 6,
+      "ok": 6,
       "errors": [],
       "statuses": [
         200,
         200,
         200,
         200,
-        200
-      ]
-    },
-    "tripurachronicle.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
+        200,
         200
       ]
     },
@@ -578,7 +486,15 @@
         403
       ]
     },
-    "www.sentinelassam.com": {
+    "firstdespatch.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "newsonair.gov.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],

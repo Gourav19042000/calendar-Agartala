@@ -1,19 +1,11 @@
 {
-  "generated_at": "2026-12-26T06:57:53",
+  "generated_at": "2026-12-27T06:49:58",
   "health": {
     "news.google.com": {
-      "attempts": 61,
-      "ok": 61,
+      "attempts": 53,
+      "ok": 53,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -88,31 +80,24 @@
       ]
     },
     "enewstime.in": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "tripuratimes.com": {
-      "attempts": 2,
-      "ok": 1,
-      "errors": [
-        "HTTP 403 https://tripuratimes.com/ttimes/tripura-to-host-eight-day-kumbh-mela-on-grand-scale-next-y"
-      ],
-      "statuses": [
-        200,
-        403
-      ]
-    },
-    "tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
       "statuses": [
         200
+      ]
+    },
+    "tripuratimes.com": {
+      "attempts": 3,
+      "ok": 1,
+      "errors": [
+        "HTTP 403 https://tripuratimes.com/ttimes/unity-promo-fest-monali-thakur-rocks-tripuras-belonia-4511",
+        "HTTP 403 https://tripuratimes.com/ttimes/tripura-to-host-eight-day-kumbh-mela-on-grand-scale-next-y"
+      ],
+      "statuses": [
+        200,
+        403,
+        403
       ]
     },
     "nenow.in": {
@@ -123,41 +108,24 @@
         200
       ]
     },
-    "boroktimes.com": {
+    "tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
       "statuses": [
-        200
-      ]
-    },
-    "firstdespatch.com": {
-      "attempts": 3,
-      "ok": 3,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
         200
       ]
     },
     "www.tripurastarnews.com": {
-      "attempts": 5,
-      "ok": 5,
+      "attempts": 6,
+      "ok": 6,
       "errors": [],
       "statuses": [
         200,
         200,
         200,
         200,
-        200
-      ]
-    },
-    "tripurachronicle.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
+        200,
         200
       ]
     },
@@ -171,7 +139,15 @@
         403
       ]
     },
-    "www.sentinelassam.com": {
+    "firstdespatch.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "newsonair.gov.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -180,10 +156,15 @@
       ]
     },
     "allevents.in": {
-      "attempts": 34,
-      "ok": 34,
+      "attempts": 39,
+      "ok": 39,
       "errors": [],
       "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
         200,
         200,
         200,
@@ -279,99 +260,32 @@
         200
       ]
     },
-    "about.youtube": {
-      "attempts": 1,
-      "ok": 1,
+    "www.wernerharmsenfuneralhome.com": {
+      "attempts": 8,
+      "ok": 8,
       "errors": [],
       "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
         200
       ]
     },
-    "accounts.google.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.facebook.com": {
+    "stocklight.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 400 https://www.facebook.com/youtube/"
-      ],
-      "statuses": [
-        400
-      ]
-    },
-    "www.youtubekids.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "blog.youtube": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "archleague.org": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.dezeen.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.dezeen.com/awards/2024/shortlists/estudio-mmx/"
+        "HTTP 403 https://stocklight.com/stocks/us/nyse-bc/brunswick/annual-reports/nyse-bc-2021-10K-2163576"
       ],
       "statuses": [
         403
       ]
     },
-    "www.mmx.com.mx": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "designwanted.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "yinjispace.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "arquine.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "books.google.com": {
+    "www.brunswick.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -380,7 +294,7 @@
         200
       ]
     },
-    "www.metalocus.es": {
+    "www.sustainabilityreports.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -388,73 +302,35 @@
         200
       ]
     },
-    "www.amazon.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.goodreads.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.arquitecturamexicana.mx": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.barnesandnoble.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.nbcwashington.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "emotionalprocessingtherapy.org": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.rappnews.com": {
+    "www.sec.gov": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.rappnews.com/crime-courts/doctor-shot-in-reston-hospital-parking-lot-89da3e6f"
+        "HTTP 403 https://www.sec.gov/Archives/edgar/data/14930/000130817922000077/lbc2022_def14a.htm"
       ],
       "statuses": [
         403
       ]
     },
-    "www.wiley.com": {
-      "attempts": 1,
-      "ok": 1,
+    "www.fool.com": {
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
+        200,
         200
       ]
     },
-    "www.amazon.ca": {
+    "support.microsoft.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "finance.yahoo.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
