@@ -1,18 +1,46 @@
 {
-  "generated_at": "2026-12-27T06:50:12",
+  "generated_at": "2026-12-28T07:42:09",
   "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-  "count": 2,
+  "count": 8,
   "events": [
     {
-      "title": "45th Agartala Book Fair",
-      "description": "The 14-day 45th Agartala Book Fair features book stalls, cultural programs, and literary competitions with the theme of Sarat Chandra Chattopadhyay's 150th birth anniversary.",
+      "title": "Unity Promo Fest 2026: Bollywood Night with Monali Thakur",
+      "description": "An electrifying musical evening featuring Bollywood singer Monali Thakur and a cultural fashion show at the Unity Promo Fest.",
+      "artists": "Monali Thakur",
+      "date": "2026-12-26",
+      "end_date": null,
+      "time": null,
+      "venue": "Ishwar Chandra Vidyasagar College Ground, Belonia",
+      "scope": "tripura-state",
+      "category": "concert",
+      "url": "https://tripuratimes.com/ttimes/unity-promo-fest-monali-thakur-rocks-tripuras-belonia-45112.html",
+      "domain": "tripuratimes.com",
+      "tier": "local-news",
+      "sources": [
+        "tripuratimes.com|https://tripuratimes.com/ttimes/unity-promo-fest-monali-thakur-rocks-tripuras-belonia-45112.html"
+      ],
+      "source_count": 1,
+      "poster_image": "https://tripuratimes.com/Media/NewsImages/unity-promo-fest-monali-thakur-rocks-tripuras-belonia.jpg",
+      "origin": "rss:tripuratimes-rss",
+      "suggested_status": "confirmed",
+      "priority": "high",
+      "reasons": [
+        "Official tourism department-backed Unity Promo Fest event report."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 85,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "45th Agartala Book Fair 2027",
+      "description": "The 14-day long 45th Agartala Book Fair featuring discussion sessions, cultural programmes, and 11 awards.",
       "artists": "",
       "date": "2027-01-04",
       "end_date": "2027-01-17",
       "time": "14:30",
       "venue": "International Fair Ground, Hapania, Agartala",
       "scope": "agartala",
-      "category": "fair",
+      "category": "cultural",
       "url": "https://www.tripurastarnews.com/45th-agartala-book-fair-from-january-4-to-17-11-awards-to-be-presented-in-different-categories/",
       "domain": "tripurastarnews.com",
       "tier": "local-news",
@@ -25,20 +53,48 @@
       "suggested_status": "confirmed",
       "priority": "high",
       "reasons": [
-        "Official preparatory committee details confirmed via local news."
+        "Official announcement for the 45th Agartala Book Fair dates and venue."
       ],
       "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 85,
       "status": "pending_human_approval"
     },
     {
+      "title": "Blood Donation Camp at Indranagar",
+      "description": "Community blood donation camp organized at the blood bank facility.",
+      "artists": "",
+      "date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "time": "10:30",
+      "venue": "Blood Bank - ILS Hospital, Indranagar, Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://allevents.in/agartala/blood-donation-camp-at-zonal-general-hospital-tezu/200031341307758",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "sources": [
+        "allevents.in|https://allevents.in/agartala/blood-donation-camp-at-zonal-general-hospital-tezu/200031341307758"
+      ],
+      "source_count": 1,
+      "poster_image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82NTA5NGNjNzVlYjA0ODJiZWE0M2FkYzIzMjQ5NjI3MjJiNDY1YjdlNTdjZjc3NjU0NTRkMTc3YzM0YjRlMjJmLXJpbWctdzk2MC1oOTMzLWRjZjhmOGY4LWdtaXI_dj0xNzk3ODExNDk3.avif",
+      "origin": "direct-jsonld",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Verified community health event listing with specific date and venue."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
       "title": "Voice Icons of Tripura Season 3",
-      "description": "Witness extraordinary musical performances and the crowning of the next Voice Icon of Tripura in Season 3, organized by Manju Welfare Society.",
+      "description": "A musical competition showcasing rising vocal talents of Tripura, organized by Manju Welfare Society.",
       "artists": "",
       "date": "2027-01-10",
       "end_date": "2027-01-10",
       "time": "13:00",
-      "venue": "Rabindra Bhawan, Agartala",
+      "venue": "Rabindra Bhawan, Town Hall, Agartala",
       "scope": "agartala",
       "category": "concert",
       "url": "https://allevents.in/agartala/voice-icons-of-tripura-season-3/4100031336702326",
@@ -53,10 +109,122 @@
       "suggested_status": "confirmed",
       "priority": "normal",
       "reasons": [
-        "Detailed ticketing and schedule available via aggregator listing."
+        "Direct ticketing/event listing with explicit date and venue."
       ],
       "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Mother's Day Celebration at Laureates Playhouse",
+      "description": "Mother's Day special welcome time and celebrations.",
+      "artists": "",
+      "date": "2027-05-09",
+      "end_date": null,
+      "time": "12:30",
+      "venue": "Laureates Playhouse, 45 HGB Road, Singhapara, Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://allevents.in/agartala/laureates-playhouse-agartala-tripura/200031363760021",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "sources": [
+        "allevents.in|https://allevents.in/agartala/laureates-playhouse-agartala-tripura/200031363760021"
+      ],
+      "source_count": 1,
+      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Laureates+Playhouse+Agartala+Tripura+&date=Sun+May+09+2027+at+12%3A30+pm&bg=2",
+      "origin": "direct-jsonld",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Scheduled holiday/special event listing with venue details."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Independence Day Celebration at Little Millennium",
+      "description": "School celebration featuring performances and patriotic activities by pre-school children.",
+      "artists": "Little Millennium Students",
+      "date": "2027-08-15",
+      "end_date": null,
+      "time": "07:30",
+      "venue": "Badharghat, Agartala",
+      "scope": "agartala",
+      "category": "cultural",
+      "url": "https://allevents.in/agartala/independence-day/200031180426353",
+      "domain": "allevents.in",
+      "tier": "aggregator",
+      "sources": [
+        "allevents.in|https://allevents.in/agartala/independence-day/200031180426353"
+      ],
+      "source_count": 1,
+      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Independence+day+&date=Sun+Jul+04+2027+at+07%3A30+am&bg=4",
+      "origin": "direct-jsonld",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Explicitly mentions Independence Day celebration date on August 15th (despite aggregator date hint)."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 80,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Platinum Jubilee Celebration of Suryamaninagar Higher Secondary School",
+      "description": "Tripura Governor attends the 70th anniversary Platinum Jubilee celebration of Suryamaninagar Higher Secondary School.",
+      "artists": "",
+      "date": "2026-12-26",
+      "end_date": null,
+      "time": null,
+      "venue": "Suryamaninagar Higher Secondary School, Agartala",
+      "scope": "agartala",
+      "category": "community",
+      "url": "https://newsonair.gov.in/tripura-governor-attends-platinum-jubilee-celebration-of-suryamaninagar-higher-secondary-school/",
+      "domain": "newsonair.gov.in",
+      "tier": "official-venue/govt",
+      "sources": [
+        "newsonair.gov.in|https://newsonair.gov.in/tripura-governor-attends-platinum-jubilee-celebration-of-suryamaninagar-higher-secondary-school/"
+      ],
+      "source_count": 1,
+      "poster_image": "",
+      "origin": "gnews:newsonair",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Reported event with the Governor in attendance."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 75,
+      "status": "pending_human_approval"
+    },
+    {
+      "title": "Tansen Sangeet Vidyapeeth Annual Cultural Programme 2026",
+      "description": "Annual cultural event featuring student performances, group renditions, and a musical jugalbandi.",
+      "artists": "Students of Tansen Sangeet Vidyapeeth",
+      "date": "2026-12-27",
+      "end_date": null,
+      "time": null,
+      "venue": "Old Town Hall, Khowai",
+      "scope": "tripura-state",
+      "category": "cultural",
+      "url": "https://www.tripurastarnews.com/tansen-sangeet-vidyapeeth-holds-annual-cultural-programme-2026-in-khowai/?utm_source=rss&utm_medium=rss&utm_campaign=tansen-sangeet-vidyapeeth-holds-annual-cultural-programme-2026-in-khowai",
+      "domain": "tripurastarnews.com",
+      "tier": "local-news",
+      "sources": [
+        "tripurastarnews.com|https://www.tripurastarnews.com/tansen-sangeet-vidyapeeth-holds-annual-cultural-programme-2026-in-khowai/?utm_source=rss&utm_medium=rss&utm_campaign=tansen-sangeet-vidyapeeth-holds-annual-cultural-programme-2026-in-khowai"
+      ],
+      "source_count": 1,
+      "poster_image": "https://www.tripurastarnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-1.56.19-AM.jpeg",
+      "origin": "rss:tripurastar-rss",
+      "suggested_status": "confirmed",
+      "priority": "normal",
+      "reasons": [
+        "Local news report of the completed annual cultural programme."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
+      "score": 70,
       "status": "pending_human_approval"
     }
   ]

@@ -1,31 +1,19 @@
 {
-  "generated_at": "2026-12-27T06:49:58",
+  "generated_at": "2026-12-28T07:41:59",
   "health": {
     "news.google.com": {
-      "attempts": 53,
-      "ok": 53,
-      "errors": [],
+      "attempts": 39,
+      "ok": 38,
+      "errors": [
+        "HTTP 429 https://news.google.com/rss/search?q=Rabindra%20Bhawan%20Agartala%20programme&hl=en-IN&gl="
+      ],
       "statuses": [
         200,
         200,
         200,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
+        429,
         200,
         200,
         200,
@@ -88,23 +76,11 @@
       ]
     },
     "tripuratimes.com": {
-      "attempts": 3,
-      "ok": 1,
-      "errors": [
-        "HTTP 403 https://tripuratimes.com/ttimes/unity-promo-fest-monali-thakur-rocks-tripuras-belonia-4511",
-        "HTTP 403 https://tripuratimes.com/ttimes/tripura-to-host-eight-day-kumbh-mela-on-grand-scale-next-y"
-      ],
-      "statuses": [
-        200,
-        403,
-        403
-      ]
-    },
-    "nenow.in": {
-      "attempts": 1,
-      "ok": 1,
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
+        200,
         200
       ]
     },
@@ -116,34 +92,20 @@
         200
       ]
     },
-    "www.tripurastarnews.com": {
-      "attempts": 6,
-      "ok": 6,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200,
-        200
-      ]
-    },
-    "timesofindia.indiatimes.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://timesofindia.indiatimes.com/city/guwahati/5-pistols-ammo-found-in-bag-on-train-at-"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "firstdespatch.com": {
+    "nenow.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
       "statuses": [
+        200
+      ]
+    },
+    "www.tripurastarnews.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
         200
       ]
     },
@@ -156,13 +118,10 @@
       ]
     },
     "allevents.in": {
-      "attempts": 39,
-      "ok": 39,
+      "attempts": 36,
+      "ok": 36,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -260,7 +219,56 @@
         200
       ]
     },
-    "www.wernerharmsenfuneralhome.com": {
+    "thevou.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.menshairstylestoday.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "vagazine.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.barberstake.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "menshaircuts.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "therighthairstyles.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "www.islamicfinder.org": {
       "attempts": 8,
       "ok": 8,
       "errors": [],
@@ -275,17 +283,7 @@
         200
       ]
     },
-    "stocklight.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://stocklight.com/stocks/us/nyse-bc/brunswick/annual-reports/nyse-bc-2021-10K-2163576"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.brunswick.com": {
+    "www.google.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -294,7 +292,16 @@
         200
       ]
     },
-    "www.sustainabilityreports.com": {
+    "accounts.google.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "chrome.google.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -302,35 +309,7 @@
         200
       ]
     },
-    "www.sec.gov": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.sec.gov/Archives/edgar/data/14930/000130817922000077/lbc2022_def14a.htm"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.fool.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "support.microsoft.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "finance.yahoo.com": {
+    "manofmany.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
