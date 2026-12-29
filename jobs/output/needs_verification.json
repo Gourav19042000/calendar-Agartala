@@ -1,6 +1,35 @@
 {
-  "generated_at": "2026-12-28T07:42:09",
-  "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-  "count": 0,
-  "events": []
+  "generated_at": "2026-12-29T07:55:00",
+  "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-flash-lite-latest",
+  "count": 1,
+  "events": [
+    {
+      "title": "Unity Promo Fest at Narkelkunja",
+      "description": "Unity Promo Fest featuring live performances at Narkelkunja.",
+      "artists": "Myscmme Bosu, Jeli Kayi Tamin",
+      "date": null,
+      "end_date": null,
+      "time": null,
+      "venue": "Narkelkunja, Tripura",
+      "scope": "tripura-state",
+      "category": "festival",
+      "url": "https://tripuratimes.com/ttimes/tripuras-narkelkunja-set-to-host-unity-promo-fest-myscmme-bosu-jeli-kayi-tamin-to-perform-live-45157.html",
+      "domain": "tripuratimes.com",
+      "tier": "local-news",
+      "sources": [
+        "tripuratimes.com|https://tripuratimes.com/ttimes/tripuras-narkelkunja-set-to-host-unity-promo-fest-myscmme-bosu-jeli-kayi-tamin-to-perform-live-45157.html"
+      ],
+      "source_count": 1,
+      "poster_image": "",
+      "origin": "rss:tripuratimes-rss",
+      "suggested_status": "expected",
+      "priority": "normal",
+      "reasons": [
+        "Article announces the upcoming fest and performing artists at Narkelkunja, but lacks an exact calendar date in the excerpt."
+      ],
+      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-flash-lite-latest",
+      "score": 60,
+      "status": "needs_verification"
+    }
+  ]
 }

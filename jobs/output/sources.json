@@ -1,13 +1,54 @@
 {
-  "generated_at": "2026-12-28T07:41:59",
+  "generated_at": "2026-12-29T07:53:19",
   "health": {
     "news.google.com": {
-      "attempts": 39,
-      "ok": 38,
+      "attempts": 61,
+      "ok": 57,
       "errors": [
-        "HTTP 429 https://news.google.com/rss/search?q=Rabindra%20Bhawan%20Agartala%20programme&hl=en-IN&gl="
+        "HTTP 429 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT0dRYkQwNDFOd2Q2REY5WjUtMV8yM2g1Ukkxa",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBua1FISGpqY1hIaExCX3dfTlR1eWNneFAtTGp3b",
+        "HTTP 429 https://news.google.com/rss/articles/CBMitwFBVV95cUxQcm1tOUtrOGJmYktpYnNPV3U2SmZmTjVZdl9rT",
+        "HTTP 429 https://news.google.com/rss/articles/CBMitwFBVV95cUxQcm1tOUtrOGJmYktpYnNPV3U2SmZmTjVZdl9rT"
       ],
       "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
         200,
         200,
         200,
@@ -26,27 +67,11 @@
         200,
         200,
         200,
+        429,
+        429,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200
+        429
       ]
     },
     "northeasttoday.in": {
@@ -75,15 +100,6 @@
         200
       ]
     },
-    "tripuratimes.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
     "tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
@@ -92,7 +108,28 @@
         200
       ]
     },
+    "tripuratimes.com": {
+      "attempts": 3,
+      "ok": 1,
+      "errors": [
+        "HTTP 403 https://tripuratimes.com/ttimes/tripuras-narkelkunja-set-to-host-unity-promo-fest-myscmme-",
+        "HTTP 403 https://tripuratimes.com/ttimes/unity-promo-fest-monali-thakur-rocks-tripuras-belonia-4511"
+      ],
+      "statuses": [
+        200,
+        403,
+        403
+      ]
+    },
     "nenow.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.hindustantimes.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -118,10 +155,12 @@
       ]
     },
     "allevents.in": {
-      "attempts": 36,
-      "ok": 36,
+      "attempts": 38,
+      "ok": 38,
       "errors": [],
       "statuses": [
+        200,
+        200,
         200,
         200,
         200,
@@ -170,17 +209,15 @@
         403
       ]
     },
-    "www.eventbrite.com": {
+    "insider.in": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 405 https://www.eventbrite.com/d/india--agartala/events/"
-      ],
+      "ok": 1,
+      "errors": [],
       "statuses": [
-        405
+        200
       ]
     },
-    "insider.in": {
+    "www.eventbrite.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -219,47 +256,17 @@
         200
       ]
     },
-    "thevou.com": {
+    "rocketreach.co": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://rocketreach.co/scilligence-management_b5e66bf2f42e584d"
+      ],
       "statuses": [
-        200
+        403
       ]
     },
-    "www.menshairstylestoday.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "vagazine.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.barberstake.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "menshaircuts.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "therighthairstyles.com": {
+    "scilligence.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -268,22 +275,105 @@
         200
       ]
     },
-    "www.islamicfinder.org": {
-      "attempts": 8,
-      "ok": 8,
+    "www.cbinsights.com": {
+      "attempts": 1,
+      "ok": 1,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
         200
       ]
     },
-    "www.google.com": {
+    "wellfound.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://wellfound.com/company/scilligence/people"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "craft.co": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://craft.co/scilligence-corporation/executives"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.scamadviser.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.scamadviser.com/articles/oralux-gumrevive-review-does-it-work-or-a-scam"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.zoominfo.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.zoominfo.com/pic/scilligence-corp/355237015"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "malwaretips.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.fda.gov": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 404 https://www.fda.gov/medical-devices/510k-clearances/search-releasable-510k-database"
+      ],
+      "statuses": [
+        404
+      ]
+    },
+    "www.infoquu.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.accessdata.fda.gov": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.linkedin.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.lighttherapyiq.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "thegearledger.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -292,28 +382,20 @@
         200
       ]
     },
-    "accounts.google.com": {
+    "nba-grid.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.nba.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
       "statuses": [
         200,
-        200
-      ]
-    },
-    "chrome.google.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "manofmany.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
         200
       ]
     }
