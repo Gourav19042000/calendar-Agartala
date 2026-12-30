@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T07:53:19",
+  "generated_at": "2026-12-30T07:36:27",
   "health": {
     "news.google.com": {
-      "attempts": 61,
-      "ok": 57,
+      "attempts": 81,
+      "ok": 77,
       "errors": [
-        "HTTP 429 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT0dRYkQwNDFOd2Q2REY5WjUtMV8yM2g1Ukkxa",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBua1FISGpqY1hIaExCX3dfTlR1eWNneFAtTGp3b",
-        "HTTP 429 https://news.google.com/rss/articles/CBMitwFBVV95cUxQcm1tOUtrOGJmYktpYnNPV3U2SmZmTjVZdl9rT",
-        "HTTP 429 https://news.google.com/rss/articles/CBMitwFBVV95cUxQcm1tOUtrOGJmYktpYnNPV3U2SmZmTjVZdl9rT"
+        "HTTP 429 https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVlhQOVVjY2VFOTRVZTRBRzBNbkgyX010V1k1a",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE8ydEVPcWlRY3dpNE1zZ3BZLTVMbnRodXdlbTRVd",
+        "HTTP 429 https://news.google.com/rss/articles/CBMirwJBVV95cUxPbE1SUGtMMFlKMXdSYks0T09FZXV4M3FHWjcxa",
+        "HTTP 429 https://news.google.com/rss/articles/CBMirwJBVV95cUxPbE1SUGtMMFlKMXdSYks0T09FZXV4M3FHWjcxa"
       ],
       "statuses": [
         200,
@@ -54,6 +54,35 @@
         200,
         200,
         200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
         429,
         200,
         200,
@@ -61,16 +90,7 @@
         200,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
         429,
-        429,
-        200,
-        200,
         429
       ]
     },
@@ -84,14 +104,6 @@
         403
       ]
     },
-    "www.eastmojo.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "enewstime.in": {
       "attempts": 1,
       "ok": 1,
@@ -100,7 +112,7 @@
         200
       ]
     },
-    "tripurastarnews.com": {
+    "www.eastmojo.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -112,8 +124,8 @@
       "attempts": 3,
       "ok": 1,
       "errors": [
-        "HTTP 403 https://tripuratimes.com/ttimes/tripuras-narkelkunja-set-to-host-unity-promo-fest-myscmme-",
-        "HTTP 403 https://tripuratimes.com/ttimes/unity-promo-fest-monali-thakur-rocks-tripuras-belonia-4511"
+        "HTTP 403 https://tripuratimes.com/ttimes/saras-fair-2026-crosses-rs-10-cr-sale-graph-in-tripura-min",
+        "HTTP 403 https://tripuratimes.com/ttimes/tripuras-narkelkunja-set-to-host-unity-promo-fest-myscmme-"
       ],
       "statuses": [
         200,
@@ -122,6 +134,14 @@
       ]
     },
     "nenow.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -138,15 +158,6 @@
       ]
     },
     "www.tripurastarnews.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "newsonair.gov.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -155,11 +166,10 @@
       ]
     },
     "allevents.in": {
-      "attempts": 38,
-      "ok": 38,
+      "attempts": 37,
+      "ok": 37,
       "errors": [],
       "statuses": [
-        200,
         200,
         200,
         200,
@@ -209,6 +219,16 @@
         403
       ]
     },
+    "www.eventbrite.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 405 https://www.eventbrite.com/d/india--agartala/events/"
+      ],
+      "statuses": [
+        405
+      ]
+    },
     "insider.in": {
       "attempts": 1,
       "ok": 1,
@@ -217,18 +237,11 @@
         200
       ]
     },
-    "www.eventbrite.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "tripuratourism.gov.in": {
-      "attempts": 1,
+      "attempts": 2,
       "ok": 0,
       "errors": [
+        "URLError: <urlopen error timed out> https://tripuratourism.gov.in/",
         "URLError: <urlopen error timed out> https://tripuratourism.gov.in/"
       ],
       "statuses": []
@@ -256,17 +269,7 @@
         200
       ]
     },
-    "rocketreach.co": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://rocketreach.co/scilligence-management_b5e66bf2f42e584d"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "scilligence.com": {
+    "maps.google.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -275,7 +278,7 @@
         200
       ]
     },
-    "www.cbinsights.com": {
+    "www.ibef.org": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -283,121 +286,29 @@
         200
       ]
     },
-    "wellfound.com": {
+    "travel.india.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.goindigo.in": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://wellfound.com/company/scilligence/people"
+        "TimeoutError: The read operation timed out https://www.goindigo.in/indian-destinations/agartala.html"
       ],
-      "statuses": [
-        403
-      ]
+      "statuses": []
     },
-    "craft.co": {
+    "tripura.gov.in": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://craft.co/scilligence-corporation/executives"
+        "URLError: <urlopen error timed out> https://tripura.gov.in/"
       ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.scamadviser.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.scamadviser.com/articles/oralux-gumrevive-review-does-it-work-or-a-scam"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "www.zoominfo.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.zoominfo.com/pic/scilligence-corp/355237015"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "malwaretips.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.fda.gov": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 404 https://www.fda.gov/medical-devices/510k-clearances/search-releasable-510k-database"
-      ],
-      "statuses": [
-        404
-      ]
-    },
-    "www.infoquu.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.accessdata.fda.gov": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.linkedin.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.lighttherapyiq.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "thegearledger.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "nba-grid.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.nba.com": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
+      "statuses": []
     }
   }
 }
