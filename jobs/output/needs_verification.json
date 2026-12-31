@@ -1,63 +1,6 @@
 {
-  "generated_at": "2026-12-30T07:36:44",
+  "generated_at": "2026-12-31T07:40:00",
   "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-  "count": 2,
-  "events": [
-    {
-      "title": "#bonniedustfestival",
-      "description": "Community festival event in Agartala.",
-      "artists": "",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "time": "04:00",
-      "venue": "SKD, Agartala",
-      "scope": "agartala",
-      "category": "festival",
-      "url": "https://allevents.in/agartala/bonniedustfestival/200031402528031",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/bonniedustfestival/200031402528031"
-      ],
-      "source_count": 1,
-      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=%23bonniedustfestival&date=Fri+Jan+01+2027+at+04%3A00+am&bg=2",
-      "origin": "direct-jsonld",
-      "suggested_status": "expected",
-      "priority": "normal",
-      "reasons": [
-        "Vague aggregator placeholder event, needs verification of actual occurrence."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 70,
-      "status": "needs_verification"
-    },
-    {
-      "title": "Unity Promo Fest",
-      "description": "Unity Promo Fest featuring live performances by Myscmme Bosu and Jeli Kayi Tamin.",
-      "artists": "Myscmme Bosu, Jeli Kayi Tamin",
-      "date": null,
-      "end_date": null,
-      "time": null,
-      "venue": "Narkelkunja",
-      "scope": "tripura-state",
-      "category": "festival",
-      "url": "https://tripuratimes.com/ttimes/tripuras-narkelkunja-set-to-host-unity-promo-fest-myscmme-bosu-jeli-kayi-tamin-to-perform-live-45157.html",
-      "domain": "tripuratimes.com",
-      "tier": "local-news",
-      "sources": [
-        "tripuratimes.com|https://tripuratimes.com/ttimes/tripuras-narkelkunja-set-to-host-unity-promo-fest-myscmme-bosu-jeli-kayi-tamin-to-perform-live-45157.html"
-      ],
-      "source_count": 1,
-      "poster_image": "",
-      "origin": "rss:tripuratimes-rss",
-      "suggested_status": "expected",
-      "priority": "normal",
-      "reasons": [
-        "Event is announced to take place at Narkelkunja, Tripura, but exact dates are missing from the excerpt."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 60,
-      "status": "needs_verification"
-    }
-  ]
+  "count": 0,
+  "events": []
 }

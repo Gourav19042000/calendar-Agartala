@@ -1,63 +1,17 @@
 {
-  "generated_at": "2026-12-30T07:36:27",
+  "generated_at": "2026-12-31T07:39:48",
   "health": {
     "news.google.com": {
-      "attempts": 81,
-      "ok": 77,
+      "attempts": 147,
+      "ok": 146,
       "errors": [
-        "HTTP 429 https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVlhQOVVjY2VFOTRVZTRBRzBNbkgyX010V1k1a",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE8ydEVPcWlRY3dpNE1zZ3BZLTVMbnRodXdlbTRVd",
-        "HTTP 429 https://news.google.com/rss/articles/CBMirwJBVV95cUxPbE1SUGtMMFlKMXdSYks0T09FZXV4M3FHWjcxa",
-        "HTTP 429 https://news.google.com/rss/articles/CBMirwJBVV95cUxPbE1SUGtMMFlKMXdSYks0T09FZXV4M3FHWjcxa"
+        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20festival&hl=en-IN&gl=IN&ceid=IN:en"
       ],
       "statuses": [
         200,
         200,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
         429,
         200,
         200,
@@ -83,15 +37,124 @@
         200,
         200,
         200,
-        429,
         200,
         200,
         200,
         200,
         200,
         200,
-        429,
-        429
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
       ]
     },
     "northeasttoday.in": {
@@ -104,6 +167,14 @@
         403
       ]
     },
+    "www.eastmojo.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
     "enewstime.in": {
       "attempts": 1,
       "ok": 1,
@@ -112,7 +183,7 @@
         200
       ]
     },
-    "www.eastmojo.com": {
+    "tripurastarnews.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -141,7 +212,7 @@
         200
       ]
     },
-    "tripurastarnews.com": {
+    "www.hindustantimes.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -149,7 +220,15 @@
         200
       ]
     },
-    "www.hindustantimes.com": {
+    "www.tbsnews.net": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "boroktimes.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -166,14 +245,10 @@
       ]
     },
     "allevents.in": {
-      "attempts": 37,
-      "ok": 37,
+      "attempts": 33,
+      "ok": 33,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -219,6 +294,14 @@
         403
       ]
     },
+    "insider.in": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
     "www.eventbrite.com": {
       "attempts": 1,
       "ok": 0,
@@ -229,19 +312,10 @@
         405
       ]
     },
-    "insider.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
     "tripuratourism.gov.in": {
-      "attempts": 2,
+      "attempts": 1,
       "ok": 0,
       "errors": [
-        "URLError: <urlopen error timed out> https://tripuratourism.gov.in/",
         "URLError: <urlopen error timed out> https://tripuratourism.gov.in/"
       ],
       "statuses": []
@@ -269,7 +343,17 @@
         200
       ]
     },
-    "maps.google.com": {
+    "www.walmart.com": {
+      "attempts": 3,
+      "ok": 3,
+      "errors": [],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    },
+    "business.walmart.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -278,7 +362,7 @@
         200
       ]
     },
-    "www.ibef.org": {
+    "www.tastingtable.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -286,7 +370,16 @@
         200
       ]
     },
-    "travel.india.com": {
+    "www.walmart.ca": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "archive.org": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -294,21 +387,91 @@
         200
       ]
     },
-    "www.goindigo.in": {
+    "www.storyjumper.com": {
       "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "TimeoutError: The read operation timed out https://www.goindigo.in/indian-destinations/agartala.html"
-      ],
-      "statuses": []
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
     },
-    "tripura.gov.in": {
+    "thestoryworld.in": {
       "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.instacart.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.amazon.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.aol.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.dell.com": {
+      "attempts": 7,
       "ok": 0,
       "errors": [
-        "URLError: <urlopen error timed out> https://tripura.gov.in/"
+        "HTTP 403 https://www.dell.com/support/product-details/en-us/product/precision-3650-workstation/driv",
+        "HTTP 403 https://www.dell.com/support/kbdoc/ja-jp/000148879/outlook%E3%81%A7%E3%82%B5%E3%83%BC%E3%8",
+        "HTTP 403 https://www.dell.com/support/product-details/de-de/product/latitude-15-5540-laptop/drivers",
+        "HTTP 403 https://www.dell.com/en-us/shop/dell-pro-p-27-usb-c-hub-monitor-p2726he/apd/210-bvsz/monit",
+        "HTTP 403 https://www.dell.com/community/en/conversations/windows-general/remove-aol-completely-from",
+        "HTTP 403 https://www.dell.com/community/en/conversations/windows-general/cannot-sign-on-to-aolerror",
+        "HTTP 403 https://www.dell.com/community/en/conversations/windows-general/aol-90-optimized-se-releas"
       ],
-      "statuses": []
+      "statuses": [
+        403,
+        403,
+        403,
+        403,
+        403,
+        403,
+        403
+      ]
+    },
+    "autosavvyrebuilders.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.bilibili.tv": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "howcreator.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
     }
   }
 }
