@@ -1,13 +1,118 @@
 {
-  "generated_at": "2026-12-31T07:39:48",
+  "generated_at": "2027-01-01T07:51:37",
   "health": {
     "news.google.com": {
-      "attempts": 147,
-      "ok": 146,
+      "attempts": 140,
+      "ok": 119,
       "errors": [
-        "HTTP 429 https://news.google.com/rss/search?q=Agartala%20festival&hl=en-IN&gl=IN&ceid=IN:en"
+        "HTTP 429 https://news.google.com/rss/articles/CBMirAJBVV95cUxPOVYzdk5PYnlOc0hHQmR0QkpVMGNIdXBIU3phM",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkRUVXBGRzV5WUVFMjU3QVZVQUV6U3NMR1B6S",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkRUVXBGRzV5WUVFMjU3QVZVQUV6U3NMR1B6S",
+        "HTTP 429 https://news.google.com/rss/articles/CBMimgJBVV95cUxOMWc0UzZENFZ2XzBULTMxTzhfVnYxTzRGY0J6Z",
+        "HTTP 429 https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU1FiRnliNHQ5VFhoNlZMZXJ0MDRKa0UxNXpJM",
+        "HTTP 429 https://news.google.com/rss/articles/CBMic0FVX3lxTE1vaG5acFFUd09hRTBLQW1yVVpnWTYyYmFFamktS",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBHZzMyaEd6dDczZE1GY1RiaE43cFB4Zm45ejdiM",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBHZzMyaEd6dDczZE1GY1RiaE43cFB4Zm45ejdiM",
+        "HTTP 429 https://news.google.com/rss/articles/CBMic0FVX3lxTE1vaG5acFFUd09hRTBLQW1yVVpnWTYyYmFFamktS",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBtLTI2a19PZE9idTZzenVaazdueW5iM0NMa0NOb",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE1NM1N3MDZlN0JIUk5GYmxGTmFSRnJwM1JtSWo1b",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE5hQU1oUDdTR2s1VXhlOEJSeGRwXzJROWhVZF9Kb",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE5uNnZnRzQ1cEFvcGIxd3ZGaWd6WE1JM0RJMXlhU",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE16SGt1US1PXzFCaWd3cTR0ekZYbHBabHNXdzY2Q",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE5NQTdhNWlrU0xxSlp5RU5nTTJjek1EQ09vU29nV",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE51NGg0OW50Nm9Pb0pFLVQ5Z2RwQVpQM2lvTXlWZ",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBocHdvOG9yYjRXdVl1dUNraV9iWkxLUldSTzFsU",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE51bURqNWJvanByRHgxREZ6UE14M21fTGlBanFWW",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE9YX1Bwbzk3Ty1YOXQ4ci0zU2Z2Nm5xZU15U05yU",
+        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBLWTZZVVFjSHpTN2EzaHV4SHdicGRSRU5NN1ROb",
+        "HTTP 429 https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVlhQOVVjY2VFOTRVZTRBRzBNbkgyX010V1k1a"
       ],
       "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        429,
+        200,
+        200,
+        429,
+        429,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        429,
+        429,
+        429,
+        200,
+        200,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        429,
+        429,
+        429,
+        200,
+        200,
+        200,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        200,
+        200,
+        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        200,
+        200,
+        200,
+        200,
         200,
         200,
         200,
@@ -39,100 +144,8 @@
         200,
         200,
         200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
-        200,
+        429,
+        429,
         200,
         200,
         200,
@@ -158,13 +171,24 @@
       ]
     },
     "northeasttoday.in": {
-      "attempts": 1,
+      "attempts": 2,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://northeasttoday.in/feed"
+        "HTTP 403 https://northeasttoday.in/feed",
+        "HTTP 403 https://northeasttoday.in/northeast/tripuras-82-year-old-minister-ratan-lal-nath-steals-sh"
       ],
       "statuses": [
+        403,
         403
+      ]
+    },
+    "enewstime.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
       ]
     },
     "www.eastmojo.com": {
@@ -175,12 +199,15 @@
         200
       ]
     },
-    "enewstime.in": {
-      "attempts": 1,
+    "tripuratimes.com": {
+      "attempts": 2,
       "ok": 1,
-      "errors": [],
+      "errors": [
+        "HTTP 403 https://tripuratimes.com/ttimes/saras-fair-2026-crosses-rs-10-cr-sale-graph-in-tripura-min"
+      ],
       "statuses": [
-        200
+        200,
+        403
       ]
     },
     "tripurastarnews.com": {
@@ -191,28 +218,7 @@
         200
       ]
     },
-    "tripuratimes.com": {
-      "attempts": 3,
-      "ok": 1,
-      "errors": [
-        "HTTP 403 https://tripuratimes.com/ttimes/saras-fair-2026-crosses-rs-10-cr-sale-graph-in-tripura-min",
-        "HTTP 403 https://tripuratimes.com/ttimes/tripuras-narkelkunja-set-to-host-unity-promo-fest-myscmme-"
-      ],
-      "statuses": [
-        200,
-        403,
-        403
-      ]
-    },
     "nenow.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.hindustantimes.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -237,18 +243,20 @@
       ]
     },
     "www.tripurastarnews.com": {
-      "attempts": 1,
-      "ok": 1,
+      "attempts": 2,
+      "ok": 2,
       "errors": [],
       "statuses": [
+        200,
         200
       ]
     },
     "allevents.in": {
-      "attempts": 33,
-      "ok": 33,
+      "attempts": 34,
+      "ok": 34,
       "errors": [],
       "statuses": [
+        200,
         200,
         200,
         200,
@@ -343,17 +351,7 @@
         200
       ]
     },
-    "www.walmart.com": {
-      "attempts": 3,
-      "ok": 3,
-      "errors": [],
-      "statuses": [
-        200,
-        200,
-        200
-      ]
-    },
-    "business.walmart.com": {
+    "www.kayak.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -362,7 +360,7 @@
         200
       ]
     },
-    "www.tastingtable.com": {
+    "www.cheapflights.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -370,16 +368,7 @@
         200
       ]
     },
-    "www.walmart.ca": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "archive.org": {
+    "www.kayak.co.uk": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -387,69 +376,45 @@
         200
       ]
     },
-    "www.storyjumper.com": {
+    "www.scotrail.co.uk": {
       "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "thestoryworld.in": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.instacart.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.amazon.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.aol.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.dell.com": {
-      "attempts": 7,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.dell.com/support/product-details/en-us/product/precision-3650-workstation/driv",
-        "HTTP 403 https://www.dell.com/support/kbdoc/ja-jp/000148879/outlook%E3%81%A7%E3%82%B5%E3%83%BC%E3%8",
-        "HTTP 403 https://www.dell.com/support/product-details/de-de/product/latitude-15-5540-laptop/drivers",
-        "HTTP 403 https://www.dell.com/en-us/shop/dell-pro-p-27-usb-c-hub-monitor-p2726he/apd/210-bvsz/monit",
-        "HTTP 403 https://www.dell.com/community/en/conversations/windows-general/remove-aol-completely-from",
-        "HTTP 403 https://www.dell.com/community/en/conversations/windows-general/cannot-sign-on-to-aolerror",
-        "HTTP 403 https://www.dell.com/community/en/conversations/windows-general/aol-90-optimized-se-releas"
+        "HTTP 403 https://www.scotrail.co.uk/tickets/first-class"
       ],
       "statuses": [
-        403,
-        403,
-        403,
-        403,
-        403,
+        403
+      ]
+    },
+    "www.momondo.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.first-class.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.motogaga.com": {
+      "attempts": 2,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.motogaga.com/cylinder-head/2425-factory-timing-chain-suzuki-raider-150r-fxr150",
+        "HTTP 403 https://www.motogaga.com/cylinder-head/2426-factory-timing-chain-suzuki-gsxr150-raider-150"
+      ],
+      "statuses": [
         403,
         403
       ]
     },
-    "autosavvyrebuilders.com": {
+    "www.ultimatespecs.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -457,7 +422,26 @@
         200
       ]
     },
-    "www.bilibili.tv": {
+    "www.tiktok.com": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "www.manualslib.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.manualslib.com/manual/905606/Suzuki-Raider-150-Fu150sc.html"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "mc.suzuki.com.ph": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -465,7 +449,66 @@
         200
       ]
     },
-    "howcreator.com": {
+    "terraria.wiki.gg": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    "terraria.fandom.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://terraria.fandom.com/wiki/Critters"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "teemo.dev": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "itch.io": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "terarush.itch.io": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.jetblue.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "github.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "nhancestudio.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
