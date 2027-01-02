@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T07:51:47",
+  "generated_at": "2027-01-02T07:28:28",
   "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-  "count": 4,
+  "count": 2,
   "events": [
     {
       "title": "Voice Icons of Tripura Season 3",
-      "description": "A musical competition event featuring performances by the top vocal talents of Tripura, organized by Manju Welfare Society.",
+      "description": "Musical competition event where talented voices of Tripura compete for the ultimate title of Voice Icon.",
       "artists": "",
       "date": "2027-01-10",
       "end_date": "2027-01-10",
       "time": "13:00",
-      "venue": "Rabindra Bhawan, Agartala",
+      "venue": "Rabindra Bhawan, Town Hall, Agartala",
       "scope": "agartala",
       "category": "concert",
       "url": "https://allevents.in/agartala/voice-icons-of-tripura-season-3/4100031336702326",
@@ -25,94 +25,38 @@
       "suggested_status": "confirmed",
       "priority": "normal",
       "reasons": [
-        "Verified aggregator listing with precise date and venue in Agartala."
+        "Explicitly scheduled event with venue, date, and ticketing details on AllEvents."
       ],
       "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
       "score": 80,
       "status": "pending_human_approval"
     },
     {
-      "title": "Mother's Day Celebration at Laureates Playhouse",
-      "description": "Mother's Day celebration event featuring special activities and welcomes.",
+      "title": "Kalpataru Utsav",
+      "description": "Spiritual celebration observed with devotional songs, prayers, and discussions commemorating the divine manifestation of Sri Ramakrishna.",
       "artists": "",
-      "date": "2027-05-09",
-      "end_date": "2027-05-09",
-      "time": "12:30",
-      "venue": "Laureates Playhouse, HGB Road, Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://allevents.in/agartala/laureates-playhouse-agartala-tripura/200031363760021",
-      "domain": "allevents.in",
-      "tier": "aggregator",
-      "sources": [
-        "allevents.in|https://allevents.in/agartala/laureates-playhouse-agartala-tripura/200031363760021"
-      ],
-      "source_count": 1,
-      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Laureates+Playhouse+Agartala+Tripura+&date=Sun+May+09+2027+at+12%3A30+pm&bg=2",
-      "origin": "direct-jsonld",
-      "suggested_status": "confirmed",
-      "priority": "normal",
-      "reasons": [
-        "Scheduled Mother's Day event at a local playhouse in Agartala."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 80,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "Independence Day Celebration at Little Millennium",
-      "description": "Patriotic celebration featuring music, dance, and performances by children at Little Millennium preschool.",
-      "artists": "",
-      "date": "2027-08-15",
-      "end_date": "2027-08-15",
-      "time": "07:30",
-      "venue": "Badharghat, Agartala",
-      "scope": "agartala",
+      "date": "2027-01-01",
+      "end_date": null,
+      "time": null,
+      "venue": "Ramakrishna Math and Mission centres across Tripura",
+      "scope": "tripura-state",
       "category": "cultural",
-      "url": "https://allevents.in/agartala/independence-day/200031180426353",
-      "domain": "allevents.in",
-      "tier": "aggregator",
+      "url": "https://newsonair.gov.in/devotees-celebrate-kalpataru-utsav-across-tripura/",
+      "domain": "newsonair.gov.in",
+      "tier": "official-venue/govt",
       "sources": [
-        "allevents.in|https://allevents.in/agartala/independence-day/200031180426353"
+        "newsonair.gov.in|https://newsonair.gov.in/devotees-celebrate-kalpataru-utsav-across-tripura/"
       ],
       "source_count": 1,
-      "poster_image": "https://dyn-image.allevents.in/generate-image?v=4&title=Independence+day+&date=Sun+Jul+04+2027+at+07%3A30+am&bg=4",
-      "origin": "direct-jsonld",
+      "poster_image": "",
+      "origin": "gnews:newsonair",
       "suggested_status": "confirmed",
       "priority": "normal",
       "reasons": [
-        "Annual school Independence Day celebration explicitly noted for August 15 in text despite incorrect aggregator date stamp."
+        "Observed across Tripura on January 1, 2027."
       ],
       "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 80,
-      "status": "pending_human_approval"
-    },
-    {
-      "title": "PM-Viksit Bharat Rozgar Yojana Programme",
-      "description": "Special programme organized by EPFO Agartala under the Pradhan Mantri Viksit Bharat Rozgar Yojana to generate employment opportunities and provide financial incentives.",
-      "artists": "L. J. Marandi",
-      "date": "2027-01-02",
-      "end_date": "2027-01-02",
-      "time": "10:00",
-      "venue": "Buddh Nagar, Agartala",
-      "scope": "agartala",
-      "category": "community",
-      "url": "https://boroktimes.com/epfo-agartala-to-organise-pm-viksit-bharat-rozgar-yojana-programme-on-january-2-in-tripura/",
-      "domain": "boroktimes.com",
-      "tier": "other-web",
-      "sources": [
-        "boroktimes.com|https://boroktimes.com/epfo-agartala-to-organise-pm-viksit-bharat-rozgar-yojana-programme-on-january-2-in-tripura/"
-      ],
-      "source_count": 1,
-      "poster_image": "https://boroktimes.com/wp-content/uploads/2026/12/image-24.jpg",
-      "origin": "gnews:to-host",
-      "suggested_status": "confirmed",
-      "priority": "normal",
-      "reasons": [
-        "Official EPFO program scheduled for January 2, 2027."
-      ],
-      "curated_by": "gemini:gemini-3.5-flash-lite+gemini:gemini-3.1-flash-lite",
-      "score": 60,
+      "score": 75,
       "status": "pending_human_approval"
     }
   ]

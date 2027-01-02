@@ -1,45 +1,44 @@
 {
-  "checked_at": "2027-01-01T07:51:47",
+  "checked_at": "2027-01-02T07:28:28",
   "overall_status": "ok",
   "alerts": [],
   "warnings": [],
   "stats": {
     "pending_events.json": {
-      "count": 4,
-      "generated_at": "2027-01-01T07:51:47"
+      "count": 2,
+      "generated_at": "2027-01-02T07:28:28"
     },
     "needs_verification.json": {
       "count": 0,
-      "generated_at": "2027-01-01T07:51:47"
+      "generated_at": "2027-01-02T07:28:28"
     },
     "google_news_events.json": {
-      "count": 41,
-      "generated_at": "2027-01-01T07:51:19"
+      "count": 39,
+      "generated_at": "2027-01-02T07:28:02"
     },
     "bing_ticketing_events.json": {
       "count": 50,
-      "generated_at": "2027-01-01T07:51:37"
+      "generated_at": "2027-01-02T07:28:20"
     },
     "social_pending.json": {
       "count": 2,
       "generated_at": "2026-12-18T17:50:21"
     },
-    "published_events": 37,
+    "published_events": 38,
     "holidays": 148
   },
-  "backup_file": "backup_2027-01-01.json",
+  "backup_file": "backup_2027-01-02.json",
   "critical_sources": {
     "news.google.com": {
-      "attempts": 140,
-      "ok": 119,
+      "attempts": 151,
+      "ok": 151,
       "statuses": [
-        200,
-        429
+        200
       ]
     },
     "allevents.in": {
-      "attempts": 34,
-      "ok": 34,
+      "attempts": 31,
+      "ok": 31,
       "statuses": [
         200
       ]

@@ -1,32 +1,10 @@
 {
-  "generated_at": "2027-01-01T07:51:37",
+  "generated_at": "2027-01-02T07:28:20",
   "health": {
     "news.google.com": {
-      "attempts": 140,
-      "ok": 119,
-      "errors": [
-        "HTTP 429 https://news.google.com/rss/articles/CBMirAJBVV95cUxPOVYzdk5PYnlOc0hHQmR0QkpVMGNIdXBIU3phM",
-        "HTTP 429 https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkRUVXBGRzV5WUVFMjU3QVZVQUV6U3NMR1B6S",
-        "HTTP 429 https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWkRUVXBGRzV5WUVFMjU3QVZVQUV6U3NMR1B6S",
-        "HTTP 429 https://news.google.com/rss/articles/CBMimgJBVV95cUxOMWc0UzZENFZ2XzBULTMxTzhfVnYxTzRGY0J6Z",
-        "HTTP 429 https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU1FiRnliNHQ5VFhoNlZMZXJ0MDRKa0UxNXpJM",
-        "HTTP 429 https://news.google.com/rss/articles/CBMic0FVX3lxTE1vaG5acFFUd09hRTBLQW1yVVpnWTYyYmFFamktS",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBHZzMyaEd6dDczZE1GY1RiaE43cFB4Zm45ejdiM",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBHZzMyaEd6dDczZE1GY1RiaE43cFB4Zm45ejdiM",
-        "HTTP 429 https://news.google.com/rss/articles/CBMic0FVX3lxTE1vaG5acFFUd09hRTBLQW1yVVpnWTYyYmFFamktS",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBtLTI2a19PZE9idTZzenVaazdueW5iM0NMa0NOb",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE1NM1N3MDZlN0JIUk5GYmxGTmFSRnJwM1JtSWo1b",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE5hQU1oUDdTR2s1VXhlOEJSeGRwXzJROWhVZF9Kb",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE5uNnZnRzQ1cEFvcGIxd3ZGaWd6WE1JM0RJMXlhU",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE16SGt1US1PXzFCaWd3cTR0ekZYbHBabHNXdzY2Q",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE5NQTdhNWlrU0xxSlp5RU5nTTJjek1EQ09vU29nV",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE51NGg0OW50Nm9Pb0pFLVQ5Z2RwQVpQM2lvTXlWZ",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBocHdvOG9yYjRXdVl1dUNraV9iWkxLUldSTzFsU",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE51bURqNWJvanByRHgxREZ6UE14M21fTGlBanFWW",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTE9YX1Bwbzk3Ty1YOXQ4ci0zU2Z2Nm5xZU15U05yU",
-        "HTTP 429 https://news.google.com/rss/articles/CBMidEFVX3lxTFBLWTZZVVFjSHpTN2EzaHV4SHdicGRSRU5NN1ROb",
-        "HTTP 429 https://news.google.com/rss/articles/CBMiakFVX3lxTE9QVlhQOVVjY2VFOTRVZTRBRzBNbkgyX010V1k1a"
-      ],
+      "attempts": 151,
+      "ok": 151,
+      "errors": [],
       "statuses": [
         200,
         200,
@@ -55,26 +33,16 @@
         200,
         200,
         200,
-        429,
-        429,
         200,
         200,
-        429,
-        429,
-        429,
         200,
         200,
         200,
         200,
         200,
         200,
-        429,
-        429,
-        429,
-        429,
         200,
         200,
-        429,
         200,
         200,
         200,
@@ -83,23 +51,16 @@
         200,
         200,
         200,
-        429,
-        429,
-        429,
-        429,
         200,
         200,
         200,
-        429,
         200,
         200,
         200,
         200,
         200,
-        429,
         200,
         200,
-        429,
         200,
         200,
         200,
@@ -108,7 +69,6 @@
         200,
         200,
         200,
-        429,
         200,
         200,
         200,
@@ -117,7 +77,6 @@
         200,
         200,
         200,
-        429,
         200,
         200,
         200,
@@ -144,8 +103,38 @@
         200,
         200,
         200,
-        429,
-        429,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
         200,
         200,
         200,
@@ -182,15 +171,6 @@
         403
       ]
     },
-    "enewstime.in": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
     "www.eastmojo.com": {
       "attempts": 1,
       "ok": 1,
@@ -200,14 +180,11 @@
       ]
     },
     "tripuratimes.com": {
-      "attempts": 2,
+      "attempts": 1,
       "ok": 1,
-      "errors": [
-        "HTTP 403 https://tripuratimes.com/ttimes/saras-fair-2026-crosses-rs-10-cr-sale-graph-in-tripura-min"
-      ],
+      "errors": [],
       "statuses": [
-        200,
-        403
+        200
       ]
     },
     "tripurastarnews.com": {
@@ -215,6 +192,15 @@
       "ok": 1,
       "errors": [],
       "statuses": [
+        200
+      ]
+    },
+    "enewstime.in": {
+      "attempts": 2,
+      "ok": 2,
+      "errors": [],
+      "statuses": [
+        200,
         200
       ]
     },
@@ -234,15 +220,17 @@
         200
       ]
     },
-    "boroktimes.com": {
-      "attempts": 1,
-      "ok": 1,
+    "www.tripurastarnews.com": {
+      "attempts": 3,
+      "ok": 3,
       "errors": [],
       "statuses": [
+        200,
+        200,
         200
       ]
     },
-    "www.tripurastarnews.com": {
+    "newsonair.gov.in": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -252,13 +240,10 @@
       ]
     },
     "allevents.in": {
-      "attempts": 34,
-      "ok": 34,
+      "attempts": 31,
+      "ok": 31,
       "errors": [],
       "statuses": [
-        200,
-        200,
-        200,
         200,
         200,
         200,
@@ -351,42 +336,37 @@
         200
       ]
     },
-    "www.kayak.com": {
+    "www.monopolyland.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.amazon.com": {
       "attempts": 2,
-      "ok": 2,
-      "errors": [],
+      "ok": 0,
+      "errors": [
+        "HTTP 503 https://www.amazon.com/monopoly-pieces/s?k=monopoly+pieces",
+        "HTTP 503 https://www.amazon.com/Monopoly-Game-Pieces/s?k=Monopoly+Game+Pieces&page=2"
+      ],
       "statuses": [
-        200,
-        200
+        503,
+        503
       ]
     },
-    "www.cheapflights.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.kayak.co.uk": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.scotrail.co.uk": {
+    "monopoly.fandom.com": {
       "attempts": 1,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.scotrail.co.uk/tickets/first-class"
+        "HTTP 403 https://monopoly.fandom.com/wiki/Tokens"
       ],
       "statuses": [
         403
       ]
     },
-    "www.momondo.com": {
+    "www.ranker.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -394,7 +374,7 @@
         200
       ]
     },
-    "www.first-class.com": {
+    "monopolyclub.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -402,19 +382,95 @@
         200
       ]
     },
-    "www.motogaga.com": {
+    "www.edmunds.com": {
+      "attempts": 3,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.edmunds.com/used-gmc-terrain/?msockid=02a537f17deb6588009e2fb37c6464c4",
+        "HTTP 403 https://www.edmunds.com/nissan/versa/2012/appraisal-value/?msockid=216686b5ac9261b412919ef",
+        "HTTP 403 https://www.edmunds.com/nissan/versa/2012/review/?msockid=216686b5ac9261b412919ef7ada76064"
+      ],
+      "statuses": [
+        403,
+        403,
+        403
+      ]
+    },
+    "www.autotrader.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.target.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.carfax.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.carfax.com/Used-GMC-Terrain_w280?msockid=02a537f17deb6588009e2fb37c6464c4"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.gaybuickgmc.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "coolmaterial.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.carvana.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.carvana.com/cars/gmc-terrain?msockid=02a537f17deb6588009e2fb37c6464c4"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.truecar.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.truecar.com/used-cars-for-sale/listings/gmc/terrain/"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "www.kbb.com": {
       "attempts": 2,
       "ok": 0,
       "errors": [
-        "HTTP 403 https://www.motogaga.com/cylinder-head/2425-factory-timing-chain-suzuki-raider-150r-fxr150",
-        "HTTP 403 https://www.motogaga.com/cylinder-head/2426-factory-timing-chain-suzuki-gsxr150-raider-150"
+        "HTTP 403 https://www.kbb.com/nissan/versa/2012/?msockid=216686b5ac9261b412919ef7ada76064",
+        "HTTP 403 https://www.kbb.com/nissan/versa/2012/s-sedan-4d/?msockid=216686b5ac9261b412919ef7ada76064"
       ],
       "statuses": [
         403,
         403
       ]
     },
-    "www.ultimatespecs.com": {
+    "www.cargurus.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -422,7 +478,25 @@
         200
       ]
     },
-    "www.tiktok.com": {
+    "www.jdpower.com": {
+      "attempts": 1,
+      "ok": 0,
+      "errors": [
+        "HTTP 403 https://www.jdpower.com/cars/2012/nissan/versa-4-cyl/sedan-4d-sv"
+      ],
+      "statuses": [
+        403
+      ]
+    },
+    "badvin.com": {
+      "attempts": 1,
+      "ok": 1,
+      "errors": [],
+      "statuses": [
+        200
+      ]
+    },
+    "www.carmax.com": {
       "attempts": 2,
       "ok": 2,
       "errors": [],
@@ -431,17 +505,7 @@
         200
       ]
     },
-    "www.manualslib.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://www.manualslib.com/manual/905606/Suzuki-Raider-150-Fu150sc.html"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "mc.suzuki.com.ph": {
+    "www.carwhere.com": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -449,26 +513,7 @@
         200
       ]
     },
-    "terraria.wiki.gg": {
-      "attempts": 2,
-      "ok": 2,
-      "errors": [],
-      "statuses": [
-        200,
-        200
-      ]
-    },
-    "terraria.fandom.com": {
-      "attempts": 1,
-      "ok": 0,
-      "errors": [
-        "HTTP 403 https://terraria.fandom.com/wiki/Critters"
-      ],
-      "statuses": [
-        403
-      ]
-    },
-    "teemo.dev": {
+    "www.railyatri.in": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
@@ -476,39 +521,7 @@
         200
       ]
     },
-    "itch.io": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "terarush.itch.io": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "www.jetblue.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "github.com": {
-      "attempts": 1,
-      "ok": 1,
-      "errors": [],
-      "statuses": [
-        200
-      ]
-    },
-    "nhancestudio.com": {
+    "etrain.info": {
       "attempts": 1,
       "ok": 1,
       "errors": [],
